@@ -1,0 +1,934 @@
+{
+  "admin.autoBotOpened": [],
+  "admin.autoBotClosed": [],
+  "admin.botOpened": [],
+  "admin.botClosed": [],
+  "admin.centerBallScheduled": [],
+  "admin.centerBallPending": [],
+  "admin.centerBallUnavailable": [],
+  "kit.usage": [],
+  "kit.list": [
+    "group",
+    "lines",
+    "page",
+    "pages"
+  ],
+  "kit.invalidPage": [
+    "pages"
+  ],
+  "kit.notFound": [],
+  "kit.applied": [
+    "kit",
+    "team"
+  ],
+  "kit.already": [
+    "kit",
+    "team"
+  ],
+  "kit.status": [
+    "blue",
+    "red"
+  ],
+  "kit.reset": [],
+  "kit.custom": [],
+  "kit.group.all": [],
+  "kit.group.original": [],
+  "kit.group.solid": [],
+  "kit.group.clubs": [],
+  "kit.group.countries": [],
+  "kit.group.superlig": [],
+  "community.unconfigured": [],
+  "admin.roomRestarted": [],
+  "access.previousName": [
+    "name",
+    "previousName",
+    "source"
+  ],
+  "access.identitySource.auth": [],
+  "access.identitySource.ip": [],
+  "flow.adminMove.restartOwner": [],
+  "flow.adminMove.full": [
+    "count"
+  ],
+  "flow.adminMove.ineligible": [],
+  "flow.adminMove.unavailable": [],
+  "capacity.full": [],
+  "capacity.adminOnly": [],
+  "capacity.premiumOnly": [
+    "slots",
+    "url"
+  ],
+  "capacity.premiumKick": [
+    "slots",
+    "url"
+  ],
+  "inactivity.warning": [
+    "name",
+    "seconds"
+  ],
+  "inactivity.kick": [
+    "seconds"
+  ],
+  "access.sessionReplaced": [],
+  "access.nicknameOccupied": [],
+  "access.ipOccupied": [],
+  "access.ipBanned": [
+    "minutes"
+  ],
+  "rank.elite": [],
+  "matchClock.added": [
+    "added",
+    "minutes"
+  ],
+  "matchClock.lastAttack": [],
+  "matchEnd.title": [],
+  "matchEnd.goalDifference": [
+    "icon",
+    "team"
+  ],
+  "matchEnd.team.red": [],
+  "matchEnd.team.blue": [],
+  "matchEnd.penalties": [
+    "blue",
+    "red"
+  ],
+  "matchClock.forfeit": [
+    "team"
+  ],
+  "goal.title": [],
+  "goal.team.red": [],
+  "goal.team.blue": [],
+  "goal.own": [],
+  "goal.unknown": [],
+  "corner.awarded": [
+    "avatar"
+  ],
+  "slide.cooldown": [
+    "name",
+    "seconds"
+  ],
+  "slide.cooldownOwnArea": [
+    "name",
+    "seconds"
+  ],
+  "goalKick.awarded": [
+    "avatar"
+  ],
+  "language.changed": [],
+  "language.failed": [],
+  "language.usage": [],
+  "access.invalidName.length": [],
+  "access.invalidName.mixed": [],
+  "access.invalidName.other": [],
+  "access.credentialsMissing": [],
+  "access.checking": [],
+  "access.joinPrompt": [],
+  "access.registrationReminder": [
+    "name"
+  ],
+  "access.authChecking": [],
+  "access.timeout": [],
+  "access.autoSuccess": [
+    "name"
+  ],
+  "access.authMismatch": [],
+  "access.loginCountdown": [
+    "name",
+    "seconds"
+  ],
+  "access.loginInstructions": [],
+  "access.nicknameRegistered": [],
+  "access.loginTimeout": [],
+  "access.register": [],
+  "access.autoFailed": [],
+  "access.registered": [
+    "name"
+  ],
+  "access.loggedIn": [
+    "name"
+  ],
+  "access.wrongPassword": [],
+  "access.accountNotFound": [],
+  "access.accountExists": [],
+  "access.weakPassword": [],
+  "access.providerDisabled": [],
+  "access.tooManyAttempts": [],
+  "access.profileFailed": [],
+  "access.databaseUnavailable": [],
+  "access.serverCredentialsUnavailable": [],
+  "access.failed": [],
+  "access.tooManyFailed": [],
+  "access.passwordUsage": [],
+  "access.alreadyLoggedIn": [],
+  "access.protected": [
+    "name"
+  ],
+  "password.changeUsage": [],
+  "password.recoveryUsage": [],
+  "password.changed": [],
+  "password.recovered": [
+    "password"
+  ],
+  "password.identityMismatch": [],
+  "password.unavailable": [],
+  "password.busy": [],
+  "password.manualRepair": [],
+  "password.protocolUnavailable": [],
+  "password.saveFailed": [],
+  "password.partial": [],
+  "password.failed": [],
+  "access.loginRequired": [],
+  "command.failed": [],
+  "network.timeout": [],
+  "command.invalid": [
+    "name"
+  ],
+  "command.adminOnly": [],
+  "command.cooldown": [
+    "seconds"
+  ],
+  "chat.closed": [],
+  "chat.muted": [
+    "seconds"
+  ],
+  "chat.player": [
+    "level",
+    "market",
+    "message",
+    "name",
+    "rank"
+  ],
+  "chat.role.admin": [],
+  "chat.role.management": [],
+  "chat.role.senior": [],
+  "chat.role.temporary": [],
+  "chat.slowMode": [
+    "message"
+  ],
+  "font.usage": [],
+  "font.current": [
+    "font"
+  ],
+  "font.changed": [
+    "font"
+  ],
+  "font.failed": [],
+  "font.busy": [],
+  "font.size.small": [],
+  "font.size.normal": [],
+  "gameCommand.usage": [
+    "usage"
+  ],
+  "gameCommand.changeFormationOnly": [],
+  "gameCommand.positionReleased": [],
+  "gameCommand.formationComplete": [],
+  "gameCommand.duration": [
+    "minutes"
+  ],
+  "gameCommand.afkCount": [
+    "count"
+  ],
+  "gameCommand.noStreak": [
+    "name"
+  ],
+  "gameCommand.streak": [
+    "avatar",
+    "count",
+    "team"
+  ],
+  "gameCommand.streakRecord": [
+    "count",
+    "names"
+  ],
+  "gameCommand.noStreakRecord": [],
+  "flow.formation.team": [
+    "avatar",
+    "formation",
+    "team"
+  ],
+  "flow.formation.yours": [
+    "avatar",
+    "formation"
+  ],
+  "flow.formation.role": [
+    "avatar",
+    "position"
+  ],
+  "formation.role.goalkeeper": [],
+  "formation.role.defender": [],
+  "formation.role.midfielder": [],
+  "formation.role.forward": [],
+  "formation.role.ml": [],
+  "formation.role.mr": [],
+  "voteBan.usage": [],
+  "redCard.banReason": [],
+  "positionViolation.banReason": [],
+  "banReport.title": [],
+  "banReport.field.operation": [],
+  "banReport.field.player": [],
+  "banReport.field.linked": [],
+  "banReport.field.moderator": [],
+  "banReport.field.reason": [],
+  "banReport.field.scope": [],
+  "banReport.field.date": [],
+  "banReport.field.unbanDate": [],
+  "banReport.system": [],
+  "banReport.yes": [],
+  "banReport.no": [],
+  "banReport.reason.redCard": [],
+  "banReport.reason.position": [],
+  "banReport.reason.vote": [],
+  "banReport.reason.roomLevel": [],
+  "voteBan.unavailable": [],
+  "voteBan.matchOnly": [],
+  "voteBan.playTimeRequired": [],
+  "voteBan.targetMissing": [],
+  "voteBan.self": [],
+  "voteBan.ownTeamOnly": [],
+  "voteBan.alreadyVoted": [],
+  "voteBan.resolving": [],
+  "voteBan.failed": [],
+  "voteBan.progress": [
+    "bar",
+    "minutes",
+    "name",
+    "percent"
+  ],
+  "voteBan.expired": [
+    "name"
+  ],
+  "voteBan.retrying": [],
+  "voteBan.banned": [
+    "minutes",
+    "name"
+  ],
+  "voteBan.kickReason": [],
+  "voteBan.entryDenied": [
+    "minutes"
+  ],
+  "community.discord": [
+    "discordUrl"
+  ],
+  "community.premium": [
+    "vipInfoUrl"
+  ],
+  "premium.positionVacant": [
+    "number"
+  ],
+  "premium.positionChanged": [
+    "name"
+  ],
+  "help.account": [],
+  "help.stats": [],
+  "help.chat": [],
+  "help.game": [],
+  "help.complaint": [],
+  "help.discord": [],
+  "help.intro": [
+    "name"
+  ],
+  "help.reminder": [],
+  "help.invalid": [],
+  "help.category": [
+    "commands",
+    "title"
+  ],
+  "help.notReady": [],
+  "leaderboard.title": [
+    "title"
+  ],
+  "leaderboard.row": [
+    "name",
+    "rank",
+    "unit",
+    "value"
+  ],
+  "leaderboard.self": [
+    "row"
+  ],
+  "leaderboard.unranked": [
+    "unit",
+    "value"
+  ],
+  "leaderboard.empty": [],
+  "leaderboard.usage": [
+    "command"
+  ],
+  "leaderboard.seasonPoints": [],
+  "leaderboard.motm": [],
+  "leaderboard.goals": [],
+  "leaderboard.assists": [],
+  "leaderboard.saves": [],
+  "leaderboard.cleanSheets": [],
+  "leaderboard.tackles": [],
+  "leaderboard.streak": [],
+  "leaderboard.unit.points": [],
+  "leaderboard.unit.awards": [],
+  "leaderboard.unit.goals": [],
+  "leaderboard.unit.assists": [],
+  "leaderboard.unit.saves": [],
+  "leaderboard.unit.cleanSheets": [],
+  "leaderboard.unit.tackles": [],
+  "leaderboard.unit.wins": [],
+  "help.usage.language": [],
+  "help.command.open": [],
+  "help.command.players": [],
+  "help.command.auth": [],
+  "help.command.afk": [],
+  "help.command.language": [],
+  "help.command.rank": [],
+  "help.command.teamChat": [],
+  "help.command.admin": [],
+  "help.command.toggleAdmin": [],
+  "help.command.kick": [],
+  "help.command.ban": [],
+  "help.command.clearbans": [],
+  "help.command.mute": [],
+  "help.command.unmute": [],
+  "help.command.muteall": [],
+  "help.command.unmuteall": [],
+  "help.command.roompassword": [],
+  "help.command.removeroompassword": [],
+  "help.command.showroompassword": [],
+  "help.command.register": [],
+  "help.command.login": [],
+  "help.command.passwordChange": [],
+  "help.command.passwordRecovery": [],
+  "help.command.selfStats": [],
+  "help.command.otherStats": [],
+  "help.command.seasonPoints": [],
+  "help.command.matchStar": [],
+  "help.command.goalKing": [],
+  "help.command.assistKing": [],
+  "help.command.saves": [],
+  "help.command.cleanSheets": [],
+  "help.command.steals": [],
+  "help.command.streakRecord": [],
+  "help.command.font": [],
+  "help.command.changePosition": [],
+  "help.command.formation": [],
+  "help.command.matchTime": [],
+  "help.command.afkPlayers": [],
+  "help.command.winStreak": [],
+  "help.command.callAdmin": [],
+  "help.command.voteKick": [],
+  "help.command.discord": [],
+  "help.command.premium": [],
+  "players.empty": [],
+  "auth.info": [
+    "auth",
+    "name"
+  ],
+  "afk.self": [
+    "name"
+  ],
+  "afk.on": [
+    "name"
+  ],
+  "afk.off": [
+    "name"
+  ],
+  "player.notFound": [
+    "usage"
+  ],
+  "teamChat.usage": [],
+  "teamChat.message": [
+    "message",
+    "name",
+    "team"
+  ],
+  "teamChat.adminMessage": [
+    "message",
+    "name",
+    "role",
+    "team"
+  ],
+  "teamChat.team.red": [],
+  "teamChat.team.blue": [],
+  "teamChat.team.spectators": [],
+  "offside.called": [],
+  "throwIn.awarded": [
+    "avatar"
+  ],
+  "throwIn.violation.entry": [],
+  "throwIn.violation.doubleTouch": [],
+  "throwIn.wrongTeam": [
+    "team"
+  ],
+  "admin.alert": [
+    "name",
+    "reason"
+  ],
+  "admin.sent": [],
+  "admin.none": [],
+  "admin.noReason": [],
+  "admin.kickDefault": [],
+  "admin.banDefault": [],
+  "admin.oneHourBanReason": [],
+  "admin.bansCleared": [],
+  "admin.bansClearPending": [],
+  "admin.banList.usage": [],
+  "admin.banList.page": [
+    "pages"
+  ],
+  "admin.banList.empty": [],
+  "admin.banList.title": [
+    "page",
+    "pages"
+  ],
+  "admin.banList.entry": [
+    "duration",
+    "name",
+    "number",
+    "reason"
+  ],
+  "admin.banList.hint": [],
+  "admin.unban.usage": [],
+  "admin.unban.listFirst": [],
+  "admin.unban.number": [],
+  "admin.unban.stale": [],
+  "admin.unban.success": [
+    "name"
+  ],
+  "admin.unban.pending": [
+    "name"
+  ],
+  "admin.muted": [
+    "minutes",
+    "name"
+  ],
+  "admin.unmuted": [
+    "name"
+  ],
+  "admin.chatClosed": [],
+  "admin.chatOpened": [],
+  "admin.roomPasswordUsage": [],
+  "admin.roomPasswordSet": [],
+  "admin.roomPasswordRemoved": [],
+  "admin.roomPasswordCurrent": [
+    "password"
+  ],
+  "admin.roomPasswordNone": [],
+  "freeKick.awarded": [
+    "avatar",
+    "team"
+  ],
+  "freeKick.goalDistance": [
+    "distance"
+  ],
+  "freeKick.timeWarning": [
+    "seconds",
+    "team"
+  ],
+  "throwIn.timeWarning": [
+    "seconds",
+    "team"
+  ],
+  "corner.timeWarning": [
+    "seconds",
+    "team"
+  ],
+  "goalKick.timeWarning": [
+    "seconds",
+    "team"
+  ],
+  "rank.position": [],
+  "position.none": [
+    "name"
+  ],
+  "position.selected": [
+    "name",
+    "role"
+  ],
+  "formation.positionWarning": [
+    "name",
+    "seconds"
+  ],
+  "position.role.defender": [],
+  "position.role.midfielder": [],
+  "position.role.forward": [],
+  "position.role.goalkeeper": [],
+  "rank.average": [],
+  "rank.name": [],
+  "rank.wins": [],
+  "rank.losses": [],
+  "rank.goals": [],
+  "rank.assists": [],
+  "rank.tackles": [],
+  "rank.saves": [],
+  "rank.cleanSheets": [],
+  "rank.motm": [],
+  "rank.next": [
+    "points",
+    "rank",
+    "target"
+  ],
+  "rank.highest": [
+    "points",
+    "rank"
+  ],
+  "rank.bronze": [],
+  "rank.unranked": [],
+  "rank.silver": [],
+  "rank.gold": [],
+  "rank.platinum": [],
+  "rank.diamond": [],
+  "rank.master": [],
+  "rank.legend": [],
+  "rank.unreachable": [],
+  "rank.usage": [],
+  "rank.loading": [],
+  "flow.littleMatch.started": [
+    "goals"
+  ],
+  "flow.littleMatch.remixed": [],
+  "flow.littleMatch.minimumPlayers": [
+    "count"
+  ],
+  "flow.captain.signup": [
+    "seconds"
+  ],
+  "flow.captain.notEnough": [],
+  "flow.captain.alreadyCandidate": [],
+  "flow.captain.candidateAdded": [
+    "name"
+  ],
+  "flow.captain.selected": [
+    "blue",
+    "red"
+  ],
+  "flow.matchCaptain.left": [],
+  "flow.matchCaptain.signup": [
+    "name"
+  ],
+  "flow.matchCaptain.selecting": [],
+  "flow.matchCaptain.selected": [
+    "name"
+  ],
+  "flow.team.red": [],
+  "flow.team.blue": [],
+  "flow.draft.turn": [
+    "team"
+  ],
+  "flow.draft.exclusive": [
+    "seconds"
+  ],
+  "flow.draft.teamAccess": [],
+  "flow.draft.notYourTurn": [],
+  "flow.draft.invalidPlayer": [],
+  "flow.draft.playerSelected": [
+    "captain",
+    "player"
+  ],
+  "flow.draft.returnedToPool": [],
+  "flow.formation.positions": [],
+  "flow.match.started": [
+    "blue",
+    "red"
+  ],
+  "flow.match.vacancy": [
+    "name"
+  ],
+  "flow.match.shortHanded": [
+    "icon",
+    "team"
+  ],
+  "flow.matchPick.players": [
+    "icon",
+    "players"
+  ],
+  "flow.matchPick.time": [
+    "icon",
+    "seconds"
+  ],
+  "flow.matchPick.captainOnly": [],
+  "shootout.started": [],
+  "shootout.turn": [
+    "name",
+    "number",
+    "seconds",
+    "team"
+  ],
+  "shootout.result": [
+    "blue",
+    "name",
+    "red",
+    "result"
+  ],
+  "shootout.finished": [
+    "blue",
+    "red",
+    "team"
+  ],
+  "shootout.runup": [
+    "name"
+  ],
+  "matchRating.summary": [
+    "assists",
+    "completedPasses",
+    "compliance",
+    "expectedAssists",
+    "expectedGoals",
+    "goals",
+    "losses",
+    "minutes",
+    "passes",
+    "position",
+    "rating",
+    "shotSummary",
+    "tackles"
+  ],
+  "matchRating.shots": [
+    "shots",
+    "shotsOnTarget"
+  ],
+  "matchRating.saves": [
+    "saves"
+  ],
+  "matchRating.playerOfTheMatch": [
+    "name",
+    "rating"
+  ],
+  "matchRating.role.goalkeeper": [],
+  "matchRating.role.defender": [],
+  "matchRating.role.midfielder": [],
+  "matchRating.role.forward": [],
+  "foul.called": [
+    "team"
+  ],
+  "referee.card.yellow": [
+    "name"
+  ],
+  "referee.card.red": [
+    "name"
+  ],
+  "referee.card.warning": [
+    "name"
+  ],
+  "matchEnd.winner": [
+    "team"
+  ],
+  "matchEnd.winStreak": [
+    "count",
+    "team"
+  ],
+  "gameplay.sub.enter": [],
+  "gameplay.sub.enterPosition": [
+    "position"
+  ],
+  "gameplay.sub.wait": [],
+  "gameplay.sub.start": [],
+  "gameplay.sub.resume": [],
+  "gameplay.advantage.start": [],
+  "gameplay.advantage.played": [],
+  "gameplay.penalty.approach": [
+    "name"
+  ],
+  "gameplay.penalty.wait": [
+    "name",
+    "seconds"
+  ],
+  "gameplay.penalty.go": [
+    "name"
+  ],
+  "gameplay.penalty.cancelled": [],
+  "gameplay.team.noVacancy": [],
+  "gameplay.position.privateWarning": [
+    "name"
+  ],
+  "gameplay.position.return": [
+    "count"
+  ],
+  "gameplay.foul.warning": [
+    "text"
+  ],
+  "gameplay.shortHanded.complete": [],
+  "gameplay.shortHanded.waiting": [],
+  "gameplay.shortHanded.hint": [],
+  "afk.err.minStay": [],
+  "afk.err.joinGrace": [],
+  "afk.err.cooldown": [],
+  "afk.err.inMatch": [
+    "name"
+  ],
+  "afk.err.phase": [],
+  "afk.err.limit": [],
+  "afk.kickReason": [],
+  "afk.reconnectKick": [],
+  "command.ownerOnly": [],
+  "admin.vipGranted": [
+    "days",
+    "expires",
+    "name"
+  ],
+  "admin.vipTargetLogin": [],
+  "admin.vipUnavailable": [],
+  "admin.vipBusy": [],
+  "admin.vipFailed": [],
+  "admin.vipChoice": [
+    "days",
+    "name",
+    "remaining"
+  ],
+  "admin.vipRemaining": [
+    "days",
+    "hours",
+    "minutes"
+  ],
+  "admin.vipSet": [
+    "days",
+    "expires",
+    "name"
+  ],
+  "admin.vipChoiceInvalid": [],
+  "admin.vipChoiceExpired": [],
+  "admin.vipTargetChanged": [],
+  "formation.role.gk": [],
+  "formation.role.dl": [],
+  "formation.role.dr": [],
+  "formation.role.dcl": [],
+  "formation.role.dcr": [],
+  "formation.role.dml": [],
+  "formation.role.dmr": [],
+  "formation.role.mc": [],
+  "formation.role.st": [],
+  "career.title": [
+    "title"
+  ],
+  "career.identity": [
+    "name",
+    "position",
+    "rank"
+  ],
+  "career.value": [
+    "value"
+  ],
+  "career.peak": [
+    "value"
+  ],
+  "career.change": [
+    "percent",
+    "value"
+  ],
+  "career.change5": [
+    "value"
+  ],
+  "career.ranking": [
+    "rank",
+    "total"
+  ],
+  "career.trend": [
+    "value"
+  ],
+  "career.sample": [
+    "count",
+    "target"
+  ],
+  "career.empty": [],
+  "career.provisional": [],
+  "career.established": [],
+  "career.ovr": [
+    "status",
+    "value"
+  ],
+  "career.attribute": [
+    "name",
+    "value"
+  ],
+  "career.level": [
+    "value"
+  ],
+  "career.average": [
+    "value"
+  ],
+  "career.leaderboard.row": [
+    "name",
+    "rank",
+    "value"
+  ],
+  "career.compare.usage": [],
+  "career.compare.row": [
+    "name",
+    "ovr",
+    "position",
+    "rating",
+    "value"
+  ],
+  "career.career_not_found": [],
+  "career.career_ambiguous": [],
+  "career.career_unavailable": [],
+  "career.error": [],
+  "career.notice.change": [
+    "after",
+    "before",
+    "change"
+  ],
+  "career.notice.down": [
+    "after",
+    "before",
+    "change"
+  ],
+  "career.notice.same": [
+    "after"
+  ],
+  "career.notice.record": [
+    "value"
+  ],
+  "career.form.results": [
+    "value"
+  ],
+  "career.form.ratings": [
+    "value"
+  ],
+  "career.form.average": [
+    "value"
+  ],
+  "career.form.status": [
+    "value"
+  ],
+  "career.trend.up": [],
+  "career.trend.down": [],
+  "career.trend.stable": [],
+  "career.trend.insufficient": [],
+  "career.result.win": [],
+  "career.result.draw": [],
+  "career.result.loss": [],
+  "career.form.extraordinary": [],
+  "career.form.good": [],
+  "career.form.stable": [],
+  "career.form.poor": [],
+  "career.form.declining": [],
+  "career.form.insufficient": [],
+  "career.attribute.shooting": [],
+  "career.attribute.passing": [],
+  "career.attribute.defending": [],
+  "career.attribute.goalkeeping": [],
+  "career.attribute.positioning": [],
+  "career.attribute.discipline": [],
+  "career.attribute.consistency": [],
+  "career.title.bonservis": [],
+  "career.title.rekor": [],
+  "career.title.kariyer": [],
+  "career.title.kart": [],
+  "career.title.form": [],
+  "career.title.market": [],
+  "career.title.yukselenler": [],
+  "career.title.dusenler": [],
+  "career.title.karsilastir": [],
+  "career.help.bonservis": [],
+  "career.help.market": [],
+  "career.help.yukselenler": [],
+  "career.help.dusenler": [],
+  "career.help.rekor": [],
+  "career.help.karsilastir": [],
+  "career.help.form": [],
+  "career.help.kart": [],
+  "career.help.kariyer": [],
+  "career.levelProgress": [
+    "bar",
+    "level",
+    "nextLevelXp",
+    "percent",
+    "xp"
+  ]
+}

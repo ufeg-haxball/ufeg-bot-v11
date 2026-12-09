@@ -1,0 +1,342 @@
+{
+  "grup": "Seviye, sıralama ve istatistik",
+  "aciklama": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+  "mesajlar": {
+    "career.levelProgress": {
+      "neZaman": "Başarılı giriş/kayıt karşılamasının ardından yalnız ilgili oyuncuya seviye, toplam XP/DP ve yüzde barı gönderilir. Maç sonu XP/SP kazanım mesajı değildir.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj",
+      "tr": "▸ Seviye {level}  {bar}  %{percent}  ({xp}/{nextLevelXp} DP)",
+      "en": "▸ Level {level}  {bar}  {percent}%  ({xp}/{nextLevelXp} XP)"
+    },
+    "rank.elite": {
+      "neZaman": "!rank/!stats kartı veya genel sohbet rütbe etiketinin çeviri parçası; bağımsız anons değildir. Rütbe seçimi SP eşiklerine, kart değerleri hesap istatistiklerine bağlıdır.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Şampiyon",
+      "en": "Champion"
+    },
+    "leaderboard.title": {
+      "neZaman": "Bir istatistik liderlik komutu çalıştırıldığında kişisel cevap panelinin başlığı.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj",
+      "tr": "🏆 {title} · İlk 5",
+      "en": "🏆 {title} · Top 5"
+    },
+    "leaderboard.row": {
+      "neZaman": "Liderlik panelinde ilk beşteki her kullanıcı için sıra, nick, değer ve birim satırı.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj",
+      "tr": "{rank}. {name} · {value} {unit}",
+      "en": "{rank}. {name} · {value} {unit}"
+    },
+    "leaderboard.self": {
+      "neZaman": "Liderlik panelinde sorgulayan ilk beşte değil fakat sıralaması varsa kişisel sıra satırı.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj",
+      "tr": "▸ Sıran › {row}",
+      "en": "▸ Your rank › {row}"
+    },
+    "leaderboard.unranked": {
+      "neZaman": "Liderlik panelinde sorgulayan için henüz sıra yoksa kişisel kayıtsız durum satırı.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj",
+      "tr": "▸ Henüz sıralamada değilsin · {value} {unit}",
+      "en": "▸ You're not ranked yet · {value} {unit}"
+    },
+    "leaderboard.empty": {
+      "neZaman": "İstatistik liderlik sorgusunda hiç kayıt yoksa panelin boş liste açıklaması.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj",
+      "tr": "▸ Henüz istatistik yok.",
+      "en": "▸ No stats recorded yet."
+    },
+    "leaderboard.usage": {
+      "neZaman": "Argüman kabul etmeyen liderlik komutuna argüman verilirse yalnız yazana kullanım yönergesi.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj",
+      "tr": "✖ Kullanım › {command}",
+      "en": "✖ Usage › {command}"
+    },
+    "leaderboard.seasonPoints": {
+      "neZaman": "İlgili istatistik liderlik komutunun başlık/birim parçası; sonuç yalnız komutu yazana özel panelde birleştirilir.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Sezon puanı sıralaması",
+      "en": "Season points leaderboard"
+    },
+    "leaderboard.motm": {
+      "neZaman": "İlgili istatistik liderlik komutunun başlık/birim parçası; sonuç yalnız komutu yazana özel panelde birleştirilir.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Maçın yıldızı sıralaması",
+      "en": "Player of the match leaderboard"
+    },
+    "leaderboard.goals": {
+      "neZaman": "İlgili istatistik liderlik komutunun başlık/birim parçası; sonuç yalnız komutu yazana özel panelde birleştirilir.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Gol krallığı",
+      "en": "Top goalscorers"
+    },
+    "leaderboard.assists": {
+      "neZaman": "İlgili istatistik liderlik komutunun başlık/birim parçası; sonuç yalnız komutu yazana özel panelde birleştirilir.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Asist krallığı",
+      "en": "Top assists"
+    },
+    "leaderboard.saves": {
+      "neZaman": "İlgili istatistik liderlik komutunun başlık/birim parçası; sonuç yalnız komutu yazana özel panelde birleştirilir.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Kurtarış sıralaması",
+      "en": "Save leaderboard"
+    },
+    "leaderboard.cleanSheets": {
+      "neZaman": "İlgili istatistik liderlik komutunun başlık/birim parçası; sonuç yalnız komutu yazana özel panelde birleştirilir.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Gol yemeden bitirilen maçlar",
+      "en": "Clean-sheet leaderboard"
+    },
+    "leaderboard.tackles": {
+      "neZaman": "İlgili istatistik liderlik komutunun başlık/birim parçası; sonuç yalnız komutu yazana özel panelde birleştirilir.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Top çalma sıralaması",
+      "en": "Ball-steal leaderboard"
+    },
+    "leaderboard.streak": {
+      "neZaman": "İlgili istatistik liderlik komutunun başlık/birim parçası; sonuç yalnız komutu yazana özel panelde birleştirilir.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Galibiyet serisi rekoru",
+      "en": "Win-streak records"
+    },
+    "leaderboard.unit.points": {
+      "neZaman": "İlgili istatistik liderlik komutunun başlık/birim parçası; sonuç yalnız komutu yazana özel panelde birleştirilir.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "puan",
+      "en": "points"
+    },
+    "leaderboard.unit.awards": {
+      "neZaman": "İlgili istatistik liderlik komutunun başlık/birim parçası; sonuç yalnız komutu yazana özel panelde birleştirilir.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "kez maçın yıldızı",
+      "en": "POTM awards"
+    },
+    "leaderboard.unit.goals": {
+      "neZaman": "İlgili istatistik liderlik komutunun başlık/birim parçası; sonuç yalnız komutu yazana özel panelde birleştirilir.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "gol",
+      "en": "goals"
+    },
+    "leaderboard.unit.assists": {
+      "neZaman": "İlgili istatistik liderlik komutunun başlık/birim parçası; sonuç yalnız komutu yazana özel panelde birleştirilir.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "asist",
+      "en": "assists"
+    },
+    "leaderboard.unit.saves": {
+      "neZaman": "İlgili istatistik liderlik komutunun başlık/birim parçası; sonuç yalnız komutu yazana özel panelde birleştirilir.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "kurtarış",
+      "en": "saves"
+    },
+    "leaderboard.unit.cleanSheets": {
+      "neZaman": "İlgili istatistik liderlik komutunun başlık/birim parçası; sonuç yalnız komutu yazana özel panelde birleştirilir.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "clean sheet",
+      "en": "clean sheets"
+    },
+    "leaderboard.unit.tackles": {
+      "neZaman": "İlgili istatistik liderlik komutunun başlık/birim parçası; sonuç yalnız komutu yazana özel panelde birleştirilir.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "top çalma",
+      "en": "ball steals"
+    },
+    "leaderboard.unit.wins": {
+      "neZaman": "İlgili istatistik liderlik komutunun başlık/birim parçası; sonuç yalnız komutu yazana özel panelde birleştirilir.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "ardışık galibiyet",
+      "en": "consecutive wins"
+    },
+    "rank.position": {
+      "neZaman": "!rank/!stats kartı veya genel sohbet rütbe etiketinin çeviri parçası; bağımsız anons değildir. Rütbe seçimi SP eşiklerine, kart değerleri hesap istatistiklerine bağlıdır.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "MEVKİ",
+      "en": "POSITION"
+    },
+    "rank.average": {
+      "neZaman": "!rank/!stats kartı veya genel sohbet rütbe etiketinin çeviri parçası; bağımsız anons değildir. Rütbe seçimi SP eşiklerine, kart değerleri hesap istatistiklerine bağlıdır.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "ORT. PUAN",
+      "en": "AVG."
+    },
+    "rank.name": {
+      "neZaman": "!rank/!stats kartı veya genel sohbet rütbe etiketinin çeviri parçası; bağımsız anons değildir. Rütbe seçimi SP eşiklerine, kart değerleri hesap istatistiklerine bağlıdır.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "İSİM",
+      "en": "NAME"
+    },
+    "rank.wins": {
+      "neZaman": "!rank/!stats kartı veya genel sohbet rütbe etiketinin çeviri parçası; bağımsız anons değildir. Rütbe seçimi SP eşiklerine, kart değerleri hesap istatistiklerine bağlıdır.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "GALİBİYET",
+      "en": "WINS"
+    },
+    "rank.losses": {
+      "neZaman": "!rank/!stats kartı veya genel sohbet rütbe etiketinin çeviri parçası; bağımsız anons değildir. Rütbe seçimi SP eşiklerine, kart değerleri hesap istatistiklerine bağlıdır.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "MAĞLUBİYET",
+      "en": "LOSSES"
+    },
+    "rank.goals": {
+      "neZaman": "!rank/!stats kartı veya genel sohbet rütbe etiketinin çeviri parçası; bağımsız anons değildir. Rütbe seçimi SP eşiklerine, kart değerleri hesap istatistiklerine bağlıdır.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "GOL",
+      "en": "GOALS"
+    },
+    "rank.assists": {
+      "neZaman": "!rank/!stats kartı veya genel sohbet rütbe etiketinin çeviri parçası; bağımsız anons değildir. Rütbe seçimi SP eşiklerine, kart değerleri hesap istatistiklerine bağlıdır.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "ASİST",
+      "en": "ASSISTS"
+    },
+    "rank.tackles": {
+      "neZaman": "!rank/!stats kartı veya genel sohbet rütbe etiketinin çeviri parçası; bağımsız anons değildir. Rütbe seçimi SP eşiklerine, kart değerleri hesap istatistiklerine bağlıdır.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "T. ÇALMA",
+      "en": "TACKLES"
+    },
+    "rank.saves": {
+      "neZaman": "!rank/!stats kartı veya genel sohbet rütbe etiketinin çeviri parçası; bağımsız anons değildir. Rütbe seçimi SP eşiklerine, kart değerleri hesap istatistiklerine bağlıdır.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "KURTARIŞ",
+      "en": "SAVES"
+    },
+    "rank.cleanSheets": {
+      "neZaman": "!rank/!stats kartı veya genel sohbet rütbe etiketinin çeviri parçası; bağımsız anons değildir. Rütbe seçimi SP eşiklerine, kart değerleri hesap istatistiklerine bağlıdır.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "CS",
+      "en": "CS"
+    },
+    "rank.motm": {
+      "neZaman": "!rank/!stats kartı veya genel sohbet rütbe etiketinin çeviri parçası; bağımsız anons değildir. Rütbe seçimi SP eşiklerine, kart değerleri hesap istatistiklerine bağlıdır.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "M. YILDIZI",
+      "en": "POTM"
+    },
+    "rank.next": {
+      "neZaman": "!rank/!stats kartında bir sonraki rütbe varsa SP ilerleme satırı olarak kullanılır.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj",
+      "tr": "▸ Sonraki rütbe › {rank} ({points}/{target} SP)",
+      "en": "▸ Next rank › {rank} ({points}/{target} SP)"
+    },
+    "rank.highest": {
+      "neZaman": "!rank/!stats kartında en yüksek rütbeye ulaşılmışsa alt ilerleme satırı.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj",
+      "tr": "▸ En yüksek rütbe › {rank} ({points} SP)",
+      "en": "▸ Top rank › {rank} ({points} SP)"
+    },
+    "rank.bronze": {
+      "neZaman": "!rank/!stats kartı veya genel sohbet rütbe etiketinin çeviri parçası; bağımsız anons değildir. Rütbe seçimi SP eşiklerine, kart değerleri hesap istatistiklerine bağlıdır.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Amatör",
+      "en": "Amateur"
+    },
+    "rank.unranked": {
+      "neZaman": "!rank/!stats kartı veya genel sohbet rütbe etiketinin çeviri parçası; bağımsız anons değildir. Rütbe seçimi SP eşiklerine, kart değerleri hesap istatistiklerine bağlıdır.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Çaylak",
+      "en": "Rookie"
+    },
+    "rank.silver": {
+      "neZaman": "!rank/!stats kartı veya genel sohbet rütbe etiketinin çeviri parçası; bağımsız anons değildir. Rütbe seçimi SP eşiklerine, kart değerleri hesap istatistiklerine bağlıdır.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Altyapı",
+      "en": "Academy"
+    },
+    "rank.gold": {
+      "neZaman": "!rank/!stats kartı veya genel sohbet rütbe etiketinin çeviri parçası; bağımsız anons değildir. Rütbe seçimi SP eşiklerine, kart değerleri hesap istatistiklerine bağlıdır.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Profesyonel",
+      "en": "Pro"
+    },
+    "rank.platinum": {
+      "neZaman": "!rank/!stats kartı veya genel sohbet rütbe etiketinin çeviri parçası; bağımsız anons değildir. Rütbe seçimi SP eşiklerine, kart değerleri hesap istatistiklerine bağlıdır.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Yıldız",
+      "en": "Star"
+    },
+    "rank.diamond": {
+      "neZaman": "!rank/!stats kartı veya genel sohbet rütbe etiketinin çeviri parçası; bağımsız anons değildir. Rütbe seçimi SP eşiklerine, kart değerleri hesap istatistiklerine bağlıdır.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Süperstar",
+      "en": "Superstar"
+    },
+    "rank.master": {
+      "neZaman": "!rank/!stats kartı veya genel sohbet rütbe etiketinin çeviri parçası; bağımsız anons değildir. Rütbe seçimi SP eşiklerine, kart değerleri hesap istatistiklerine bağlıdır.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Maestro",
+      "en": "Maestro"
+    },
+    "rank.legend": {
+      "neZaman": "!rank/!stats kartı veya genel sohbet rütbe etiketinin çeviri parçası; bağımsız anons değildir. Rütbe seçimi SP eşiklerine, kart değerleri hesap istatistiklerine bağlıdır.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Efsane",
+      "en": "Legend"
+    },
+    "rank.unreachable": {
+      "neZaman": "!rank/!stats kartı veya genel sohbet rütbe etiketinin çeviri parçası; bağımsız anons değildir. Rütbe seçimi SP eşiklerine, kart değerleri hesap istatistiklerine bağlıdır.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Ölümsüz",
+      "en": "Immortal"
+    },
+    "rank.usage": {
+      "neZaman": "!rank / !stats argümanları geçersizse yalnız sorgulayana kullanım hatası.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj",
+      "tr": "✖ Kullanım › !rank [id]",
+      "en": "✖ Usage › !rank [id]"
+    },
+    "rank.loading": {
+      "neZaman": "İstatistik sorgulanan oyuncunun hesap verisi yüklenmemişse yalnız sorgulayana bilgi.",
+      "amac": "Oyuncunun ilerlemesini ve istatistiklerini okunur hâle getirir.",
+      "tur": "mesaj",
+      "tr": "✖ Oyuncunun hesabı henüz yüklenmedi.",
+      "en": "✖ That player's account hasn't loaded yet."
+    }
+  }
+}

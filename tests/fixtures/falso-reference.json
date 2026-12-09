@@ -1,0 +1,971 @@
+[
+ {
+  "frame": 920,
+  "type": "normal",
+  "turnDeltasRad": [
+   -0.00177,
+   0.00294,
+   0.007412
+  ],
+  "launchVelocity": [
+   0.410884,
+   -8.775636
+  ],
+  "actualGravity": 0.006731,
+  "actualSign": 1,
+  "naturalEnd": true,
+  "actualTicks": 94
+ },
+ {
+  "frame": 1707,
+  "type": "normal",
+  "turnDeltasRad": [
+   -0.023257,
+   -0.024327,
+   -0.025407
+  ],
+  "launchVelocity": [
+   7.823963,
+   -2.298491
+  ],
+  "actualGravity": 0.017375,
+  "actualSign": -1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 2578,
+  "type": "serbest_vurus",
+  "turnDeltasRad": [
+   -0.030072,
+   -0.03103,
+   -0.032086
+  ],
+  "launchVelocity": [
+   16.266365,
+   4.779402
+  ],
+  "actualGravity": 0.024576,
+  "actualSign": -1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 3020,
+  "type": "normal",
+  "turnDeltasRad": [
+   0.045174,
+   0.045275,
+   0.045549
+  ],
+  "launchVelocity": [
+   6.199464,
+   4.807121
+  ],
+  "actualGravity": 0.033831,
+  "actualSign": 1,
+  "naturalEnd": true,
+  "actualTicks": 85
+ },
+ {
+  "frame": 3260,
+  "type": "normal",
+  "turnDeltasRad": [
+   -0.043039,
+   -0.044731,
+   -0.044276
+  ],
+  "launchVelocity": [
+   7.05914,
+   7.073344
+  ],
+  "actualGravity": 0.034032,
+  "actualSign": -1,
+  "naturalEnd": true,
+  "actualTicks": 109
+ },
+ {
+  "frame": 4033,
+  "type": "normal",
+  "turnDeltasRad": [
+   -0.036861,
+   -0.037249,
+   -0.037699
+  ],
+  "launchVelocity": [
+   -7.640069,
+   7.417553
+  ],
+  "actualGravity": 0.027415,
+  "actualSign": -1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 4579,
+  "type": "normal",
+  "turnDeltasRad": [
+   -0.032828,
+   -0.033831,
+   -0.034883
+  ],
+  "launchVelocity": [
+   8.777225,
+   -0.913519
+  ],
+  "actualGravity": 0.025273,
+  "actualSign": -1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 5063,
+  "type": "normal",
+  "turnDeltasRad": [
+   -0.057278,
+   -0.058119,
+   -0.05979
+  ],
+  "launchVelocity": [
+   4.971987,
+   -6.809308
+  ],
+  "actualGravity": 0.047369,
+  "actualSign": -1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 5302,
+  "type": "normal",
+  "turnDeltasRad": [
+   0.00914,
+   0.009268,
+   0.009404
+  ],
+  "launchVelocity": [
+   -12.380111,
+   -0.291142
+  ],
+  "actualGravity": 0.007685,
+  "actualSign": 1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 6367,
+  "type": "kale_vurusu",
+  "turnDeltasRad": [
+   -0.068325,
+   -0.066049,
+   -0.063027
+  ],
+  "launchVelocity": [
+   -20.72114,
+   -0.126533
+  ],
+  "actualGravity": 0.030351,
+  "actualSign": -1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 6901,
+  "type": "normal",
+  "turnDeltasRad": [
+   0.036494,
+   0.037323,
+   0.038008
+  ],
+  "launchVelocity": [
+   -3.318315,
+   -8.26241
+  ],
+  "actualGravity": 0.028061,
+  "actualSign": 1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 7340,
+  "type": "kale_vurusu",
+  "turnDeltasRad": [
+   -0.009331,
+   -0.012949,
+   -0.016508
+  ],
+  "launchVelocity": [
+   15.669976,
+   10.104261
+  ],
+  "actualGravity": 0.007226,
+  "actualSign": -1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 7857,
+  "type": "normal",
+  "turnDeltasRad": [
+   0.058195,
+   0.059615,
+   0.060664
+  ],
+  "launchVelocity": [
+   -1.982618,
+   -8.285336
+  ],
+  "actualGravity": 0.048897,
+  "actualSign": 1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 8130,
+  "type": "normal",
+  "turnDeltasRad": [
+   0.025527,
+   0.023065,
+   0.020775
+  ],
+  "launchVelocity": [
+   9.78989,
+   -0.564489
+  ],
+  "actualGravity": 0.014394,
+  "actualSign": 1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 10200,
+  "type": "normal",
+  "turnDeltasRad": [
+   0.036387,
+   0.031618,
+   0.022478
+  ],
+  "launchVelocity": [
+   2.660601,
+   -9.999146
+  ],
+  "actualGravity": 0.029242,
+  "actualSign": 1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 10493,
+  "type": "normal",
+  "turnDeltasRad": [
+   -0.020351,
+   -0.021624,
+   -0.022914
+  ],
+  "launchVelocity": [
+   9.123394,
+   1.221121
+  ],
+  "actualGravity": 0.016596,
+  "actualSign": -1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 10778,
+  "type": "korner",
+  "turnDeltasRad": [
+   0.02191,
+   0.025608,
+   0.028822
+  ],
+  "launchVelocity": [
+   -3.288775,
+   -10.971087
+  ],
+  "actualGravity": 0.022077,
+  "actualSign": 1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 11685,
+  "type": "normal",
+  "turnDeltasRad": [
+   0.028187,
+   0.031365,
+   0.034304
+  ],
+  "launchVelocity": [
+   0.567619,
+   -8.462419
+  ],
+  "actualGravity": 0.026122,
+  "actualSign": 1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 12422,
+  "type": "korner",
+  "turnDeltasRad": [
+   0.059316,
+   0.060384,
+   0.061418
+  ],
+  "launchVelocity": [
+   -5.268814,
+   -9.684741
+  ],
+  "actualGravity": 0.051854,
+  "actualSign": 1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 13051,
+  "type": "normal",
+  "turnDeltasRad": [
+   0.04878,
+   0.049363,
+   0.050088
+  ],
+  "launchVelocity": [
+   -6.018609,
+   5.234859
+  ],
+  "actualGravity": 0.037352,
+  "actualSign": 1,
+  "naturalEnd": true,
+  "actualTicks": 86
+ },
+ {
+  "frame": 13777,
+  "type": "korner",
+  "turnDeltasRad": [
+   0.062478,
+   0.063463,
+   0.064564
+  ],
+  "launchVelocity": [
+   -6.529141,
+   -8.445221
+  ],
+  "actualGravity": 0.049427,
+  "actualSign": 1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 14086,
+  "type": "korner",
+  "turnDeltasRad": [
+   -0.035768,
+   -0.039079,
+   -0.042246
+  ],
+  "launchVelocity": [
+   1.483433,
+   -14.335606
+  ],
+  "actualGravity": 0.032357,
+  "actualSign": -1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 14573,
+  "type": "kale_vurusu",
+  "turnDeltasRad": [
+   0.061202,
+   0.062812,
+   0.063651
+  ],
+  "launchVelocity": [
+   -19.559811,
+   -6.840719
+  ],
+  "actualGravity": 0.02814,
+  "actualSign": 1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 14730,
+  "type": "normal",
+  "turnDeltasRad": [
+   -0.025766,
+   -0.029257,
+   -0.024899
+  ],
+  "launchVelocity": [
+   -9.832595,
+   -5.808007
+  ],
+  "actualGravity": 0.02273,
+  "actualSign": -1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 15025,
+  "type": "normal",
+  "turnDeltasRad": [
+   0.014834,
+   0.018688,
+   0.02219
+  ],
+  "launchVelocity": [
+   -11.702544,
+   4.430535
+  ],
+  "actualGravity": 0.017089,
+  "actualSign": 1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 15306,
+  "type": "kale_vurusu",
+  "turnDeltasRad": [
+   -0.039749,
+   -0.042324,
+   -0.044893
+  ],
+  "launchVelocity": [
+   12.683068,
+   6.459113
+  ],
+  "actualGravity": 0.019646,
+  "actualSign": -1,
+  "naturalEnd": true,
+  "actualTicks": 153
+ },
+ {
+  "frame": 16004,
+  "type": "normal",
+  "turnDeltasRad": [
+   0.039226,
+   0.039427,
+   0.039782
+  ],
+  "launchVelocity": [
+   9.23852,
+   1.217901
+  ],
+  "actualGravity": 0.032754,
+  "actualSign": 1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 16965,
+  "type": "normal",
+  "turnDeltasRad": [
+   -0.008005,
+   -0.012695,
+   -0.017205
+  ],
+  "launchVelocity": [
+   4.700832,
+   -10.472302
+  ],
+  "actualGravity": 0.013749,
+  "actualSign": -1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 18288,
+  "type": "normal",
+  "turnDeltasRad": [
+   0.010936,
+   0.011172,
+   0.008718
+  ],
+  "launchVelocity": [
+   -14.460216,
+   -3.728869
+  ],
+  "actualGravity": 0.00785,
+  "actualSign": 1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 18789,
+  "type": "serbest_vurus",
+  "turnDeltasRad": [
+   -0.023862,
+   -0.023106,
+   -0.022488
+  ],
+  "launchVelocity": [
+   16.918301,
+   -1.099279
+  ],
+  "actualGravity": 0.017227,
+  "actualSign": -1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 19944,
+  "type": "normal",
+  "turnDeltasRad": [
+   0.022449,
+   0.022635,
+   0.022288
+  ],
+  "launchVelocity": [
+   -14.676727,
+   -0.161161
+  ],
+  "actualGravity": 0.017951,
+  "actualSign": 1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 20161,
+  "type": "normal",
+  "turnDeltasRad": [
+   -0.069611,
+   -0.070449,
+   -0.070687
+  ],
+  "launchVelocity": [
+   -9.588861,
+   -0.410911
+  ],
+  "actualGravity": 0.05596,
+  "actualSign": -1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 21127,
+  "type": "korner",
+  "turnDeltasRad": [
+   -0.065015,
+   -0.066053,
+   -0.066714
+  ],
+  "launchVelocity": [
+   2.241565,
+   -15.37864
+  ],
+  "actualGravity": 0.052141,
+  "actualSign": -1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 21792,
+  "type": "serbest_vurus",
+  "turnDeltasRad": [
+   0.046996,
+   0.046561,
+   0.046355
+  ],
+  "launchVelocity": [
+   14.056559,
+   -6.351822
+  ],
+  "actualGravity": 0.035499,
+  "actualSign": 1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 22232,
+  "type": "normal",
+  "turnDeltasRad": [
+   -0.015082,
+   -0.015877,
+   -0.016698
+  ],
+  "launchVelocity": [
+   7.341814,
+   -4.651128
+  ],
+  "actualGravity": 0.01139,
+  "actualSign": -1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 22940,
+  "type": "korner",
+  "turnDeltasRad": [
+   0.044312,
+   0.047159,
+   0.038122
+  ],
+  "launchVelocity": [
+   3.370799,
+   13.451201
+  ],
+  "actualGravity": 0.036114,
+  "actualSign": 1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 23087,
+  "type": "normal",
+  "turnDeltasRad": [
+   -0.050807,
+   -0.053823,
+   -0.053487
+  ],
+  "launchVelocity": [
+   -3.095461,
+   9.6424
+  ],
+  "actualGravity": 0.04354,
+  "actualSign": -1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 23355,
+  "type": "normal",
+  "turnDeltasRad": [
+   -0.054356,
+   -0.05529,
+   -0.056357
+  ],
+  "launchVelocity": [
+   -0.969648,
+   -7.637906
+  ],
+  "actualGravity": 0.042648,
+  "actualSign": -1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 23739,
+  "type": "korner",
+  "turnDeltasRad": [
+   0.066204,
+   0.067112,
+   0.067656
+  ],
+  "launchVelocity": [
+   -1.936991,
+   -11.051369
+  ],
+  "actualGravity": 0.052913,
+  "actualSign": 1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 23898,
+  "type": "kale_vurusu",
+  "turnDeltasRad": [
+   -0.053943,
+   -0.055996,
+   -0.058038
+  ],
+  "launchVelocity": [
+   13.947169,
+   6.091312
+  ],
+  "actualGravity": 0.025392,
+  "actualSign": -1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 24179,
+  "type": "normal",
+  "turnDeltasRad": [
+   -0.01695,
+   -0.012674,
+   -0.008554
+  ],
+  "launchVelocity": [
+   -7.914712,
+   -10.438367
+  ],
+  "actualGravity": 0.006771,
+  "actualSign": -1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 25086,
+  "type": "normal",
+  "turnDeltasRad": [
+   -0.021714,
+   -0.023169,
+   -0.024608
+  ],
+  "launchVelocity": [
+   -10.401837,
+   4.415558
+  ],
+  "actualGravity": 0.019378,
+  "actualSign": -1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 25974,
+  "type": "kale_vurusu",
+  "turnDeltasRad": [
+   0.033279,
+   0.034991,
+   0.036766
+  ],
+  "launchVelocity": [
+   9.978516,
+   -11.284552
+  ],
+  "actualGravity": 0.016091,
+  "actualSign": 1,
+  "naturalEnd": true,
+  "actualTicks": 163
+ },
+ {
+  "frame": 27508,
+  "type": "normal",
+  "turnDeltasRad": [
+   -0.008872,
+   -0.008441,
+   -0.008538
+  ],
+  "launchVelocity": [
+   -9.829718,
+   -0.634115
+  ],
+  "actualGravity": 0.006871,
+  "actualSign": -1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 28153,
+  "type": "normal",
+  "turnDeltasRad": [
+   0.04725,
+   0.047275,
+   0.047077
+  ],
+  "launchVelocity": [
+   9.983574,
+   -2.917001
+  ],
+  "actualGravity": 0.03694,
+  "actualSign": 1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 28529,
+  "type": "normal",
+  "turnDeltasRad": [
+   0.036561,
+   0.034994,
+   0.0332
+  ],
+  "launchVelocity": [
+   -6.736995,
+   8.694057
+  ],
+  "actualGravity": 0.025673,
+  "actualSign": 1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 29418,
+  "type": "normal",
+  "turnDeltasRad": [
+   0.000328,
+   0.000552,
+   0.00077
+  ],
+  "launchVelocity": [
+   -14.657597,
+   -0.91102
+  ],
+  "actualGravity": 0.00051,
+  "actualSign": 1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 29787,
+  "type": "normal",
+  "turnDeltasRad": [
+   -0.031793,
+   -0.034526,
+   -0.037207
+  ],
+  "launchVelocity": [
+   1.102859,
+   -14.005436
+  ],
+  "actualGravity": 0.029517,
+  "actualSign": -1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 31258,
+  "type": "normal",
+  "turnDeltasRad": [
+   0.027614,
+   0.03016,
+   0.032472
+  ],
+  "launchVelocity": [
+   -11.769183,
+   -4.960778
+  ],
+  "actualGravity": 0.024592,
+  "actualSign": 1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 32534,
+  "type": "normal",
+  "turnDeltasRad": [
+   0.021374,
+   0.023279,
+   0.025138
+  ],
+  "launchVelocity": [
+   7.752892,
+   2.981856
+  ],
+  "actualGravity": 0.017741,
+  "actualSign": 1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 33606,
+  "type": "normal",
+  "turnDeltasRad": [
+   0.015718,
+   0.016377,
+   0.017063
+  ],
+  "launchVelocity": [
+   8.424509,
+   3.233008
+  ],
+  "actualGravity": 0.012529,
+  "actualSign": 1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 34319,
+  "type": "normal",
+  "turnDeltasRad": [
+   -0.026182,
+   -0.02689,
+   -0.027625
+  ],
+  "launchVelocity": [
+   10.680494,
+   0.221369
+  ],
+  "actualGravity": 0.019441,
+  "actualSign": -1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 34985,
+  "type": "kale_vurusu",
+  "turnDeltasRad": [
+   -0.050304,
+   -0.048864,
+   -0.047714
+  ],
+  "launchVelocity": [
+   -13.597267,
+   2.458907
+  ],
+  "actualGravity": 0.02088,
+  "actualSign": -1,
+  "naturalEnd": true,
+  "actualTicks": 151
+ },
+ {
+  "frame": 35441,
+  "type": "normal",
+  "turnDeltasRad": [
+   0.029628,
+   0.031855,
+   0.03397
+  ],
+  "launchVelocity": [
+   -14.421799,
+   -2.067667
+  ],
+  "actualGravity": 0.025541,
+  "actualSign": 1,
+  "naturalEnd": false,
+  "actualTicks": null
+ },
+ {
+  "frame": 35949,
+  "type": "normal",
+  "turnDeltasRad": [
+   0.053531,
+   0.052552,
+   0.051849
+  ],
+  "launchVelocity": [
+   -0.115709,
+   -11.434314
+  ],
+  "actualGravity": 0.041831,
+  "actualSign": 1,
+  "naturalEnd": true,
+  "actualTicks": 123
+ },
+ {
+  "frame": 38491,
+  "type": "serbest_vurus",
+  "turnDeltasRad": [
+   0.041292,
+   0.044208,
+   0.047048
+  ],
+  "launchVelocity": [
+   15.945003,
+   -4.191862
+  ],
+  "actualGravity": 0.036029,
+  "actualSign": 1,
+  "naturalEnd": true,
+  "actualTicks": 179
+ },
+ {
+  "frame": 39131,
+  "type": "serbest_vurus",
+  "turnDeltasRad": [
+   -0.065215,
+   -0.065255,
+   -0.064812
+  ],
+  "launchVelocity": [
+   11.565423,
+   9.66188
+  ],
+  "actualGravity": 0.105301,
+  "actualSign": -1,
+  "naturalEnd": false,
+  "actualTicks": null
+ }
+]

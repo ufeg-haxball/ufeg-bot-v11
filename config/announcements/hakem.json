@@ -1,0 +1,90 @@
+{
+  "grup": "Faul, ofsayt ve disiplin",
+  "aciklama": "Hakem kararını ve oyuncunun uyması gereken kuralı açıklar.",
+  "mesajlar": {
+    "slide.cooldown": {
+      "neZaman": "Kayma bekleme süresi bitmeden yeniden kaymayı deneyen oyuncuya özel uyarı; {seconds} güncel normal saha cooldown ayarıdır.",
+      "amac": "Hakem kararını ve oyuncunun uyması gereken kuralı açıklar.",
+      "tur": "mesaj",
+      "tr": "⏳ @{name}, kayma {seconds} sn'de bir kullanılabilir.",
+      "en": "⏳ @{name}, sliding is limited to once every {seconds}s."
+    },
+    "slide.cooldownOwnArea": {
+      "neZaman": "Kendi ceza sahasındaki ayrı kayma bekleme süresi dolmadan kaymayı deneyen oyuncuya özel uyarı; süre yapılandırmadan gelir.",
+      "amac": "Hakem kararını ve oyuncunun uyması gereken kuralı açıklar.",
+      "tur": "mesaj",
+      "tr": "⏳ @{name}, kendi ceza sahanda kayma {seconds} sn'de bir kullanılabilir.",
+      "en": "⏳ @{name}, sliding in your own penalty area is limited to once every {seconds}s."
+    },
+    "redCard.banReason": {
+      "neZaman": "Kırmızı kart nedeniyle uygulanan süreli giriş yasağında kick/ban nedeni; normal chat metni değildir.",
+      "amac": "Hakem kararını ve oyuncunun uyması gereken kuralı açıklar.",
+      "tur": "mesaj",
+      "tr": "Kırmızı kart · 2 maç boyunca odaya giremezsin.",
+      "en": "Red card · you can't join the room for 2 matches."
+    },
+    "positionViolation.banReason": {
+      "neZaman": "Pozisyon ihlali sınırına ulaşıldığında uygulanan süreli yasağın kick nedeni; normal chat metni değildir.",
+      "amac": "Hakem kararını ve oyuncunun uyması gereken kuralı açıklar.",
+      "tur": "mesaj",
+      "tr": "Pozisyon ihlali · 1 saat boyunca odaya giremezsin.",
+      "en": "Position violation · you can't join the room for 1 hour."
+    },
+    "offside.called": {
+      "neZaman": "Kayıtlı önceki pas/temas anına göre ofsayttaki oyuncu topa dokununca herkese kısa karar. Renk ihlal eden takımın rengi; normal. Ardından üç saniyelik kayıtlı an gösterimi ve rakip lehine serbest vuruş akışı çalışır.",
+      "amac": "Hakem kararını ve oyuncunun uyması gereken kuralı açıklar.",
+      "tur": "mesaj",
+      "tr": "🚩 OFSAYT",
+      "en": "🚩 OFFSIDE"
+    },
+    "foul.called": {
+      "neZaman": "Faul kararı doğrudan durdurulduğunda hak sahibi takım için kullanılan karar şablonu. Bu modülün gerçekten hangi koşulda çağrıldığı kaynak ekinde gösterilir.",
+      "amac": "Hakem kararını ve oyuncunun uyması gereken kuralı açıklar.",
+      "tur": "mesaj",
+      "tr": "🚫 FAUL · {team} takım lehine",
+      "en": "🚫 FOUL · in favour of {team}"
+    },
+    "referee.card.yellow": {
+      "neZaman": "Hakem sarı kartı gösterdiğinde herkese oyuncu nickiyle sarı/normal duyuru. Kart avatarı ayrıca yönetilir.",
+      "amac": "Hakem kararını ve oyuncunun uyması gereken kuralı açıklar.",
+      "tur": "mesaj",
+      "tr": "🟨 SARI KART · @{name}",
+      "en": "🟨 YELLOW CARD · @{name}"
+    },
+    "referee.card.red": {
+      "neZaman": "Hakem doğrudan veya ikinci sarıdan kırmızı kart gösterdiğinde herkese oyuncu nickiyle kırmızı/normal duyuru.",
+      "amac": "Hakem kararını ve oyuncunun uyması gereken kuralı açıklar.",
+      "tur": "mesaj",
+      "tr": "🟥 KIRMIZI KART · @{name}",
+      "en": "🟥 RED CARD · @{name}"
+    },
+    "referee.card.warning": {
+      "neZaman": "Sözlükte var, ancak showCards warning için alıcı listesini boş tutar: güncel faul uyarısı chatten gönderilmez.",
+      "amac": "Hakem kararını ve oyuncunun uyması gereken kuralı açıklar.",
+      "tur": "pasif",
+      "tr": "▲ FAUL UYARISI · @{name}",
+      "en": "▲ FOUL WARNING · @{name}"
+    },
+    "gameplay.advantage.start": {
+      "neZaman": "Eski regex çevirisinin yerini alan ayrılmış sözlük kaydı. Güncel oyunda aktif çağrısı yok; yeni anons tetiklenmez.",
+      "amac": "Hakem kararını ve oyuncunun uyması gereken kuralı açıklar.",
+      "tur": "pasif",
+      "tr": "⚖ AVANTAJ",
+      "en": "⚖ ADVANTAGE"
+    },
+    "gameplay.advantage.played": {
+      "neZaman": "Faul avantaja bırakıldığında herkese kendi dilinde gönderilir.",
+      "amac": "Hakem kararını ve oyuncunun uyması gereken kuralı açıklar.",
+      "tur": "mesaj",
+      "tr": "▶ Avantaj uygulandı.",
+      "en": "▶ Advantage played."
+    },
+    "gameplay.foul.warning": {
+      "neZaman": "Eski regex çevirisinin yerini alan ayrılmış sözlük kaydı. Güncel oyunda aktif çağrısı yok; yeni anons tetiklenmez.",
+      "amac": "Hakem kararını ve oyuncunun uyması gereken kuralı açıklar.",
+      "tur": "pasif",
+      "tr": "▲ FAUL UYARISI · {text}",
+      "en": "▲ FOUL WARNING · {text}"
+    }
+  }
+}

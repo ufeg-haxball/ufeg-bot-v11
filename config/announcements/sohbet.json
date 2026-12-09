@@ -1,0 +1,174 @@
+{
+  "grup": "Sohbet ve topluluk",
+  "aciklama": "Sohbeti biçimlendirir veya topluluk adresini gösterir.",
+  "mesajlar": {
+    "community.unconfigured": {
+      "neZaman": "Discord/Premium adresi .env içinde boş bırakılmışsa ilgili komut cevabındaki adres yerine kullanılır.",
+      "amac": "Oyuncuya henüz bir topluluk bağlantısı tanımlanmadığını açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Bağlantı henüz tanımlanmadı.",
+      "en": "No link configured yet."
+    },
+    "chat.closed": {
+      "neZaman": "Genel sohbet yönetici tarafından kapalıyken konuşmayı deneyen oyuncuya özel engel bildirimi.",
+      "amac": "Sohbeti biçimlendirir veya topluluk adresini gösterir.",
+      "tur": "mesaj",
+      "tr": "🔇 Genel sohbet kapalı.",
+      "en": "🔇 Public chat is closed."
+    },
+    "chat.muted": {
+      "neZaman": "Susturması devam eden oyuncu mesaj/sohbet komutu deneyince yalnız kendisine kalan süre bilgisi.",
+      "amac": "Sohbeti biçimlendirir veya topluluk adresini gösterir.",
+      "tur": "mesaj",
+      "tr": "🔇 Susturuldun · {seconds} sn kaldı.",
+      "en": "🔇 You're muted · {seconds}s left."
+    },
+    "chat.player": {
+      "neZaman": "Giriş yapmış oyuncunun sohbetini seviye/etiket/nick ile biçimlendirir. Adminlerde Yönetim, Üst Yetkili, Yetkili veya G. Yetkili; Premium oyuncularda Premium; diğerlerinde rütbe gösterilir. Admin sohbeti kalın beyazdır; diğerlerinde normal yazıyla Premium veya rütbe rengi kullanılır. Ses yok.",
+      "amac": "Sohbeti biçimlendirir veya topluluk adresini gösterir.",
+      "tur": "mesaj",
+      "tr": "⟦Lv.{level} · {market}⟧ {rank} • {name} ❯ {message}",
+      "en": "⟦Lv.{level} · {market}⟧ {rank} • {name} ❯ {message}"
+    },
+    "chat.role.admin": {
+      "neZaman": "ADMIN_AUTHS listesindeki aktif adminin sohbet etiketidir.",
+      "amac": "Kalıcı yetkilinin unvanını oyuncu adından önce gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Yetkili",
+      "en": "Admin"
+    },
+    "chat.role.management": {
+      "neZaman": "Owner veya MANAGEMENT_AUTHS listesindeki aktif adminin sohbet etiketidir.",
+      "amac": "Yönetim unvanını gösterir; owner komutlarına ayrıca yetki vermez.",
+      "tur": "mesaj-parcasi",
+      "tr": "Yönetim",
+      "en": "Management"
+    },
+    "chat.role.senior": {
+      "neZaman": "SENIOR_ADMIN_AUTHS listesindeki aktif adminin sohbet etiketidir.",
+      "amac": "Üst yetkilinin unvanını oyuncu adından önce gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Üst Yetkili",
+      "en": "Senior Admin"
+    },
+    "chat.role.temporary": {
+      "neZaman": "Kalıcı auth listelerinde bulunmayan, oyun içinde admin verilmiş oyuncunun sohbet etiketidir.",
+      "amac": "Geçici admini kalıcı yetkililerden ayırır.",
+      "tur": "mesaj-parcasi",
+      "tr": "G. Yetkili",
+      "en": "Temporary Admin"
+    },
+    "chat.slowMode": {
+      "neZaman": "Son mesaj denemesinden itibaren 1 saniye geçmeden yeni mesaj denenirse yalnız gönderene gösterilir. Adminlerde kalın beyaz yazı, Premium oyuncularda sohbet rengi korunur; diğerlerinde normal koyu gri #666666 kullanılır. Engellenen deneme de 1 saniyelik sayacı yeniler.",
+      "amac": "Sohbeti biçimlendirir veya topluluk adresini gösterir.",
+      "tur": "mesaj",
+      "tr": "{message}  (yavaş mod açık · mesaj gitmedi)",
+      "en": "{message}  (slow mode on · message not sent)"
+    },
+    "font.usage": {
+      "neZaman": "Yazı boyutu komutunda geçersiz boyut/argüman verilince yalnız yazana kullanım hatası.",
+      "amac": "Sohbeti biçimlendirir veya topluluk adresini gösterir.",
+      "tur": "mesaj",
+      "tr": "✖ Kullanım › !font küçük veya !font normal",
+      "en": "✖ Usage › !font small or !font normal"
+    },
+    "font.current": {
+      "neZaman": "!font parametresiz sorgulandığında yalnız sorgulayana güncel yazı boyutu.",
+      "amac": "Sohbeti biçimlendirir veya topluluk adresini gösterir.",
+      "tur": "mesaj",
+      "tr": "▸ Yazı boyutun: {font} · değiştirmek için !font küçük / !font normal",
+      "en": "▸ Text size: {font} · change it with !font small / !font normal"
+    },
+    "font.changed": {
+      "neZaman": "!font geçerli boyutla başarıyla kaydedildiğinde yalnız ilgili oyuncuya onay.",
+      "amac": "Sohbeti biçimlendirir veya topluluk adresini gösterir.",
+      "tur": "mesaj",
+      "tr": "✔ Yazı boyutu {font} olarak kaydedildi.",
+      "en": "✔ Text size saved as {font}."
+    },
+    "font.failed": {
+      "neZaman": "Yazı boyutu tercihi kaydedilemediğinde yalnız ilgili oyuncuya hata.",
+      "amac": "Sohbeti biçimlendirir veya topluluk adresini gösterir.",
+      "tur": "mesaj",
+      "tr": "✖ Yazı boyutu kaydedilemedi · tekrar dene.",
+      "en": "✖ Text size not saved · try again."
+    },
+    "font.busy": {
+      "neZaman": "Yazı boyutu tercihi kaydı sürerken yeniden istek yapılırsa ilgili oyuncuya bekleme.",
+      "amac": "Sohbeti biçimlendirir veya topluluk adresini gösterir.",
+      "tur": "mesaj",
+      "tr": "⏳ Yazı boyutu kaydediliyor · biraz bekle.",
+      "en": "⏳ Saving your text size · hold on."
+    },
+    "font.size.small": {
+      "neZaman": "Yazı boyutu tercihinin açıklamasındaki kısa boyut adı; bağımsız anons değildir.",
+      "amac": "Sohbeti biçimlendirir veya topluluk adresini gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "küçük",
+      "en": "small"
+    },
+    "font.size.normal": {
+      "neZaman": "Yazı boyutu tercihinin açıklamasındaki kısa boyut adı; bağımsız anons değildir.",
+      "amac": "Sohbeti biçimlendirir veya topluluk adresini gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "normal",
+      "en": "normal"
+    },
+    "community.discord": {
+      "neZaman": "!dc / !discord yazana özel Discord bağlantısı; mavi, normal yazı.",
+      "amac": "Sohbeti biçimlendirir veya topluluk adresini gösterir.",
+      "tur": "mesaj",
+      "tr": "👾 Discord › {discordUrl}",
+      "en": "👾 Discord › {discordUrl}"
+    },
+    "community.premium": {
+      "neZaman": "!premium yazana özel Premium bilgi bağlantısı; mavi, normal yazı.",
+      "amac": "Sohbeti biçimlendirir veya topluluk adresini gösterir.",
+      "tur": "mesaj",
+      "tr": "🌟 Premium bilgisi › {vipInfoUrl}",
+      "en": "🌟 Premium info › {vipInfoUrl}"
+    },
+    "teamChat.usage": {
+      "neZaman": "!t veya t boş mesajla kullanılırsa yalnız yazana kullanım yönergesi.",
+      "amac": "Sohbeti biçimlendirir veya topluluk adresini gösterir.",
+      "tur": "mesaj",
+      "tr": "✖ Kullanım › !t [mesaj] veya t [mesaj]",
+      "en": "✖ Usage › !t [message] or t [message]"
+    },
+    "teamChat.message": {
+      "neZaman": "!t / t mesajını yalnız aynı sohbet takımındakilere gönderir. Seri penaltıda native spec yerine kilitli maç kadrosu esas alınır. Kırmızı #e56b5d, mavi #5b8def, seyirci #c1b9b9; normal yazı.",
+      "amac": "Sohbeti biçimlendirir veya topluluk adresini gösterir.",
+      "tur": "mesaj",
+      "tr": "‹{team}› {name}: {message}",
+      "en": "‹{team}› {name}: {message}"
+    },
+    "teamChat.adminMessage": {
+      "neZaman": "Aktif adminin takım sohbeti yalnız kendi sohbet takımına iletilirken kullanılır. Seri penaltıdaki kilitli takım kadrosu korunur.",
+      "amac": "Takım sohbetinde adminin unvanını kalın beyaz yazıyla gösterir.",
+      "tur": "mesaj",
+      "tr": "‹{team}› {role} • {name}: {message}",
+      "en": "‹{team}› {role} • {name}: {message}"
+    },
+    "teamChat.team.red": {
+      "neZaman": "Takım sohbetindeki ‹ › içindeki etiketin çevirisi. Seyirci etiketi mevcut sözlükte Türkçede Seyirci, İngilizcede SPEC olarak görünür.",
+      "amac": "Sohbeti biçimlendirir veya topluluk adresini gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Takım",
+      "en": "Team"
+    },
+    "teamChat.team.blue": {
+      "neZaman": "Takım sohbetindeki ‹ › içindeki etiketin çevirisi. Seyirci etiketi mevcut sözlükte Türkçede Seyirci, İngilizcede SPEC olarak görünür.",
+      "amac": "Sohbeti biçimlendirir veya topluluk adresini gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Takım",
+      "en": "Team"
+    },
+    "teamChat.team.spectators": {
+      "neZaman": "Takım sohbetindeki ‹ › içindeki etiketin çevirisi. Seyirci etiketi mevcut sözlükte Türkçede Seyirci, İngilizcede SPEC olarak görünür.",
+      "amac": "Sohbeti biçimlendirir veya topluluk adresini gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Seyirci",
+      "en": "SPEC"
+    }
+  }
+}

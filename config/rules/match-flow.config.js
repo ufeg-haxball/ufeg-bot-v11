@@ -1,0 +1,16 @@
+module.exports = Object.freeze({
+  littleMatchPlayerCount: 4,
+  formationPlayerCount: 14,
+  littleMatchScoreLimit: 5,
+  maxPlayersPerTeam: 11,
+  captainSignupSeconds: 10,
+  captainExclusiveSeconds: 60,
+  playerPickTimeoutSeconds: 20,
+  formationMinPlayerCount: 13,
+  matchStartDelaySeconds: 3,
+  matchDurationMinutes: require('../server.config').loadServerSettings().matchDurationMinutes,
+  mapTransitionMs: 1000,
+  postMatchDelayMs: 5000,
+  forfeitPlayerCount: 6,
+  shootoutForfeitPlayerCount: 0,
+});
