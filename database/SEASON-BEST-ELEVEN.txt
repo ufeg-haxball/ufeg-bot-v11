@@ -1,0 +1,56 @@
+SEZONUN BEST 11 SISTEMI
+
+Ayar: config/rules/season-best-eleven.config.js
+Ilk sezon: 2026, 1 Ocak 2026 00:00 - 1 Ocak 2027 00:00 (Turkiye).
+Yeni sezonda season.id/start/end alanlarini degistirip botu yeniden baslatin.
+Eski sezonun verileri silinmez. SP ve kariyer toplamlarina bakilmaz.
+
+Kaynak: careerResults kalici resmi mac kayitlari + accountIndex oyuncu adi.
+Little mac, isinma ve iptal maclar uygun kariyer performansi olusturmaz.
+Son 20 macla sinirli profil gecmisi yerine sezonun tum kalici kayitlari okunur.
+Bu altyapi ortak repository ile JSON/SQLite/PostgreSQL/MySQL/MongoDB/Supabase
+saglayicilarinda kullanilir; yeni SQL tablosu veya migration gerekmez.
+Eski kayitlarda olmayan sezon/mevki performansi uydurulmaz.
+
+ADAYLIK
+Her slot icin en az 3 mac ve toplam 900 saniye gerekir.
+Bir macta o slotta en az 120 saniye oynanmis olmali.
+Birden fazla mevkide oynanan mac, gercek slotTicks oraninda bolunur.
+Bu oranla paylastirilan aksiyonlar tahmindir; aksiyonun hangi slotta yapildigi
+ayri kaydedilmediginden ayni macin tum aksiyonlari her slota tekrar yazilmaz.
+Tarih araligi [start,end), gelecek tarihli/tekrar UID+mac kayitlari haric.
+
+PUAN
+Temel not = (sure agirlikli not toplami + 6.5 * 2700) / (sure + 2700).
+2700 saniyelik onsel, az macli oyuncunun tek bir iyi notla one gecmesini azaltir.
+Tum aksiyon oranlari 900 saniye (15 dakika) basina hesaplanir.
+Temel nota eklenen rol bonusu en fazla -0.50 / +0.50:
+GK: kurtaris * .06 - yenilen gol * .12 + gol yemeden bitirme orani * .20.
+Defans: (tackle + interception) * .025 + gol yemeden bitirme orani * .10.
+Orta saha/kanatlar: asist * .10 + xA * .06.
+Forvet: gol * .10 + asist * .04.
+Premium veya yonetici bonusu yoktur. OVR/bonservis/SP/XP odulu verilmez.
+
+KADRO
+GK/LB/RB/LCB/RCB/LDM/RDM/LM/CAM/RM/ST, gercek slot anahtarlariyla.
+Once doldurulabilen slot sayisi, sonra toplam puan en yuksek olacak kadro
+secilir. Bir UID yalniz bir slot alabilir. Birden fazla mevkiye aday olan en
+iyi oyuncunun baska slota atanmasi, o slotun siralamadaki ikinci adayini
+Best 11'e sokabilir. Yeterli aday yoksa slot bos kalir; sahte isim uretilmez.
+Tam esitliklerde UID sirasi secimi kararlastirir.
+
+GORUNUM VE AKIS
+Her dizilis acilisinda yeniden hesaplanir. Sonuclar ortadaki bestEleven
+koordinatlarina oyuncu adiyla native bot olarak yerlestirilir. Ad uzunlugu
+HaxBall siniri nedeniyle 25 karakterle sinirlanir; avatar mevki numarasidir.
+Botlar altin renkte, sabit ve carpisma grubu 0 olan gosterim oyuncularidir.
+Hesap/session acmaz, kadro secimine, mac sonucuna ve insan kontenjanina girmez.
+Oda listesinde insan sayisi gosterilir; 30+3 kabul kurallari korunur.
+Botlar native oyuncu listesinde gorunur; gercek ag baglantisi degildirler.
+Harita degisince, oyun durunca, bot kapatilinca ve oda kapaninca silinirler.
+Veritabani hatasinda gosterim bos kalir, normal dizilis devam eder.
+Gec cevap veren eski sorgu baska haritaya veya kapanmis odaya bot ekleyemez.
+
+Yeni sezon ve canli uzak veritabani baglantisi bu uygulamada acilmadi.
+Yerel native fizik/replay ve repository testleri yapildi; canli insanli
+odada gorunum kontrolu ayrica yapilmalidir.

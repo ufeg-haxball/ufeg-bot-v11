@@ -1,0 +1,384 @@
+{
+  "grup": "Kayıt, giriş ve parola",
+  "aciklama": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+  "mesajlar": {
+    "access.previousName": {
+      "neZaman": "Yeni nick kayıtlı değilken auth/IP geçmişinde eski bir kullanıcı adı bulunursa bağlantılı adı açıklar. Alıcı: odadaki herkes, alıcının dilinde; sarı ton, normal yazı. İki kimlik kaynağı ayrı uyarı üretebilir.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "▲ {name} daha önce şu adla görüldü: {previousName} ({source})",
+      "en": "▲ {name} was previously seen as: {previousName} ({source})"
+    },
+    "access.identitySource.auth": {
+      "neZaman": "Önceki kullanıcı adı uyarısındaki {source} parçası: eşleşmenin auth üzerinden bulunduğunu belirtir.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "auth'a göre",
+      "en": "matched by auth"
+    },
+    "access.identitySource.ip": {
+      "neZaman": "Önceki kullanıcı adı uyarısındaki {source} parçası: eşleşmenin bağlantı/IP üzerinden bulunduğunu belirtir.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "ip'e göre",
+      "en": "matched by IP"
+    },
+    "access.sessionReplaced": {
+      "neZaman": "Aynı auth ile yeni oturum açılırken eskisini değiştirme etkinse eski bağlantının kapatılma/kick nedeni.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "Aynı auth ile yeni giriş yapıldı; önceki oturum kapandı.",
+      "en": "Same auth signed in again; your previous session was closed."
+    },
+    "access.ipOccupied": {
+      "neZaman": "Odada aynı IP/conn ile farklı auth kullanan bir oyuncu varken yeni bağlantıya uygulanan kick nedeni. Hesap sorgusundan önce kontrol edilir; aynı auth yeniden girişine uygulanmaz.",
+      "amac": "Aynı IP üzerinden farklı auth ile ikinci bir gerçek oyuncunun bağlanmasını engeller. Eski oyuncu kalır; ban uygulanmaz.",
+      "tur": "mesaj",
+      "tr": "Bu IP adresinden farklı auth ile bir oyuncu zaten bağlı. Aynı IP'den ikinci girişe izin verilmez.",
+      "en": "A player with a different auth is already connected from this IP. Only one auth per IP is allowed."
+    },
+    "access.ipBanned": {
+      "neZaman": "Yeni bağlantının auth veya hesabı farklı olsa da IP'si aktif bir banla eşleşirse giriş reddinin kick nedeni; kalan dakika yazılır.",
+      "amac": "Ban süresi içinde aynı IP üzerinden farklı auth ile yeniden giriş yapılmasını engeller.",
+      "tur": "mesaj",
+      "tr": "Bu IP adresinde aktif giriş yasağı var · kalan süre yaklaşık {minutes} dk.",
+      "en": "This IP has an active entry ban · about {minutes} min left."
+    },
+    "access.nicknameOccupied": {
+      "neZaman": "Odada kullanılan nick ile farklı auth giriş yapmaya çalıştığında yeni bağlantının kick nedeni.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "Bu nick odada başka bir oyuncu tarafından kullanılıyor. Farklı bir nickle giriş yap.",
+      "en": "This nickname is already in use in the room. Join with a different nickname."
+    },
+    "access.invalidName.length": {
+      "neZaman": "Nick uzunluk sınırına uymayan oyuncunun girişten reddedilme/kick nedeni.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "Nick en az 2 görünür karakter içermeli.",
+      "en": "Nickname must contain at least 2 visible characters."
+    },
+    "access.invalidName.mixed": {
+      "neZaman": "Farklı alfabelerin yasak biçimde karıştırıldığı nick için girişten reddedilme/kick nedeni.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "Geçersiz nick: farklı alfabeler aynı nickte karıştırılamaz.",
+      "en": "Invalid nickname: alphabets can't be mixed in one nickname."
+    },
+    "access.invalidName.other": {
+      "neZaman": "Görünmez veya aldatıcı karakter içeren nick için girişten reddedilme/kick nedeni.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "Geçersiz nick: görünmez, özel boşluk veya aldatıcı karakter kullanılamaz.",
+      "en": "Invalid nickname: invisible, special-space or deceptive characters aren't allowed."
+    },
+    "access.credentialsMissing": {
+      "neZaman": "Gerekli oyuncu kimlik bilgisi alınamadığında giriş reddi/kick nedeni.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "Kimlik bilgilerin alınamadı · tekrar bağlanmayı dene.",
+      "en": "Your credentials couldn't be read · please reconnect."
+    },
+    "access.checking": {
+      "neZaman": "Hesap kontrolü başlatılırken ilgili bağlantıya gösterilebilen kontrol bildirimi; gönderim durumu için kaynak başvurularına bak.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "▸ Hesabın kontrol ediliyor…",
+      "en": "▸ Checking your account…"
+    },
+    "access.joinPrompt": {
+      "neZaman": "Eski birleşik kayıt/giriş yönergesi. Güncel akışta kullanılıp kullanılmadığı sabit anahtar başvurusuyla ayrıca işaretlenir.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "🔑 Yeni hesap: !kayıt [şifre] · Kayıtlıysan: !giriş [şifre]. Kayıt/giriş yapana kadar seyircide kalacaksın.",
+      "en": "🔑 New account: !register [password] · Existing: !login [password]. You stay in spectators until registered/logged in."
+    },
+    "access.registrationReminder": {
+      "neZaman": "Kaydı eksik eski uyumluluk hesabına kayıt komutunu periyodik olarak hatırlatır.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "ℹ️ @{name}, oynamak için !kayıt [şifre] yazarak kayıt ol. Kayıtlıysan !giriş [şifre] kullan.",
+      "en": "ℹ️ @{name}, register with !register [password] to play. Already registered? Use !login [password]."
+    },
+    "access.authChecking": {
+      "neZaman": "Kayıt/giriş isteği sürerken yalnız işlem yapan oyuncuya beklemesi söylenir. Otomatik giriş yolu bu bildirimi bastırabilir.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "▸ Kayıt/giriş işleniyor…",
+      "en": "▸ Processing your registration/login…"
+    },
+    "access.timeout": {
+      "neZaman": "Eski 20 saniyelik genel kayıt/giriş zaman aşımı metni. Güncel zorunlu girişte access.loginTimeout kullanılır.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "20 sn içinde kayıt/giriş yapmadığın için atıldın.",
+      "en": "Kicked: no registration/login within 20 seconds."
+    },
+    "access.autoSuccess": {
+      "neZaman": "Auth üzerinden otomatik giriş başarılı olunca ilgili oyuncuya mavi, normal yazıyla yeniden hoş geldin mesajı; ardından seviye barı.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✔ Tekrar hoş geldin, @{name}",
+      "en": "✔ Welcome back, @{name}"
+    },
+    "access.authMismatch": {
+      "neZaman": "Kayıtlı nickin auth eşleşmemesi için sözlükte tutulan giriş yönergesi; güncel gönderim başvurularını kontrol et.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "🔑 Bu nick kayıtlı ama auth eşleşmedi · !giriş [şifre] yaz.",
+      "en": "🔑 This nickname is registered but auth didn't match · use !login [password]."
+    },
+    "access.loginCountdown": {
+      "neZaman": "Mevcut hesap için parola ile giriş gerektiğinde oyuncuya özel 30/20/10 saniye geri sayımı. Süre access yapılandırmasına ve çağrıya bağlıdır.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "▲ @{name}, {seconds} sn içinde giriş yapmalısın.",
+      "en": "▲ @{name}, log in within {seconds}s."
+    },
+    "access.loginInstructions": {
+      "neZaman": "Zorunlu parola girişinin başında yalnız ilgili oyuncuya komut ve örnek parola kullanımı açıklanır; örnekteki parola gerçek hesap verisi değildir.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "▸ Giriş için !giriş [şifre] yaz. Örnek: !giriş abc1905",
+      "en": "▸ To log in, type !login [password]. Example: !login abc1905"
+    },
+    "access.nicknameRegistered": {
+      "neZaman": "Nick zaten kayıtlı olduğu için yeni nick seçme veya mevcut hesaba giriş yapma gerektiğinde ilgili oyuncuya özel bildirim.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Bu nick daha önce kaydedilmiş · başka bir nick seç ya da giriş yap.",
+      "en": "✖ This nickname is already registered · pick another or log in."
+    },
+    "access.loginTimeout": {
+      "neZaman": "Zorunlu giriş geri sayımı bittiğinde giriş yapmayan oyuncunun kick nedeni; herkese gönderilen chat anonsu değildir.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "Giriş yapmadığın için atıldın. Şifreni unuttuysan Discord'dan yaz.",
+      "en": "Kicked for not logging in. Forgot your password? Message us on Discord."
+    },
+    "access.register": {
+      "neZaman": "Yeni hesap için kayıt komutunu ve kayıt süresini ilgili oyuncuya bildiren yönerge.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "🔑 Oynamak için !kayıt [şifre] yazarak kayıt ol.",
+      "en": "🔑 Register with !register [password] to play."
+    },
+    "access.autoFailed": {
+      "neZaman": "Otomatik hesap denetimi tamamlanamadığında oyuncuya manuel giriş/kayıtla devam etme yönergesi.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "🔑 Otomatik giriş kontrol edilemedi · !giriş [şifre] veya !kayıt [şifre] yaz.",
+      "en": "🔑 Automatic login couldn't be checked · use !login [password] or !register [password]."
+    },
+    "access.registered": {
+      "neZaman": "Yeni hesap oluşturulup oturum açılınca yalnız yeni oyuncuya mavi/normal hoş geldin mesajı; ardından seviye göstergesi.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✔ Aramıza hoş geldin, @{name}",
+      "en": "✔ Welcome aboard, @{name}"
+    },
+    "access.loggedIn": {
+      "neZaman": "Parola ile giriş başarılı olunca yalnız giriş yapan oyuncuya mavi/normal yeniden hoş geldin mesajı; ardından seviye göstergesi.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✔ Tekrar hoş geldin, @{name}",
+      "en": "✔ Welcome back, @{name}"
+    },
+    "access.wrongPassword": {
+      "neZaman": "Parola doğrulaması başarısız olunca yalnız giriş yapan oyuncuya hata.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Şifre yanlış.",
+      "en": "✖ Wrong password."
+    },
+    "access.accountNotFound": {
+      "neZaman": "Giriş istenen nickte hesap bulunamayınca ilgili oyuncuya kayıt yönergesi.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Bu nickte hesap yok · !kayıt [şifre] ile kayıt ol.",
+      "en": "✖ No account for this nickname · register with !register [password]."
+    },
+    "access.accountExists": {
+      "neZaman": "Mevcut nick için yeniden kayıt yapılmaya çalışılınca ilgili oyuncuya giriş yönergesi.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Bu nick zaten kayıtlı · !giriş [şifre] ile giriş yap.",
+      "en": "✖ This nickname is already registered · log in with !login [password]."
+    },
+    "access.weakPassword": {
+      "neZaman": "Supabase parola politikası sağlanmazsa kayıt/parola değiştirme işlemini yapan oyuncuya hata.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Şifre Supabase güvenlik kurallarına uymuyor.",
+      "en": "✖ The password doesn't meet Supabase's security rules."
+    },
+    "access.providerDisabled": {
+      "neZaman": "Supabase Email/Password sağlayıcısı kapalıysa hesap işlemi yapan oyuncuya altyapı hatası.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ E-posta/Şifre girişi kapalı.",
+      "en": "✖ Email/Password sign-in is turned off."
+    },
+    "access.tooManyAttempts": {
+      "neZaman": "Supabase çok sık hesap isteğini sınırlayınca ilgili oyuncuya daha sonra deneme bildirimi.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "⏳ Çok fazla deneme yapıldı · biraz sonra tekrar dene.",
+      "en": "⏳ Too many attempts · try again in a bit."
+    },
+    "access.profileFailed": {
+      "neZaman": "Kimlik doğrulanıp profil yazımı başarısız olduğunda ilgili oyuncuya hata.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Hesap doğrulandı ama profil kaydedilemedi.",
+      "en": "✖ Account verified, but the profile couldn't be saved."
+    },
+    "access.databaseUnavailable": {
+      "neZaman": "Hesap veritabanı erişimi/yetkisi başarısız olduğunda ilgili oyuncuya hata; terminal hata koduyla araştırılır.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Supabase veritabanına ulaşılamıyor · sunucu anahtarını ve SQL şemasını kontrol et.",
+      "en": "✖ Supabase database unreachable · check the server key and SQL schema."
+    },
+    "access.serverCredentialsUnavailable": {
+      "neZaman": "Supabase servis hesabı eksik/yetkisiz olduğunda hesap isteğini yapan oyuncuya altyapı hatası.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Sunucunun Supabase anahtarı eksik ya da yetkisiz · terminaldeki [AUTH] hata koduna bak.",
+      "en": "✖ The server's Supabase key is missing or unauthorized · check the [AUTH] code in the terminal."
+    },
+    "access.failed": {
+      "neZaman": "Daha özel hata eşleştirmesi olmayan başarısız kayıt/girişte ilgili oyuncuya genel hata.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Kayıt/giriş tamamlanamadı.",
+      "en": "✖ Registration/login couldn't be completed."
+    },
+    "access.tooManyFailed": {
+      "neZaman": "Başarısız giriş deneme sınırı aşılınca bağlantının kapatılma/kick nedeni.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "Çok fazla hatalı giriş denemesi yaptın.",
+      "en": "Too many failed login attempts."
+    },
+    "access.passwordUsage": {
+      "neZaman": "Kayıt/giriş komutunda parola biçimi veya argümanlar geçersizse ilgili oyuncuya kullanım hatası.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Kullanım › !kayıt [şifre] veya !giriş [şifre] (8-64 karakter, boşluksuz)",
+      "en": "✖ Usage › !register [password] or !login [password] (8-64 characters, no spaces)"
+    },
+    "access.alreadyLoggedIn": {
+      "neZaman": "Zaten giriş yapmış oturum yeniden giriş/kayıt isterse yalnız kendisine bilgi.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✔ Zaten giriş yaptın.",
+      "en": "✔ You're already logged in."
+    },
+    "access.protected": {
+      "neZaman": "Oyuncu hesabına parola koruması eklemeyi başarıyla tamamladığında yalnız kendisine onay verir.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✔ @{name}, mevcut hesabın ve nickin şifreyle korumaya alındı.",
+      "en": "✔ @{name}, your existing account and nickname are now password protected."
+    },
+    "password.changeUsage": {
+      "neZaman": "Parola değiştirme komutu yanlış argüman veya biçimle kullanılırsa yalnız isteği yapana kullanım hatası.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Kullanım › !şifredeğiş [yeni şifre] (8–64 karakter, boşluksuz, Supabase kurallarına uygun)",
+      "en": "✖ Usage › !changepassword [new password] (8–64 characters, no spaces, Supabase rules apply)"
+    },
+    "password.recoveryUsage": {
+      "neZaman": "Parola kurtarma komutuna fazladan argüman verilirse yalnız isteği yapana kullanım hatası.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Kullanım › !şifremiunuttum",
+      "en": "✖ Usage › !forgotpassword"
+    },
+    "password.changed": {
+      "neZaman": "Parola değiştirme tamamlandığında yalnız hesap sahibine başarı.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✔ Şifren değiştirildi.",
+      "en": "✔ Password changed."
+    },
+    "password.recovered": {
+      "neZaman": "Kimlik kontrolü başarılı parola kurtarmada yalnız hesap sahibine kayıtlı parola gönderilir. Dosyada yalnız şablon yer alır, gerçek parola yoktur.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "🔑 Kayıtlı şifren: {password} (yalnızca sen görüyorsun)",
+      "en": "🔑 Your saved password: {password} (only you can see this)"
+    },
+    "password.identityMismatch": {
+      "neZaman": "Hesap sahipliği doğrulanamıyorsa parola işlemi yapan oyuncuya özel hata.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Hesabın sana ait olduğu doğrulanamadı.",
+      "en": "✖ Couldn't verify that this account is yours."
+    },
+    "password.unavailable": {
+      "neZaman": "Parola kurtarma için gösterilebilir kayıt yoksa yalnız isteği yapana hata.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Gösterilecek geçerli bir şifre kaydı yok.",
+      "en": "✖ There's no valid saved password to show."
+    },
+    "password.busy": {
+      "neZaman": "Önceki parola işlemi sürerken aynı hesap yeni işlem isterse kendisine özel bekleme.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "⏳ Şifre işlemin sürüyor · biraz sonra tekrar dene.",
+      "en": "⏳ Your password operation is still running · try again shortly."
+    },
+    "password.manualRepair": {
+      "neZaman": "Parola işleminin sonucu belirsiz kaldığı için hesap yönetici incelemesi gerektiriyorsa işlem sahibine bildirilir.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "▲ Hesabındaki yarım kalan şifre işlemi için bir yöneticiyle iletişime geç.",
+      "en": "▲ Contact an administrator about the unfinished password operation on your account."
+    },
+    "password.protocolUnavailable": {
+      "neZaman": "Güvenli parola protokolü kullanılamadığında parola isteğini yapan oyuncuya hata verir.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "▲ Hesap işlemleri güncelleniyor · lütfen daha sonra tekrar dene.",
+      "en": "▲ Account operations are being updated · please try again later."
+    },
+    "password.saveFailed": {
+      "neZaman": "Parola kaydı başarısız olup eski parola hâlâ geçerliyse hesap sahibine özel hata.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Şifre kaydedilemedi · eski şifren hâlâ geçerli. Tekrar dene.",
+      "en": "✖ Password not saved · your old password still works. Try again."
+    },
+    "password.partial": {
+      "neZaman": "Kimlik doğrulama parolası değişip kurtarma/gösterme kaydı güncellenememişse hesap sahibine özel kısmi başarı uyarısı.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "▲ Giriş şifren değişti ama şifre gösterme kaydı güncellenemedi · yeni şifrenle giriş yap.",
+      "en": "▲ Your login password changed, but the recovery record wasn't updated · log in with the new password."
+    },
+    "password.failed": {
+      "neZaman": "Özel hata eşleştirmesi olmayan parola işlemi başarısızlığında isteği yapana özel hata.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Şifre işlemi tamamlanamadı · biraz sonra tekrar dene.",
+      "en": "✖ Password operation failed · try again shortly."
+    },
+    "access.loginRequired": {
+      "neZaman": "Henüz giriş yapmamış oyuncu sohbet/korunan komut kullanmaya çalışırsa yalnız kendisine giriş gerekliliği bildirilir.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "🔑 Sohbet için önce !kayıt [şifre] veya !giriş [şifre] yaz.",
+      "en": "🔑 Before chatting, use !register [password] or !login [password]."
+    },
+    "auth.info": {
+      "neZaman": "!auth / !kimlik komutunu yazana özel HaxBall auth değeri. Dahili veritabanı anahtarı gösterilmez.",
+      "amac": "Oyuncuya hesap işleminin sonucunu veya giriş koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "👤 {name} · Auth: {auth}",
+      "en": "👤 {name} · Auth: {auth}"
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "grup": "Ban oylaması",
+  "aciklama": "Oyun içi ban oylamasının durumunu veya oy koşulunu açıklar.",
+  "mesajlar": {
+    "voteBan.usage": {
+      "neZaman": "!oyla / !v komutunda oyuncu ID argümanı geçersizse yalnız yazana kullanım hatası.",
+      "amac": "Oyun içi ban oylamasının durumunu veya oy koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Kullanım › !v ID veya !oyla ID",
+      "en": "✖ Usage › !v ID or !vote ID"
+    },
+    "voteBan.unavailable": {
+      "neZaman": "Ban oylaması altyapısı o anda kullanılamıyorsa yalnız oy vermeye çalışana hata.",
+      "amac": "Oyun içi ban oylamasının durumunu veya oy koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Ban oylaması şu anda kullanılamıyor.",
+      "en": "✖ Ban voting isn't available right now."
+    },
+    "voteBan.matchOnly": {
+      "neZaman": "Normal maç dışındaki bir aşamada ban oyu kullanmaya çalışana özel hata.",
+      "amac": "Oyun içi ban oylamasının durumunu veya oy koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Ban oylaması yalnızca normal maçta kullanılabilir.",
+      "en": "✖ Ban voting only works during a regular match."
+    },
+    "voteBan.playTimeRequired": {
+      "neZaman": "Sonradan kadroya giren oyuncu gereken oynama süresine ulaşmadan oy vermeye çalışırsa kendisine özel uyarı.",
+      "amac": "Oyun içi ban oylamasının durumunu veya oy koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "⏳ Maça sonradan giren oyuncu oy vermek için en az 1 dk oynamalı.",
+      "en": "⏳ Players who join a team mid-match must play at least 1 minute before voting."
+    },
+    "voteBan.targetMissing": {
+      "neZaman": "Hedef ID için giriş yapmış geçerli hesap/oyuncu bulunamazsa oy verene özel hata.",
+      "amac": "Oyun içi ban oylamasının durumunu veya oy koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Bu ID'de giriş yapmış oyuncu bulunamadı.",
+      "en": "✖ No logged-in player has this ID."
+    },
+    "voteBan.self": {
+      "neZaman": "Kendine ban oyu vermeye çalışana özel hata.",
+      "amac": "Oyun içi ban oylamasının durumunu veya oy koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Kendine ban oyu veremezsin.",
+      "en": "✖ You can't vote to ban yourself."
+    },
+    "voteBan.ownTeamOnly": {
+      "neZaman": "Kendi takımından olmayan oyuncuya ban oyu vermeye çalışana özel hata.",
+      "amac": "Oyun içi ban oylamasının durumunu veya oy koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Yalnızca kendi takımındaki oyuncuya oy verebilirsin.",
+      "en": "✖ You can only vote against a player on your own team."
+    },
+    "voteBan.alreadyVoted": {
+      "neZaman": "Aynı hedefe ikinci kez oy veren oyuncuya özel uyarı.",
+      "amac": "Oyun içi ban oylamasının durumunu veya oy koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "▲ Bu oyuncu için zaten oy kullandın.",
+      "en": "▲ You've already voted against this player."
+    },
+    "voteBan.resolving": {
+      "neZaman": "Hedef oylama zaten sonuçlandırılıyorken tekrar işlem isteyen oyuncuya özel bekleme bilgisi.",
+      "amac": "Oyun içi ban oylamasının durumunu veya oy koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "⏳ Bu oylama sonuçlandırılıyor.",
+      "en": "⏳ This vote is being resolved."
+    },
+    "voteBan.failed": {
+      "neZaman": "Ban oyu işlenemeyince oy verene özel genel hata.",
+      "amac": "Oyun içi ban oylamasının durumunu veya oy koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Ban oylaması tamamlanamadı.",
+      "en": "✖ The ban vote couldn't be processed."
+    },
+    "voteBan.progress": {
+      "neZaman": "Geçerli yeni oy işlendiğinde oy çubuğu, yüzde ve kapanma süresi herkese gösterilir; #d49550, normal. Süre ve bar uzunluğu ban-vote yapılandırmasından gelir.",
+      "amac": "Oyun içi ban oylamasının durumunu veya oy koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "▸ {name} için ban oyu  {bar}  %{percent}  ·  {minutes} dk sonra kapanır",
+      "en": "▸ Ban vote for {name}  {bar}  {percent}%  ·  closes in {minutes} min"
+    },
+    "voteBan.expired": {
+      "neZaman": "Yeterli oy toplanmadan oylama süresi dolunca herkese oylamanın silindiği duyurulur.",
+      "amac": "Oyun içi ban oylamasının durumunu veya oy koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "▸ @{name} için ban oylamasının süresi doldu; oylama silindi.",
+      "en": "▸ The ban vote for @{name} expired and was removed."
+    },
+    "voteBan.retrying": {
+      "neZaman": "Yeterli oy olmasına rağmen ban kaydı yazılamayınca herkese yeniden deneme bilgisi; oylama bitene kadar tekrar denenir.",
+      "amac": "Oyun içi ban oylamasının durumunu veya oy koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "▲ Yeterli oy toplandı ama ban kaydedilemedi · oylama bitene kadar tekrar denenecek.",
+      "en": "▲ Enough votes were cast but the ban wasn't saved · retrying until the vote expires."
+    },
+    "voteBan.banned": {
+      "neZaman": "Oylama hedefi için süreli ban başarıyla kaydedilip oylama kapanınca herkese sonuç duyurulur.",
+      "amac": "Oyun içi ban oylamasının durumunu veya oy koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ @{name} oylama sonucu {minutes} dk banlandı.",
+      "en": "✖ @{name} was banned for {minutes} min by vote."
+    },
+    "voteBan.kickReason": {
+      "neZaman": "Oylama sonucu banlanan oyuncunun kick nedeni.",
+      "amac": "Oyun içi ban oylamasının durumunu veya oy koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "Takım arkadaşlarının oyuyla 60 dk banlandın.",
+      "en": "Your teammates voted: banned for 60 minutes."
+    },
+    "voteBan.entryDenied": {
+      "neZaman": "Oylama yasağı sürerken tekrar bağlanmaya çalışanın giriş reddi/kick nedeni; kalan dakika yazılır.",
+      "amac": "Oyun içi ban oylamasının durumunu veya oy koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "Oylama banın sürüyor · kalan süre yaklaşık {minutes} dk.",
+      "en": "Your vote ban is still active · about {minutes} min left."
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "grup": "Kapasite, bağlantı ve AFK",
+  "aciklama": "Bağlantı, oda kontenjanı veya aktiflik koşulunu açıklar.",
+  "mesajlar": {
+    "capacity.full": {
+      "neZaman": "Toplam oda kapasitesi aşılırsa bağlantı reddi/kick nedeni. Normal chat yayını değildir.",
+      "amac": "Bağlantı, oda kontenjanı veya aktiflik koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "Oda dolu.",
+      "en": "The room is full."
+    },
+    "capacity.adminOnly": {
+      "neZaman": "Genel kapasite dolup yalnız yönetici ek kontenjanı kaldığında yetkisiz girişin reddedilme/kick nedeni.",
+      "amac": "Bağlantı, oda kontenjanı veya aktiflik koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "Oda dolu. Son kontenjanlar yöneticilere ayrıldı.",
+      "en": "The room is full. The remaining slots are for administrators."
+    },
+    "capacity.premiumOnly": {
+      "neZaman": "Normal kontenjan dolduğunda Premium/admin olmayan yeni oyuncuya önce özel olarak gönderilir; ardından kısa kick nedeni uygulanır. Hafif gümüş, normal, sessiz.",
+      "amac": "Bağlantı, oda kontenjanı veya aktiflik koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "Son {slots} yer Premium üyelere ayrıldı. Premium için: {url}",
+      "en": "The last {slots} slots are for Premium members. Get Premium on Discord: {url}"
+    },
+    "capacity.premiumKick": {
+      "neZaman": "Premium kontenjanından reddedilen bağlantının kick sebebi. Native sebep 100 karakterle sınırlandırılır; tam açıklama önce capacity.premiumOnly ile özel gönderilir.",
+      "amac": "Bağlantı, oda kontenjanı veya aktiflik koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "Son {slots} yer Premium üyelere ayrıldı. Premium için: {url}",
+      "en": "Last {slots} slots are Premium-only. Get Premium on Discord: {url}"
+    },
+    "inactivity.warning": {
+      "neZaman": "Normal maçta aktif oyuncunun hareketsizlik sayacı uyarı eşiğine ulaşınca yalnız kendisine gönderilir. Varsayılan 20. saniyede 10 saniye kaldığı söylenir; pause/bekleyen yedekler gibi istisnalar uygulanır.",
+      "amac": "Bağlantı, oda kontenjanı veya aktiflik koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "▲ @{name}, {seconds} sn içinde hareket etmezsen odadan atılacaksın.",
+      "en": "▲ @{name}, move within {seconds}s or you will be kicked."
+    },
+    "inactivity.kick": {
+      "neZaman": "Normal maçta hareketsizlik süresi dolunca kick nedeni. Varsayılan 30 saniye; tuş durumundaki değişiklik sayacı sıfırlar. Chat anonsu değildir.",
+      "amac": "Bağlantı, oda kontenjanı veya aktiflik koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "Maçta {seconds} sn hareketsiz kaldığın için atıldın.",
+      "en": "Kicked for {seconds}s of inactivity during the match."
+    },
+    "network.timeout": {
+      "neZaman": "İlgili sunucu isteği zaman aşımına uğradığında isteği yapan oyuncuya tekrar deneme uyarısı.",
+      "amac": "Bağlantı, oda kontenjanı veya aktiflik koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "▲ Sunucu isteği zaman aşımına uğradı · tekrar dene.",
+      "en": "▲ The server request timed out · try again."
+    },
+    "afk.self": {
+      "neZaman": "!afk ile AFK moduna giren oyuncuya özel mavi, normal yazılı kişisel sınır bilgisi.",
+      "amac": "Bağlantı, oda kontenjanı veya aktiflik koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✔ @{name}, AFK oldun · en fazla 10 dk kalabilirsin.",
+      "en": "✔ @{name}, you're AFK · up to 10 min allowed."
+    },
+    "afk.on": {
+      "neZaman": "AFK moduna başarıyla girildiğinde herkese nick ile durum duyurusu; beyaz ve normal yazı.",
+      "amac": "Bağlantı, oda kontenjanı veya aktiflik koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "⏸ @{name} AFK'ya geçti.",
+      "en": "⏸ @{name} went AFK."
+    },
+    "afk.off": {
+      "neZaman": "AFK modundan başarıyla çıkıldığında herkese nick ile durum duyurusu; beyaz ve normal yazı.",
+      "amac": "Bağlantı, oda kontenjanı veya aktiflik koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "▶ @{name} AFK'dan döndü.",
+      "en": "▶ @{name} is back from AFK."
+    },
+    "afk.err.minStay": {
+      "neZaman": "!afk isteği uygun değilse yalnız isteği yapana koşulu açıklayan hata. Süreler sistemden parametre olarak gelir.",
+      "amac": "Bağlantı, oda kontenjanı veya aktiflik koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ AFK'dan çıkmak için en az 1 dk beklemelisin.",
+      "en": "✖ Stay AFK at least 1 minute before coming back."
+    },
+    "afk.err.joinGrace": {
+      "neZaman": "!afk isteği uygun değilse yalnız isteği yapana koşulu açıklayan hata. Süreler sistemden parametre olarak gelir.",
+      "amac": "Bağlantı, oda kontenjanı veya aktiflik koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Odaya girdikten sonraki ilk 1 dk AFK olamazsın.",
+      "en": "✖ You can't go AFK in your first minute in the room."
+    },
+    "afk.err.cooldown": {
+      "neZaman": "!afk isteği uygun değilse yalnız isteği yapana koşulu açıklayan hata. Süreler sistemden parametre olarak gelir.",
+      "amac": "Bağlantı, oda kontenjanı veya aktiflik koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Tekrar AFK olmak için 1 dk aktif kalmalısın.",
+      "en": "✖ Stay active 1 minute before going AFK again."
+    },
+    "afk.err.inMatch": {
+      "neZaman": "!afk isteği uygun değilse yalnız isteği yapana koşulu açıklayan hata. Süreler sistemden parametre olarak gelir.",
+      "amac": "Bağlantı, oda kontenjanı veya aktiflik koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ @{name}, maç içinde AFK olunmaz.",
+      "en": "✖ @{name}, no going AFK during a match."
+    },
+    "afk.err.phase": {
+      "neZaman": "!afk isteği uygun değilse yalnız isteği yapana koşulu açıklayan hata. Süreler sistemden parametre olarak gelir.",
+      "amac": "Bağlantı, oda kontenjanı veya aktiflik koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Bu aşamada takımdayken AFK olamazsın.",
+      "en": "✖ You can't go AFK while on a team in this phase."
+    },
+    "afk.err.limit": {
+      "neZaman": "!afk isteği uygun değilse yalnız isteği yapana koşulu açıklayan hata. Süreler sistemden parametre olarak gelir.",
+      "amac": "Bağlantı, oda kontenjanı veya aktiflik koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Odada en fazla 3 kişi AFK olabilir.",
+      "en": "✖ At most 3 players can be AFK at once."
+    },
+    "afk.reconnectKick": {
+      "neZaman": "AFK'nin zorunlu ilk 1 dakikası dolmadan aynı auth ile doğrulanan yeni bağlantının kick nedeni. Eski bağlantı da kapatılır; tekrar denemeler süreyi uzatmaz.",
+      "amac": "Yeni sekmeden giriş yaparak zorunlu AFK beklemesinin aşılmasını engeller. Ban uygulanmaz.",
+      "tur": "mesaj",
+      "tr": "AFK için zorunlu 1 dakikalık bekleme süresi dolmadan yeniden giriş yaptığın için kicklendin.",
+      "en": "Kicked for reconnecting before the mandatory 1-minute AFK waiting period ended."
+    },
+    "afk.kickReason": {
+      "neZaman": "AFK modunun on dakikalık sınırı dolduğunda native kick nedeni; chat yayını değildir.",
+      "amac": "Bağlantı, oda kontenjanı veya aktiflik koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "10 dk AFK süren doldu.",
+      "en": "Maximum AFK time (10 min) exceeded."
+    }
+  }
+}

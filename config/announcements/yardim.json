@@ -1,0 +1,433 @@
+{
+  "grup": "Yardım ve komutlar",
+  "aciklama": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+  "mesajlar": {
+    "command.failed": {
+      "neZaman": "Bir komut işlenirken beklenmeyen hata oluşursa yalnız komutu yazana hata; ayrıntı terminale yazılır.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj",
+      "tr": "✖ Komut çalıştırılırken hata oluştu.",
+      "en": "✖ Something went wrong running the command."
+    },
+    "command.invalid": {
+      "neZaman": "Bilinmeyen komut veya komut hız sınırı ihlalinde yalnız komutu yazana gönderilir. Hafif gümüş #c1b9b9 ve normal yazı. Yardım kategorisi rakamları komut cooldownundan bağımsızdır.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj",
+      "tr": "✖ @{name}, komut bulunamadı · liste için !komutlar",
+      "en": "✖ @{name}, unknown command · see the list with !help"
+    },
+    "command.adminOnly": {
+      "neZaman": "Yönetici gerektiren komutu yetkisiz oyuncu denerse yalnız kendisine hata.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj",
+      "tr": "✖ Bu komut yalnızca yöneticilere açık.",
+      "en": "✖ This command is for administrators only."
+    },
+    "command.cooldown": {
+      "neZaman": "Sözlükteki ayrı komut bekleme şablonu; güncel hızlı komut hatası command.invalid kullanır. Doğrudan çağrı bulunmazsa aktif sanılmamalı.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj",
+      "tr": "⏳ Yeni komut için {seconds} sn bekle.",
+      "en": "⏳ Wait {seconds}s before the next command."
+    },
+    "help.account": {
+      "neZaman": "Yardım menüsünün başlık/etiket parçası; !help/!komutlar menüsünde yalnız ilgili oyuncuya birleştirilerek gönderilir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Hesap",
+      "en": "Account"
+    },
+    "help.stats": {
+      "neZaman": "Yardım menüsünün başlık/etiket parçası; !help/!komutlar menüsünde yalnız ilgili oyuncuya birleştirilerek gönderilir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "İstatistik",
+      "en": "Stats"
+    },
+    "help.chat": {
+      "neZaman": "Yardım menüsünün başlık/etiket parçası; !help/!komutlar menüsünde yalnız ilgili oyuncuya birleştirilerek gönderilir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Sohbet",
+      "en": "Chat"
+    },
+    "help.game": {
+      "neZaman": "Yardım menüsünün başlık/etiket parçası; !help/!komutlar menüsünde yalnız ilgili oyuncuya birleştirilerek gönderilir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Maç",
+      "en": "Match"
+    },
+    "help.complaint": {
+      "neZaman": "Yardım menüsünün başlık/etiket parçası; !help/!komutlar menüsünde yalnız ilgili oyuncuya birleştirilerek gönderilir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Şikayet ve Oylama",
+      "en": "Reports & Voting"
+    },
+    "help.discord": {
+      "neZaman": "Yardım menüsünün başlık/etiket parçası; !help/!komutlar menüsünde yalnız ilgili oyuncuya birleştirilerek gönderilir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Discord ve Premium",
+      "en": "Discord & Premium"
+    },
+    "help.intro": {
+      "neZaman": "!help / !komutlar açılınca yalnız komutu yazana kategori menüsünün giriş satırı; ek emoji öneki eklenmez.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj",
+      "tr": "▸ @{name}, kategori numarası yaz:",
+      "en": "▸ @{name}, type a category number:"
+    },
+    "help.reminder": {
+      "neZaman": "Başarılı girişten sonra gecikmeli olarak yalnız ilgili oyuncuya komutları hatırlatır; varsayılan 10 saniye. Oyuncu/oturum değişmişse eski bildirim gönderilmez.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj",
+      "tr": "▸ Komutlar için !komutlar yaz.",
+      "en": "▸ Type !help for commands."
+    },
+    "help.invalid": {
+      "neZaman": "Açık yardım menüsünde geçersiz kategori seçilirse yalnız seçene özel hata ve menü kapanır.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj",
+      "tr": "✖ Geçersiz seçim · menü kapandı. Açmak için !help yaz.",
+      "en": "✖ Invalid choice · menu closed. Type !help to reopen."
+    },
+    "help.category": {
+      "neZaman": "Açık yardım menüsünde 1–6 rakamı seçilince yalnız ilgili oyuncuya kategori başlığı ve komut satırlarını birleştirir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj",
+      "tr": "▸ {title}\n{commands}",
+      "en": "▸ {title}\n{commands}"
+    },
+    "help.notReady": {
+      "neZaman": "Yardım öğesi ready:false ise o komut satırının sonuna eklenen durum parçası; tek başına gönderilmez.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "yakında",
+      "en": "soon"
+    },
+    "help.usage.language": {
+      "neZaman": "Yardım menüsünün başlık/etiket parçası; !help/!komutlar menüsünde yalnız ilgili oyuncuya birleştirilerek gönderilir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "!tr / !en",
+      "en": "!tr / !en"
+    },
+    "help.command.open": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "komut menüsü",
+      "en": "command menu"
+    },
+    "help.command.players": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "oyuncular ve ID'leri",
+      "en": "players and their IDs"
+    },
+    "help.command.auth": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "HaxBall auth değerini sana özel gösterir",
+      "en": "privately shows your HaxBall auth"
+    },
+    "help.command.afk": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "AFK aç/kapat",
+      "en": "toggle AFK"
+    },
+    "help.command.language": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "bot dilini değiştir",
+      "en": "change bot language"
+    },
+    "help.command.rank": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "rütbe ve istatistik (sen veya başka biri)",
+      "en": "rank and stats (yours or another player's)"
+    },
+    "help.command.teamChat": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "yalnız takımına mesaj",
+      "en": "message only your team"
+    },
+    "help.command.admin": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "yöneticileri çağır",
+      "en": "call the administrators"
+    },
+    "help.command.toggleAdmin": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "yönetici yetkisini aç/kapat",
+      "en": "toggle admin privileges"
+    },
+    "help.command.kick": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "oyuncuyu at",
+      "en": "kick a player"
+    },
+    "help.command.ban": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "oyuncuyu yasakla",
+      "en": "ban a player"
+    },
+    "help.command.clearbans": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "ban listesini temizle",
+      "en": "clear the ban list"
+    },
+    "help.command.mute": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "oyuncuyu sustur",
+      "en": "mute a player"
+    },
+    "help.command.unmute": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "susturmayı kaldır",
+      "en": "unmute a player"
+    },
+    "help.command.muteall": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "genel sohbeti kapat",
+      "en": "close public chat"
+    },
+    "help.command.unmuteall": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "genel sohbeti aç",
+      "en": "reopen public chat"
+    },
+    "help.command.roompassword": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "oda şifresi koy",
+      "en": "set the room password"
+    },
+    "help.command.removeroompassword": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "oda şifresini kaldır",
+      "en": "remove the room password"
+    },
+    "help.command.showroompassword": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "oda şifresini göster",
+      "en": "show the room password"
+    },
+    "help.command.register": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "kayıt ol",
+      "en": "register"
+    },
+    "help.command.login": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "giriş yap",
+      "en": "log in"
+    },
+    "help.command.passwordChange": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "şifre değiştir",
+      "en": "change password"
+    },
+    "help.command.passwordRecovery": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "şifreni kurtar",
+      "en": "recover your password"
+    },
+    "help.command.selfStats": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "istatistiklerin",
+      "en": "your stats"
+    },
+    "help.command.otherStats": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "başkasının istatistikleri",
+      "en": "another player's stats"
+    },
+    "help.command.seasonPoints": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "sezon puanı sıralaması",
+      "en": "season points ranking"
+    },
+    "help.command.matchStar": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "maçın yıldızı",
+      "en": "player of the match"
+    },
+    "help.command.goalKing": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "gol krallığı",
+      "en": "top scorers"
+    },
+    "help.command.assistKing": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "asist krallığı",
+      "en": "top assists"
+    },
+    "help.command.saves": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "kurtarış sıralaması",
+      "en": "saves ranking"
+    },
+    "help.command.cleanSheets": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "clean sheet sıralaması",
+      "en": "clean sheets ranking"
+    },
+    "help.command.steals": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "top çalma sıralaması",
+      "en": "ball steals ranking"
+    },
+    "help.command.streakRecord": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "seri rekoru",
+      "en": "streak record"
+    },
+    "help.command.font": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "yazı boyutu",
+      "en": "text size"
+    },
+    "help.command.changePosition": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "mevki değiştir",
+      "en": "change position"
+    },
+    "help.command.formation": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "mevkin ve takım dizilişi",
+      "en": "your position and team formation"
+    },
+    "help.command.matchTime": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "maç süresi",
+      "en": "match length"
+    },
+    "help.command.afkPlayers": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "AFK oyuncular",
+      "en": "AFK players"
+    },
+    "help.command.winStreak": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "galibiyet serisi",
+      "en": "win streak"
+    },
+    "help.command.callAdmin": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "yetkili çağır",
+      "en": "call an admin"
+    },
+    "help.command.voteKick": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "ban oylamasında oy ver",
+      "en": "vote in a ban poll"
+    },
+    "help.command.discord": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Discord bağlantısı",
+      "en": "Discord invite"
+    },
+    "help.command.premium": {
+      "neZaman": "Yardım kategorisindeki komut satırının açıklama parçasıdır. !help/!komutlar sonrası ilgili kategori rakamını seçene gösterilir; tek başına anons edilmez. Kullanım biçimi config/help-menu.config.js içinden eklenir.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Premium bilgisi",
+      "en": "Premium info"
+    },
+    "players.empty": {
+      "neZaman": "!oyuncular çıktısındaki liste boş olduğunda kullanılan parça.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "▸ Odada oyuncu yok.",
+      "en": "▸ No players in the room."
+    },
+    "player.notFound": {
+      "neZaman": "Hedef ID gerektiren komutlarda hedef bulunamazsa yalnız komutu yazana kullanım bilgisiyle hata.",
+      "amac": "Oyuncuya kullanabileceği komutları ve doğru kullanımı gösterir.",
+      "tur": "mesaj",
+      "tr": "✖ Oyuncu bulunamadı. Kullanım › {usage}",
+      "en": "✖ Player not found. Usage › {usage}"
+    }
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "highestRank": "Ulaşılamaz",
+  "labels": {
+    "Rütbesiz": {
+      "color": "#C2A79F",
+      "style": "normal",
+      "sound": 0,
+      "before": 1,
+      "after": 1,
+      "labelEN": "Unranked"
+    },
+    "Seçkin": {
+      "color": "#B4D8E0",
+      "style": "normal",
+      "sound": 0,
+      "before": 1,
+      "after": 1,
+      "labelEN": "Elite"
+    },
+    "Premium": {
+      "color": "#F2E16F",
+      "style": "normal",
+      "sound": 0,
+      "before": 1,
+      "after": 1,
+      "labelEN": "Premium"
+    },
+    "Bronz": {
+      "color": "#C2A79F",
+      "style": "normal",
+      "sound": 0,
+      "before": 1,
+      "after": 1,
+      "labelEN": "Bronze"
+    },
+    "Efsane": {
+      "color": "#E6AEAE",
+      "style": "normal",
+      "sound": 0,
+      "before": 1,
+      "after": 1,
+      "labelEN": "Legend"
+    },
+    "Altın": {
+      "color": "#D1CA9D",
+      "style": "normal",
+      "sound": 0,
+      "before": 1,
+      "after": 1,
+      "labelEN": "Gold"
+    },
+    "Ulaşılamaz": {
+      "color": "#87E6AC",
+      "style": "normal",
+      "sound": 0,
+      "before": 1,
+      "after": 1,
+      "labelEN": "Unreachable"
+    }
+  },
+  "adminChat": {
+    "color": "#DECBCA",
+    "style": "bold",
+    "sound": 0,
+    "before": 1,
+    "after": 1
+  },
+  "teams": {
+    "red": {
+      "icon": "🔴",
+      "teamTR": "Kırmızı",
+      "teamEN": "Red"
+    },
+    "blue": {
+      "icon": "🔵",
+      "teamTR": "Mavi",
+      "teamEN": "Blue"
+    }
+  },
+  "events": {
+    "banVote": {
+      "template": "🗳️ [{id}] {name} için ban oylaması:    {bar} %{percent}    ({remaining}  sonra kapanacak.)",
+      "color": "#CB8F51",
+      "style": "normal",
+      "sound": 1,
+      "templateEN": "🗳️ [{id}] Ban vote for {name}:    {bar} {percent}%    (closes in {remaining}.)"
+    },
+    "throwIn": {
+      "template": "{icon} Taç atışı.",
+      "color": "#FEFEFE",
+      "style": "normal",
+      "sound": 1,
+      "templateEN": "{icon} Throw-in."
+    },
+    "offside": {
+      "template": "🚩 Ofsayt.",
+      "color": "#FF4242",
+      "style": "normal",
+      "sound": 1,
+      "templateEN": "🚩 Offside."
+    },
+    "indirectFreeKick": {
+      "template": "{icon} {teamTR} takım endirekt serbest vuruş kullanacak.",
+      "color": "#FEFEFE",
+      "style": "normal",
+      "sound": 1,
+      "templateEN": "{icon} {teamEN} team will take an indirect free kick."
+    },
+    "goal": {
+      "template": "▾▾▾   ▾▾▾   ▾▾▾   ▾▾▾   ▾▾▾   ▾▾▾   ▾▾▾   ▾▾▾   ▾▾▾   ▾▾▾   ▾▾▾   ▾▾▾   ▾▾▾   ▾▾▾\n ⌜    𝙂𝙊𝙇    ⌟  ⚽️  {scorer}{assistPart}    ⌊ K. Takım ⌋ 🟥 {red} - {blue} 🟦 ⌊ Mavi Takım ⌋\n▴▴▴   ▴▴▴   ▴▴▴   ▴▴▴   ▴▴▴   ▴▴▴   ▴▴▴   ▴▴▴   ▴▴▴   ▴▴▴   ▴▴▴   ▴▴▴   ▴▴▴   ▴▴▴",
+      "color": {
+        "red": "#FF2F2F",
+        "blue": "#2F97FF"
+      },
+      "style": "bold",
+      "sound": 1,
+      "templateEN": "▾▾▾   ▾▾▾   ▾▾▾   ▾▾▾   ▾▾▾   ▾▾▾   ▾▾▾   ▾▾▾   ▾▾▾   ▾▾▾   ▾▾▾   ▾▾▾   ▾▾▾   ▾▾▾\n ⌜    𝙂𝙊𝘼𝙇    ⌟  ⚽️  {scorer}{assistPart}    ⌊ Red Team ⌋ 🟥 {red} - {blue} 🟦 ⌊ Blue Team ⌋\n▴▴▴   ▴▴▴   ▴▴▴   ▴▴▴   ▴▴▴   ▴▴▴   ▴▴▴   ▴▴▴   ▴▴▴   ▴▴▴   ▴▴▴   ▴▴▴   ▴▴▴   ▴▴▴"
+    },
+    "corner": {
+      "template": "{icon} Köşe vuruşu.",
+      "color": "#FEFEFE",
+      "style": "normal",
+      "sound": 1,
+      "templateEN": "{icon} Corner kick."
+    },
+    "foul": {
+      "template": "🚫 {teamTR} takım için faul.",
+      "color": "#FF4242",
+      "style": "normal",
+      "sound": 1,
+      "templateEN": "🚫 Foul for the {teamEN} team."
+    },
+    "yellow": {
+      "template": "🟨 @{name}, sarı kart.",
+      "color": "#EDCA2D",
+      "style": "normal",
+      "sound": 0,
+      "templateEN": "🟨 @{name}, yellow card."
+    },
+    "freeKick": {
+      "template": "{icon} {teamTR} takım serbest vuruş kullanacak.",
+      "color": "#FEFEFE",
+      "style": "normal",
+      "sound": 1,
+      "templateEN": "{icon} {teamEN} team will take a free kick."
+    },
+    "advantage": {
+      "template": "▶️ Faul avantaja bırakıldı.",
+      "color": "#FEFEFE",
+      "style": "normal",
+      "sound": 1,
+      "templateEN": "▶️ Foul: advantage played."
+    },
+    "goalKick": {
+      "template": "{icon} Kale vuruşu.",
+      "color": "#FEFEFE",
+      "style": "normal",
+      "sound": 1,
+      "templateEN": "{icon} Goal kick."
+    },
+    "badThrow": {
+      "template": "🚫 Hatalı taç kullanımı.",
+      "color": "#FF4242",
+      "style": "normal",
+      "sound": 1,
+      "templateEN": "🚫 Invalid throw-in."
+    },
+    "leadEnd": {
+      "template": "{icon} {teamTR} takım farkı 3'e çıkardığı için maç sona erdi.",
+      "color": "#FF4242",
+      "style": "bold",
+      "sound": 1,
+      "templateEN": "{icon} {teamEN} team went 3 goals ahead; the match has ended."
+    },
+    "winner": {
+      "template": "{teamEN} team has won the match",
+      "color": "#7ED6A5",
+      "style": "normal",
+      "sound": 0,
+      "templateEN": "{teamEN} team has won the match"
+    }
+  },
+  "rankLabels": {
+    "unranked": "Rütbesiz",
+    "bronze": "Bronz",
+    "gold": "Altın",
+    "elite": "Seçkin",
+    "legend": "Efsane",
+    "unreachable": "Ulaşılamaz"
+  }
+}

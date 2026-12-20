@@ -1,0 +1,321 @@
+{
+  "grup": "Maç, gol ve sonuç",
+  "aciklama": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+  "mesajlar": {
+    "matchClock.added": {
+      "neZaman": "Ana maçta normal süre dolduğunda ve sonraki dakika kontrollerinde gereken ek süre yuvarlanarak değişmişse herkese duyurulur. Anons dakika hesabı, gerçek oynanacak saniyeyi kesmez.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj",
+      "tr": "⏱ UZATMA · {minutes}+{added} dk",
+      "en": "⏱ ADDED TIME · {minutes}+{added} min"
+    },
+    "matchClock.lastAttack": {
+      "neZaman": "Gerçek maç süresi dolduğu hâlde hücum sürdüğü için son atak aşamasına geçilince herkese bir kez gönderilir; beyaz ve normal yazı.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj",
+      "tr": "⏱ SON ATAK",
+      "en": "⏱ LAST ATTACK"
+    },
+    "matchEnd.title": {
+      "neZaman": "Maç sonu skor panelinin başlığı; tek başına gönderilmez. Düz metin başlık, tek satırlı sonuç paneline katılır.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "MAÇ SONU",
+      "en": "FULL TIME"
+    },
+    "matchEnd.goalDifference": {
+      "neZaman": "Normal maçta üç farkı sağlayan golün kutlaması tamamlanıp santra yerleşimi yapıldığında herkese bitiş nedeni duyurulur; oyun pause edilir ve maç sonucu akışı çalışır.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj",
+      "tr": "{icon} {team} takım 3 gol fark yaptı · maç bitti.",
+      "en": "{icon} {team} team went 3 goals ahead · match over."
+    },
+    "matchEnd.team.red": {
+      "neZaman": "Maç sonu skor panelindeki takım adı; tek başına anons değildir.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Kırmızı",
+      "en": "Red"
+    },
+    "matchEnd.team.blue": {
+      "neZaman": "Maç sonu skor panelindeki takım adı; tek başına anons değildir.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Mavi",
+      "en": "Blue"
+    },
+    "matchEnd.penalties": {
+      "neZaman": "Maç sonu paneline seri penaltı sonucu varsa eklenen skor parçası.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": " · Penaltılar {red}–{blue}",
+      "en": " · Penalties {red}–{blue}"
+    },
+    "matchClock.forfeit": {
+      "neZaman": "Bir takımın oyuncu sayısı hükmen mağlubiyet koşuluna düştüğünde herkese sonucu açıklar. {team} kazanan takımdır.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj",
+      "tr": "🏁 Rakip kadro gereken oyuncu sayısının altına düştü · {team} hükmen kazandı.",
+      "en": "🏁 The opposing side has too few players to continue · {team} wins by forfeit."
+    },
+    "goal.title": {
+      "neZaman": "Normal maç ve seri penaltı gol panelindeki GOL başlığı; tek başına gönderilmez.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "GOL",
+      "en": "GOAL"
+    },
+    "goal.team.red": {
+      "neZaman": "Gol panelinin skor satırındaki takım adı; tek başına anons değildir.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Kırmızı",
+      "en": "Red"
+    },
+    "goal.team.blue": {
+      "neZaman": "Gol panelinin skor satırındaki takım adı; tek başına anons değildir.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Mavi",
+      "en": "Blue"
+    },
+    "goal.own": {
+      "neZaman": "Kendi kalesine golde golcünün yanındaki kısa işaret.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "kk",
+      "en": "og"
+    },
+    "goal.unknown": {
+      "neZaman": "Golü atan oyuncu belirlenememişse gol panelindeki isim yerine kullanılır.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Golcü belirlenemedi",
+      "en": "Unknown scorer"
+    },
+    "language.changed": {
+      "neZaman": "!tr veya !en ile dil tercihi başarıyla değişince yalnız ilgili oyuncuya yeni dilde onay.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj",
+      "tr": "✔ Bot mesajları artık Türkçe.",
+      "en": "✔ Bot messages will now appear in English."
+    },
+    "language.failed": {
+      "neZaman": "Dil tercihi kaydedilemezse yalnız işlemi yapana hata.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj",
+      "tr": "✖ Dil tercihi kaydedilemedi · tekrar dene.",
+      "en": "✖ Language preference not saved · try again."
+    },
+    "language.usage": {
+      "neZaman": "Dil komutuna beklenmeyen argüman verilince yalnız yazana kullanım yönergesi.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj",
+      "tr": "▸ Kullanım › !tr veya !en",
+      "en": "▸ Usage › !tr or !en"
+    },
+    "gameCommand.usage": {
+      "neZaman": "Oyun komutunun argümanları geçersiz olduğunda yalnız komutu yazana beklenen kullanımı gösterir.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj",
+      "tr": "✖ Kullanım › {usage}",
+      "en": "✖ Usage › {usage}"
+    },
+    "gameCommand.duration": {
+      "neZaman": "!dk / !time sorgusunda yalnız komutu yazana yapılandırılmış normal maç süresi.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj",
+      "tr": "⏱ Maç süresi: {minutes} dk.",
+      "en": "⏱ Match length: {minutes} min."
+    },
+    "gameCommand.afkCount": {
+      "neZaman": "!afks sorgusunda yalnız komutu yazana AFK oyuncu sayısı.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj",
+      "tr": "💤 AFK oyuncu: {count}",
+      "en": "💤 AFK players: {count}"
+    },
+    "gameCommand.noStreak": {
+      "neZaman": "!seri / !streak sorgusunda devam eden seri yoksa yalnız komutu yazana özel cevap.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj",
+      "tr": "▸ @{name}, şu an devam eden bir seri yok.",
+      "en": "▸ @{name}, no winning streak is running right now."
+    },
+    "gameCommand.streak": {
+      "neZaman": "!seri / !streak sorgusunda seri varsa yalnız komutu yazana takım ve seri sayısı.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj",
+      "tr": "🔥 {avatar} {team} takım · {count} maçlık galibiyet serisi",
+      "en": "🔥 {avatar} {team} team · {count}-match winning streak"
+    },
+    "gameCommand.streakRecord": {
+      "neZaman": "!serirekoru / !streakrecord sorgusunda kayıt varsa yalnız komutu yazana rekor maç sayısı ve rekor kadronun isimleri.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj",
+      "tr": "🏆 Seri rekoru · {count} maç — {names}",
+      "en": "🏆 Streak record · {count} matches — {names}"
+    },
+    "gameCommand.noStreakRecord": {
+      "neZaman": "!serirekoru sorgusunda henüz rekor tutulmamışsa yalnız sorgulayana bilgi.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj",
+      "tr": "▸ Henüz kayıtlı seri rekoru yok.",
+      "en": "▸ No streak record yet."
+    },
+    "flow.littleMatch.started": {
+      "neZaman": "Isınmadan küçük maça geçilirken herkese küçük maç başlangıcı ve gol hedefi duyurulur.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj",
+      "tr": "⚽ Küçük maç başladı · {goals} gole ulaşan kazanır.",
+      "en": "⚽ Small match started · first to {goals} goals wins."
+    },
+    "flow.littleMatch.remixed": {
+      "neZaman": "Küçük maç sonrasında takımlar yeniden karıştırılıp yeni küçük maç açıldığında herkese bilgi.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj",
+      "tr": "🔀 Takımlar karıştırıldı · yeni küçük maç başladı.",
+      "en": "🔀 Teams reshuffled · a new small match has started."
+    },
+    "flow.littleMatch.minimumPlayers": {
+      "neZaman": "Küçük maçta gol sonrası ara santra yapılırken ana maçı başlatmak için yeterli aktif oyuncu yoksa herkese gereken asgari sayı duyurulur.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj",
+      "tr": "▸ Maçın başlaması için odada en az {count} aktif oyuncu gerekli.",
+      "en": "▸ The match needs at least {count} active players in the room."
+    },
+    "matchRating.summary": {
+      "neZaman": "Maç sonu yalnız o oyuncuya iki satırlı bireysel istatistik özeti. Rating >=7 #00ff80; 5 dahil ve 7 altı #ffcc00; 5 altı #ff3333. Özel rating-bold biçimi; iki satır sade ayraçlarla yazılır; zorunlu sütun hizalama yoktur.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj",
+      "tr": "📈 RATING: {rating}   ⏱ DAKİKA: {minutes}   🏄 POZİSYON: {position}   🥷 POZ. UYUM: %{compliance}   ⚽ GOL: {goals}   🎯 ASİST: {assists}\n{shotSummary}   🧠 PAS: {completedPasses}/{passes}   ✅ TOP ÇALMA: {tackles}   ❌ TOP KAYBI: {losses}   👀 xG: {expectedGoals}   💬 xA: {expectedAssists}",
+      "en": "📈 RATING: {rating}   ⏱ MINUTES: {minutes}   🏄 POSITION: {position}   🥷 POS. COMPLIANCE: {compliance}%   ⚽ GOALS: {goals}   🎯 ASSISTS: {assists}\n{shotSummary}   🧠 PASSES: {completedPasses}/{passes}   ✅ BALL WINS: {tackles}   ❌ LOSSES: {losses}   👀 xG: {expectedGoals}   💬 xA: {expectedAssists}"
+    },
+    "matchRating.shots": {
+      "neZaman": "Kaleci olmayan oyuncunun bireysel maç sonu ikinci satırındaki isabetli/toplam şut parçası.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "🥾 ŞUT: {shotsOnTarget}/{shots}",
+      "en": "🥾 SHOTS: {shotsOnTarget}/{shots}"
+    },
+    "matchRating.saves": {
+      "neZaman": "Kalecinin bireysel maç sonu ikinci satırında şut yerine kullanılan kurtarış parçası.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "🧤 KURTARIŞ: {saves}",
+      "en": "🧤 SAVES: {saves}"
+    },
+    "matchRating.playerOfTheMatch": {
+      "neZaman": "Maç verisinde maçın adamı seçilmişse herkese isim ve rating; beyaz ve kalın (potm-bold) duyuru.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj",
+      "tr": "⭐ MAÇIN ADAMI · {name} ({rating})",
+      "en": "⭐ PLAYER OF THE MATCH · {name} ({rating})"
+    },
+    "matchRating.role.goalkeeper": {
+      "neZaman": "Bireysel maç sonu istatistiğinde pozisyonun kısa kodu; bağımsız anons değildir.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "KL",
+      "en": "GK"
+    },
+    "matchRating.role.defender": {
+      "neZaman": "Bireysel maç sonu istatistiğinde pozisyonun kısa kodu; bağımsız anons değildir.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "DEF",
+      "en": "DEF"
+    },
+    "matchRating.role.midfielder": {
+      "neZaman": "Bireysel maç sonu istatistiğinde pozisyonun kısa kodu; bağımsız anons değildir.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "ORT",
+      "en": "MID"
+    },
+    "matchRating.role.forward": {
+      "neZaman": "Bireysel maç sonu istatistiğinde pozisyonun kısa kodu; bağımsız anons değildir.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "ST",
+      "en": "ST"
+    },
+    "matchEnd.winner": {
+      "neZaman": "Normal maçın veya seri penaltıların kazananı belli olduğunda skor satırından sonra herkese İngilizce, emojisiz gönderilen sonuç satırı. Takım adı Red veya Blue olur.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj",
+      "tr": "{team} team won the match",
+      "en": "{team} team won the match"
+    },
+    "matchEnd.winStreak": {
+      "neZaman": "Maçın adamı duyurusunun ardından kazanan takımın devam eden galibiyet serisini takım renginde açıklar.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "{team} takım {count} maçtır kazanıyor.",
+      "en": "{team} team has won {count} matches in a row."
+    },
+    "gameplay.sub.enter": {
+      "neZaman": "Normal maçta sahaya giriş izni verilen oyuncunun atanmış mevkisi bulunamazsa yalnızca o oyuncuya gönderilen genel giriş bildirimi.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj",
+      "tr": "✔ Sahaya girebilirsin · mevkine sadık kal.",
+      "en": "✔ You may enter the pitch · stay in your position."
+    },
+    "gameplay.sub.enterPosition": {
+      "neZaman": "Normal maçta yedeğe sahaya giriş izni verildiğinde yalnızca o oyuncuya güncel atanmış mevkisiyle birlikte gönderilir. Oyun durmuşken takıma seçilirse hemen gönderilir.",
+      "amac": "Oyuncuya hangi mevkide oynayacağını ve artık sahaya girebileceğini bildirir.",
+      "tur": "mesaj",
+      "tr": "✔ Mevkin: {position} · Sahaya girebilirsin, mevkine sadık kal.",
+      "en": "✔ Your position: {position} · You may enter the pitch, stay in your position."
+    },
+    "gameplay.sub.wait": {
+      "neZaman": "Sıradaki duran topu bekleyen yedeğe özel bekleme bildirimi.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj",
+      "tr": "⏳ Yedek bölgesinde bekle · ilk duran topta sahaya alınacaksın.",
+      "en": "⏳ Wait in the substitute zone · you'll come on at the next stoppage."
+    },
+    "gameplay.sub.start": {
+      "neZaman": "Oyuncu değişikliği için sistem pause başlattığında herkese gönderilir.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj",
+      "tr": "🔄 Oyuncu değişikliği yapılıyor…",
+      "en": "🔄 Substitutions in progress…"
+    },
+    "gameplay.sub.resume": {
+      "neZaman": "Oyuncu değişikliğinin sahip olduğu pause kaldırıldığında herkese gönderilir.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "mesaj",
+      "tr": "▶ Oyun devam ediyor.",
+      "en": "▶ Play resumes."
+    },
+    "gameplay.team.noVacancy": {
+      "neZaman": "Eski regex çevirisinin yerini alan ayrılmış sözlük kaydı. Güncel oyunda aktif çağrısı yok; yeni anons tetiklenmez.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "pasif",
+      "tr": "✖ Takımında boş kontenjan yok.",
+      "en": "✖ Your team has no vacant slots."
+    },
+    "gameplay.shortHanded.complete": {
+      "neZaman": "Eski regex çevirisinin yerini alan ayrılmış sözlük kaydı. Güncel oyunda aktif çağrısı yok; yeni anons tetiklenmez.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "pasif",
+      "tr": "▶ Kadro tamamlandı · oyun devam ediyor.",
+      "en": "▶ Teams are complete · play resumes."
+    },
+    "gameplay.shortHanded.waiting": {
+      "neZaman": "Eski regex çevirisinin yerini alan ayrılmış sözlük kaydı. Güncel oyunda aktif çağrısı yok; yeni anons tetiklenmez.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "pasif",
+      "tr": "⏸ Eksik takım oyuncu seçiyor…",
+      "en": "⏸ The short-handed team is picking a player…"
+    },
+    "gameplay.shortHanded.hint": {
+      "neZaman": "Eski regex çevirisinin yerini alan ayrılmış sözlük kaydı. Güncel oyunda aktif çağrısı yok; yeni anons tetiklenmez.",
+      "amac": "Skoru, maç süresini veya sonuç bilgisini gösterir.",
+      "tur": "pasif",
+      "tr": "▸ Eksik kadro için specten bir oyuncunun ID'sini yaz.",
+      "en": "▸ Type a spectator's ID to fill the vacant slot."
+    }
+  }
+}

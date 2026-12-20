@@ -1,0 +1,433 @@
+{
+  "grup": "Diziliş, kaptan ve mevki",
+  "aciklama": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+  "mesajlar": {
+    "flow.adminMove.restartOwner": {
+      "neZaman": "Yönetici yakın frikik veya maç içi penaltı kullanıcısını vuruş bitmeden spec/başka takıma taşımak isterse yalnız işlemi yapan yöneticiye özel engel bildirimi.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Yakın frikik ya da penaltı atıcısı, vuruş bitmeden taşınamaz.",
+      "en": "✖ The close-range free-kick or penalty taker can't be moved before the kick."
+    },
+    "flow.adminMove.full": {
+      "neZaman": "Yönetici oyuncuyu kapasitesi dolu takıma taşımak isterse yalnız yöneticiye takım sınırı ve işlemin reddi bildirilir.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Takım dolu (sınır: {count}). Oyuncu taşınamadı.",
+      "en": "✖ Team is full (limit: {count}). The player was not moved."
+    },
+    "flow.adminMove.ineligible": {
+      "neZaman": "Yönetici giriş yapmamış/AFK/kırmızı kartlı oyuncuyu takıma almak isterse yalnız yöneticiye uygunluk hatası.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Giriş yapmamış, AFK veya kırmızı kartlı oyuncular takıma alınamaz.",
+      "en": "✖ Players who are logged out, AFK or sent off can't join a team."
+    },
+    "flow.adminMove.unavailable": {
+      "neZaman": "Seri penaltı veya güvenli olmayan harita geçişi sırasında yönetici takım değişikliği denerse yalnız yöneticiye engel bildirimi.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Seri penaltı veya harita geçişi sırasında oyuncu taşınamaz.",
+      "en": "✖ Players can't be moved during a shootout or map transition."
+    },
+    "gameCommand.changeFormationOnly": {
+      "neZaman": "!değiş komutu diziliş/mevki seçimi dışındayken kullanılırsa yalnız yazana hata.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Bu komut yalnızca diziliş haritasında mevki seçerken kullanılır.",
+      "en": "✖ This command only works while picking a position on the formation map."
+    },
+    "gameCommand.positionReleased": {
+      "neZaman": "!değiş ile seçili mevki bırakıldığında yalnız bırakan oyuncuya yeniden seçim yapabileceği bildirilir.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "📍 Mevkin boşaltıldı · yeniden seçebilirsin.",
+      "en": "📍 Position released · you can pick again."
+    },
+    "gameCommand.formationComplete": {
+      "neZaman": "Dizilişte !değiş ile mevki bırakma isteği artık kapalıysa yalnız isteği yapana gösterilir.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Diziliş tamamlandı · maç başlarken mevki değiştiremezsin.",
+      "en": "✖ Formation complete · you cannot change position while the match is starting."
+    },
+    "flow.formation.team": {
+      "neZaman": "Diziliş tamamlandığında her iki takımın dizilişi herkese ayrı satırla takım rengiyle duyurulur.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "{avatar} {team} takım · {formation}",
+      "en": "{avatar} {team} team · {formation}"
+    },
+    "flow.formation.yours": {
+      "neZaman": "Normal maç haritası başlarken yalnız ilgili takım oyuncusuna kendi takım dizilişi gönderilir.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "{avatar} Dizilişin · {formation}",
+      "en": "{avatar} Your formation · {formation}"
+    },
+    "flow.formation.role": {
+      "neZaman": "Maç haritası başında kişisel diziliş bilgisinin ardından yalnız ilgili oyuncuya rolü gönderilir; rol çeviri parçasıyla doldurulur.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "{avatar} Mevkin: {position}",
+      "en": "{avatar} Your position: {position}"
+    },
+    "formation.role.goalkeeper": {
+      "neZaman": "Maç başlangıcındaki kişisel mevki mesajında rol veya kanat adını dolduran çeviri parçası.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Kaleci",
+      "en": "goalkeeper"
+    },
+    "formation.role.defender": {
+      "neZaman": "Maç başlangıcındaki kişisel mevki mesajında rol veya kanat adını dolduran çeviri parçası.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Defans",
+      "en": "defender"
+    },
+    "formation.role.midfielder": {
+      "neZaman": "Maç başlangıcındaki kişisel mevki mesajında rol veya kanat adını dolduran çeviri parçası.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Orta saha",
+      "en": "midfielder"
+    },
+    "formation.role.forward": {
+      "neZaman": "Maç başlangıcındaki kişisel mevki mesajında rol veya kanat adını dolduran çeviri parçası.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Forvet",
+      "en": "forward"
+    },
+    "formation.role.ml": {
+      "neZaman": "Maç başlangıcındaki kişisel mevki mesajında rol veya kanat adını dolduran çeviri parçası.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Sol kanat",
+      "en": "left winger"
+    },
+    "formation.role.mr": {
+      "neZaman": "Maç başlangıcındaki kişisel mevki mesajında rol veya kanat adını dolduran çeviri parçası.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Sağ kanat",
+      "en": "right winger"
+    },
+    "premium.positionVacant": {
+      "neZaman": "Normal maçta takımında gerçek bir mevki boşaldığında değişim hakkı bulunan Premium takım arkadaşına özel bilgi verir; ghost rezervasyonu boşluk sayılmaz.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "!mevki {number} yazarak boşalan mevkiye geçebilirsiniz",
+      "en": "Type !mevki {number} to move into the vacant position"
+    },
+    "premium.positionChanged": {
+      "neZaman": "Premium oyuncu maçlık hakkıyla boş mevkiye başarıyla geçtiğinde herkese yeşil duyuru gönderilir.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "🌟 @{name}, Premium avantajını kullanarak mevkisini değiştirdi.",
+      "en": "🌟 @{name} used their Premium benefit to change position."
+    },
+    "position.none": {
+      "neZaman": "!mevkim sorgusunda veya seçili mevki gerektiren komutta oyuncunun mevki kaydı yoksa kendisine özel bilgi.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ @{name}, şu an bir mevkin yok.",
+      "en": "✖ @{name}, you don't have a position right now."
+    },
+    "position.selected": {
+      "neZaman": "!mevkim / !position sorgusunda yalnız ilgili oyuncuya mevcut rol açıklaması.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "📍 @{name}, {role}.",
+      "en": "📍 @{name}, you are playing as {role}."
+    },
+    "formation.positionWarning": {
+      "neZaman": "Diziliş haritasında mevki seçme süresinin uyarı eşiğinde yalnız henüz mevki seçmemiş oyuncuya kalan saniye ve kick uyarısı.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "▲ @{name}, {seconds} sn içinde mevki seçmezsen odadan atılacaksın.",
+      "en": "▲ @{name}, pick a position within {seconds}s or you'll be kicked."
+    },
+    "position.role.defender": {
+      "neZaman": "!mevkim cevabında oyuncunun mevcut rolünü açıklayan parça; yalnız sorgulayanın birleşik mesajında gösterilir.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Stoper mevkiindesin",
+      "en": "a defender"
+    },
+    "position.role.midfielder": {
+      "neZaman": "!mevkim cevabında oyuncunun mevcut rolünü açıklayan parça; yalnız sorgulayanın birleşik mesajında gösterilir.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Orta saha mevkiindesin",
+      "en": "a midfielder"
+    },
+    "position.role.forward": {
+      "neZaman": "!mevkim cevabında oyuncunun mevcut rolünü açıklayan parça; yalnız sorgulayanın birleşik mesajında gösterilir.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Forvet mevkiindesin",
+      "en": "a forward"
+    },
+    "position.role.goalkeeper": {
+      "neZaman": "!mevkim cevabında oyuncunun mevcut rolünü açıklayan parça; yalnız sorgulayanın birleşik mesajında gösterilir.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Kaleci mevkiindesin",
+      "en": "a goalkeeper"
+    },
+    "flow.captain.signup": {
+      "neZaman": "Diziliş/kaptan başvurusu açıldığında herkese + ile aday olma süresi ve seçim bilgisi.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "▸ Kaptan olmak için {seconds} sn içinde sohbete + yaz. Deneyimli oyuncular öne geçer.",
+      "en": "▸ Type + in chat within {seconds}s to volunteer as captain. Experience counts."
+    },
+    "flow.captain.notEnough": {
+      "neZaman": "Sözlükte yetersiz kaptan adayı uyarısı; mevcut akışın otomatik kaptan seçimi nedeniyle çağrısı bulunmayabilir.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "▲ En az iki kaptan adayı lazım · kaptan olmak için + yaz.",
+      "en": "▲ At least two captain candidates are needed · type + to volunteer."
+    },
+    "flow.captain.alreadyCandidate": {
+      "neZaman": "Sözlükte eski tekrar adaylık yanıtı; güncel + başvurusunda adaylık anonsu bastırılmıştır.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "pasif",
+      "tr": "▸ Zaten adaysın.",
+      "en": "▸ You're already a candidate."
+    },
+    "flow.captain.candidateAdded": {
+      "neZaman": "Dizilişte veya maç içi kaptan seçiminde ilk + başvurusu kabul edilince yalnız başvuran oyuncuya gönderilir. Genel adaylıkta beyaz, tek takıma adaylıkta takım rengindedir. Tekrar + normal sohbetten işlenir.",
+      "amac": "Oyuncuya kaptanlık adaylığının kabul edildiğini özel olarak bildirir.",
+      "tur": "mesaj",
+      "tr": "@{name}, kaptanlık için aday oldun.",
+      "en": "@{name}, you are now a captain candidate."
+    },
+    "flow.captain.selected": {
+      "neZaman": "Diziliş aşamasında iki kaptan seçilince herkese kırmızı ve mavi kaptan isimleri duyurulur.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "🧢 Kaptanlar · 🟥 {red}   🟦 {blue}",
+      "en": "🧢 Captains · 🟥 {red}   🟦 {blue}"
+    },
+    "flow.matchCaptain.left": {
+      "neZaman": "Maç sırasında kaptan çıkınca yalnız o takım üyelerine ilk duyuru.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "▸ Kaptan odadan ayrıldı.",
+      "en": "▸ The captain left the room."
+    },
+    "flow.matchCaptain.signup": {
+      "neZaman": "Kaptan ayrılışı duyurusundan bir saniye sonra yalnız o takımın her üyesine kendi nickiyle adaylık daveti; kalın yazı.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "▸ @{name}, kaptan adayı olmak için + yaz.",
+      "en": "▸ @{name}, type + to volunteer as captain."
+    },
+    "flow.matchCaptain.selecting": {
+      "neZaman": "Takım içi kaptan seçim süresinin ortasında yalnız o takım üyelerine seçim sürüyor bilgisi.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "▸ Kaptan seçiliyor…",
+      "en": "▸ Picking a captain…"
+    },
+    "flow.matchCaptain.selected": {
+      "neZaman": "Takım içi kaptan seçilince yalnız o takım üyelerine kaptanın adı duyurulur; gönüllü yoksa takım içinden otomatik seçilir.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "ⓒ {name} · takım kaptanı",
+      "en": "ⓒ {name} · team captain"
+    },
+    "flow.team.red": {
+      "neZaman": "Takım adını kullanan maç akışı anonslarının ortak çeviri parçası.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Kırmızı",
+      "en": "Red"
+    },
+    "flow.team.blue": {
+      "neZaman": "Takım adını kullanan maç akışı anonslarının ortak çeviri parçası.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Mavi",
+      "en": "Blue"
+    },
+    "flow.draft.turn": {
+      "neZaman": "Diziliş oyuncu seçiminde sıra gelen kaptana veya yetkili takım üyelerine oyuncu ID listesinden seçim yönergesi.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "▸ Sıra sende ({team}) · listeden bir ID yaz.",
+      "en": "▸ Your pick ({team}) · type an ID from the list."
+    },
+    "flow.draft.exclusive": {
+      "neZaman": "Diziliş oyuncu seçimi açılınca herkese ilk seçim süresinin yalnız kaptanlara ait olduğu bilgisi.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "⏳ İlk {seconds} sn yalnız kaptanlar seçer; sonra takım arkadaşları da seçebilir.",
+      "en": "⏳ Only captains pick for the first {seconds}s; then teammates can too."
+    },
+    "flow.draft.teamAccess": {
+      "neZaman": "Dizilişte kaptanlara özel ilk seçim süresi dolunca herkese takım üyelerinin de sıra dahilinde seçim yapabileceği duyurulur.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "▸ Kaptan önceliği bitti · sıradaki takımın herhangi bir üyesi seçebilir.",
+      "en": "▸ Captain priority is over · any member of the team on the clock can pick."
+    },
+    "flow.draft.notYourTurn": {
+      "neZaman": "Diziliş seçim sırası/yetkisi olmayan kişi ID yazarsa yalnız kendisine uyarı.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Sıra sende değil.",
+      "en": "✖ It's not your pick."
+    },
+    "flow.draft.invalidPlayer": {
+      "neZaman": "Diziliş veya maç içi seçimde seçilemeyen oyuncu IDsi yazılırsa yalnız seçene hata; gerekirse liste yenilenir.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Bu ID seçilemez · güncel listeden seç.",
+      "en": "✖ That ID can't be picked · choose from the current list."
+    },
+    "flow.draft.playerSelected": {
+      "neZaman": "Eski kaptan oyuncu aldı duyurusu; güncel seçim akışında bu onay anonsu gönderilmez.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "pasif",
+      "tr": "✔ {captain}, {player} oyuncusunu seçti.",
+      "en": "✔ {captain} picked {player}."
+    },
+    "flow.draft.returnedToPool": {
+      "neZaman": "Dizilişte sayı azalınca denge için seçim havuzuna geri alınan oyuncuya özel bilgi.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "▸ Oyuncu sayısı azaldı; takımlar eşit kalsın diye seçim havuzuna geri alındın.",
+      "en": "▸ Player count dropped; you were returned to the pool to keep teams even."
+    },
+    "flow.formation.positions": {
+      "neZaman": "Eski toplu mevki seçme yönergesi; aktif çağrı yoksa yalnız sözlük kalıntısıdır.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "pasif",
+      "tr": "▸ Takımlar hazır · kick basılıyken takımının mevki dairelerinden birine gir.",
+      "en": "▸ Teams are set · hold kick and step into one of your team's position circles."
+    },
+    "flow.match.started": {
+      "neZaman": "Eski ana maç başlıyor duyurusu; güncel akışta bu başlangıç anonsu gönderilmez.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "pasif",
+      "tr": "🏟 {red}v{blue} · ana maç başlıyor.",
+      "en": "🏟 {red}v{blue} · the main match is starting."
+    },
+    "flow.match.vacancy": {
+      "neZaman": "Maçta kadro açılınca yalnız giriş yapmış, AFK olmayan ve seçilebilir seyircilere isimleriyle özel davet.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "▸ @{name}, maçta boş yer var · kaptanlar seni seçerse oyuna girersin.",
+      "en": "▸ @{name}, there's a vacancy · you'll join if the captains pick you."
+    },
+    "flow.match.shortHanded": {
+      "neZaman": "Maçta bir takım eksik kaldığında herkese hangi takımın eksik oynadığı duyurulur; normal yazı.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "{icon} {team} takım eksik oynuyor.",
+      "en": "{icon} The {team} team is playing short-handed."
+    },
+    "flow.matchPick.players": {
+      "neZaman": "Pause ile oyuncu alımında önce yalnız kaptana aday ID/nick listesi; ilk süre dolarsa tüm ilgili takım üyelerine açılır. Liste/adaylar değişince veya hatırlatmada yeniden gönderilebilir.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "{icon} Seçim ›   {players}",
+      "en": "{icon} Pick ›   {players}"
+    },
+    "flow.matchPick.time": {
+      "neZaman": "Maç içi pause seçimi sırasında kaptana verilen münhasır sürenin kalan saniyesi. İlk 10 saniye ve beş saniye kala hatırlatma gibi zamanlar match-flow yapılandırmasına bağlıdır.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "{icon} Süre › {seconds} sn",
+      "en": "{icon} Time › {seconds}s"
+    },
+    "flow.matchPick.captainOnly": {
+      "neZaman": "Kaptana özel süre bitmeden takım arkadaşı seçim yapmaya kalkarsa yalnız o oyuncuya bekleme bilgisi.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "⏳ Önce kaptanın seçmesi bekleniyor.",
+      "en": "⏳ Waiting for the captain to pick first."
+    },
+    "gameplay.position.privateWarning": {
+      "neZaman": "Hakem mevki ihlali uyarısı verdiğinde yalnız ilgili oyuncuya üç kez gönderilir.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "mesaj",
+      "tr": "@{name}, mevkine uymazsa atılacaksın!",
+      "en": "@{name}, return to your position or you will be removed!"
+    },
+    "gameplay.position.return": {
+      "neZaman": "Eski regex çevirisinin yerini alan ayrılmış sözlük kaydı. Güncel oyunda aktif çağrısı yok; yeni anons tetiklenmez.",
+      "amac": "Takım ve mevki seçiminin hangi aşamada olduğunu açıklar.",
+      "tur": "pasif",
+      "tr": "▲ {count}/2 · pozisyonuna dön.",
+      "en": "▲ {count}/2 · return to your position."
+    },
+    "formation.role.gk": {
+      "neZaman": "V11 dizili?inde oyuncunun se?ti?i mevkiyi a??klayan ?eviri par?as?.",
+      "amac": "Se?ilen mevkinin tam ad?n? g?sterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Kaleci",
+      "en": "goalkeeper"
+    },
+    "formation.role.dl": {
+      "neZaman": "V11 dizili?inde oyuncunun se?ti?i mevkiyi a??klayan ?eviri par?as?.",
+      "amac": "Se?ilen mevkinin tam ad?n? g?sterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Sol bek",
+      "en": "left back"
+    },
+    "formation.role.dr": {
+      "neZaman": "V11 dizili?inde oyuncunun se?ti?i mevkiyi a??klayan ?eviri par?as?.",
+      "amac": "Se?ilen mevkinin tam ad?n? g?sterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Sağ bek",
+      "en": "right back"
+    },
+    "formation.role.dcl": {
+      "neZaman": "V11 dizili?inde oyuncunun se?ti?i mevkiyi a??klayan ?eviri par?as?.",
+      "amac": "Se?ilen mevkinin tam ad?n? g?sterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Sol stoper",
+      "en": "left centre-back"
+    },
+    "formation.role.dcr": {
+      "neZaman": "V11 dizili?inde oyuncunun se?ti?i mevkiyi a??klayan ?eviri par?as?.",
+      "amac": "Se?ilen mevkinin tam ad?n? g?sterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Sağ stoper",
+      "en": "right centre-back"
+    },
+    "formation.role.dml": {
+      "neZaman": "V11 dizili?inde oyuncunun se?ti?i mevkiyi a??klayan ?eviri par?as?.",
+      "amac": "Se?ilen mevkinin tam ad?n? g?sterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Sol ön libero",
+      "en": "left defensive midfielder"
+    },
+    "formation.role.dmr": {
+      "neZaman": "V11 dizili?inde oyuncunun se?ti?i mevkiyi a??klayan ?eviri par?as?.",
+      "amac": "Se?ilen mevkinin tam ad?n? g?sterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Sağ ön libero",
+      "en": "right defensive midfielder"
+    },
+    "formation.role.mc": {
+      "neZaman": "V11 dizili?inde oyuncunun se?ti?i mevkiyi a??klayan ?eviri par?as?.",
+      "amac": "Se?ilen mevkinin tam ad?n? g?sterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Ofansif orta saha",
+      "en": "attacking midfielder"
+    },
+    "formation.role.st": {
+      "neZaman": "V11 dizili?inde oyuncunun se?ti?i mevkiyi a??klayan ?eviri par?as?.",
+      "amac": "Se?ilen mevkinin tam ad?n? g?sterir.",
+      "tur": "mesaj-parcasi",
+      "tr": "Forvet",
+      "en": "striker"
+    }
+  }
+}

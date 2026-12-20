@@ -1,0 +1,90 @@
+{
+  "grup": "Taç, korner, kale vuruşu ve frikik",
+  "aciklama": "Duran top hakkını veya kullanım koşulunu açıklar.",
+  "mesajlar": {
+    "corner.awarded": {
+      "neZaman": "Top rakipten kale çizgisi dışına çıkınca verilen köşe vuruşunu herkese takım avatarıyla duyurur; takım rengi, normal yazı.",
+      "amac": "Duran top hakkını veya kullanım koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "{avatar} KÖŞE VURUŞU",
+      "en": "{avatar} CORNER KICK"
+    },
+    "goalKick.awarded": {
+      "neZaman": "Kale vuruşu verildiğinde herkese takım avatarıyla duyurulur; takım rengi, normal yazı.",
+      "amac": "Duran top hakkını veya kullanım koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "{avatar} KALE VURUŞU",
+      "en": "{avatar} GOAL KICK"
+    },
+    "throwIn.awarded": {
+      "neZaman": "Taç hakkı belirlendiğinde herkese hak sahibi takım avatarı ve rengiyle duyurulur; normal yazı.",
+      "amac": "Duran top hakkını veya kullanım koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "{avatar} TAÇ ATIŞI",
+      "en": "{avatar} THROW-IN"
+    },
+    "throwIn.violation.entry": {
+      "neZaman": "Taç kullanımındaki saha/giriş kuralı ihlal edilince herkese hatalı taç bildirimi; renk ihlal eden takımın rengi.",
+      "amac": "Duran top hakkını veya kullanım koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "🚫 HATALI TAÇ",
+      "en": "🚫 INVALID THROW-IN"
+    },
+    "throwIn.violation.doubleTouch": {
+      "neZaman": "Taç kullanan oyuncunun tekrar dokunma kuralı ihlal edilince herkese hatalı taç bildirimi; renk ihlal eden takımın rengi.",
+      "amac": "Duran top hakkını veya kullanım koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "🚫 HATALI TAÇ",
+      "en": "🚫 INVALID THROW-IN"
+    },
+    "throwIn.wrongTeam": {
+      "neZaman": "Taç hakkı olmayan takım native kick ile müdahale etmeye çalışırsa herkese ilgili uyarı; takım rengi.",
+      "amac": "Duran top hakkını veya kullanım koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "▲ Taç sırası {team} takımda.",
+      "en": "▲ The throw-in belongs to the {team} team."
+    },
+    "freeKick.awarded": {
+      "neZaman": "Faul sonrası serbest vuruş verildiğinde herkese hak sahibi takım adı/avatarı; takım rengi ve normal yazı.",
+      "amac": "Duran top hakkını veya kullanım koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "{avatar} FRİKİK · {team} takım",
+      "en": "{avatar} FREE KICK · {team} team"
+    },
+    "freeKick.goalDistance": {
+      "neZaman": "Yakın/barajlı ve tek kullanıcısı belirlenen frikikte freeKick.awarded mesajının ardından herkese kaleye mesafe. Ölçek 2800 birim = 105 metre; yuvarlanmış metre.",
+      "amac": "Duran top hakkını veya kullanım koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "🥅 Kaleye {distance} m",
+      "en": "🥅 {distance} m to goal"
+    },
+    "freeKick.timeWarning": {
+      "neZaman": "Duran topun son uyarı süresine girildiğinde yalnız serbest vuruş hakkı olan takıma kalan saniyeyi bildirir.",
+      "amac": "Duran top hakkını veya kullanım koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "{team} takım {seconds} saniye içinde serbest vuruşu kullanmalı",
+      "en": "{team} team must take the free kick within {seconds} seconds"
+    },
+    "throwIn.timeWarning": {
+      "neZaman": "Duran topun son uyarı süresine girildiğinde yalnız taç hakkı olan takıma kalan saniyeyi bildirir.",
+      "amac": "Duran top hakkını veya kullanım koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "{team} takım {seconds} saniye içinde taç atışını kullanmalı",
+      "en": "{team} team must take the throw-in within {seconds} seconds"
+    },
+    "corner.timeWarning": {
+      "neZaman": "Duran topun son uyarı süresine girildiğinde yalnız korner hakkı olan takıma kalan saniyeyi bildirir.",
+      "amac": "Duran top hakkını veya kullanım koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "{team} takım {seconds} saniye içinde köşe vuruşunu kullanmalı",
+      "en": "{team} team must take the corner kick within {seconds} seconds"
+    },
+    "goalKick.timeWarning": {
+      "neZaman": "Duran topun son uyarı süresine girildiğinde yalnız kale vuruşu hakkı olan takıma kalan saniyeyi bildirir.",
+      "amac": "Duran top hakkını veya kullanım koşulunu açıklar.",
+      "tur": "mesaj",
+      "tr": "{team} takım {seconds} saniye içinde kale vuruşunu kullanmalı",
+      "en": "{team} team must take the goal kick within {seconds} seconds"
+    }
+  }
+}

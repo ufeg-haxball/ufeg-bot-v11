@@ -1,0 +1,69 @@
+{
+  "grup": "Penaltı ve seri penaltılar",
+  "aciklama": "Penaltı denemesinin durumunu veya ihlalini açıklar.",
+  "mesajlar": {
+    "shootout.started": {
+      "neZaman": "Normal maç berabere bitip seri penaltılar başladığında, skor anonsundan sonra herkese bir kez gönderilir.",
+      "amac": "Maçın kazananının seri penaltılarla belirleneceğini duyurur.",
+      "tur": "mesaj",
+      "tr": "▶️ Maçın sonucunu seri penaltılar belirleyecek.",
+      "en": "▶️ A penalty shootout will decide the match."
+    },
+    "shootout.turn": {
+      "neZaman": "Eski seri penaltı sıra/süre duyurusu; güncel akışta gönderilmez.",
+      "amac": "Penaltı denemesinin durumunu veya ihlalini açıklar.",
+      "tur": "pasif",
+      "tr": "{team} · {number}. penaltı · {name} · {seconds} sn",
+      "en": "{team} · penalty {number} · {name} · {seconds}s"
+    },
+    "shootout.result": {
+      "neZaman": "Eski seri penaltı sonuç satırı; güncel golde normal gol paneli, kaçırmada sessizlik kullanılır.",
+      "amac": "Penaltı denemesinin durumunu veya ihlalini açıklar.",
+      "tur": "pasif",
+      "tr": "{result} {name} | Kırmızı {red}-{blue} Mavi",
+      "en": "{result} {name} | Red {red}-{blue} Blue"
+    },
+    "shootout.finished": {
+      "neZaman": "Eski seri penaltı kazanan/sonuç duyurusu; güncel akışta bu metin gönderilmez.",
+      "amac": "Penaltı denemesinin durumunu veya ihlalini açıklar.",
+      "tur": "pasif",
+      "tr": "🏁 Penaltılarda {team} kazandı · {red}-{blue}",
+      "en": "🏁 {team} won the shootout · {red}-{blue}"
+    },
+    "shootout.runup": {
+      "neZaman": "Seri penaltıda yaklaşırken duraklama kuralı ihlal edilip penaltı tekrarlanırsa herkese uyarı.",
+      "amac": "Penaltı denemesinin durumunu veya ihlalini açıklar.",
+      "tur": "mesaj",
+      "tr": "▲ {name}, topa yaklaşırken duraklayamazsın · penaltı tekrarlanıyor.",
+      "en": "▲ {name}, no stopping during the run-up · penalty retaken."
+    },
+    "gameplay.penalty.approach": {
+      "neZaman": "Maç içi penaltıda yaklaşma sırasında duraklama kuralı ihlal edilince gönderilir.",
+      "amac": "Penaltı denemesinin durumunu veya ihlalini açıklar.",
+      "tur": "mesaj",
+      "tr": "▲ @{name}, topa yaklaşırken duraklayamazsın.",
+      "en": "▲ @{name}, no stopping during the run-up."
+    },
+    "gameplay.penalty.wait": {
+      "neZaman": "Eski regex çevirisinin yerini alan ayrılmış sözlük kaydı. Güncel oyunda aktif çağrısı yok; yeni anons tetiklenmez.",
+      "amac": "Penaltı denemesinin durumunu veya ihlalini açıklar.",
+      "tur": "pasif",
+      "tr": "⚽ PENALTI · {name} · {seconds} sn bekle",
+      "en": "⚽ PENALTY · {name} · wait {seconds}s"
+    },
+    "gameplay.penalty.go": {
+      "neZaman": "Eski regex çevirisinin yerini alan ayrılmış sözlük kaydı. Güncel oyunda aktif çağrısı yok; yeni anons tetiklenmez.",
+      "amac": "Penaltı denemesinin durumunu veya ihlalini açıklar.",
+      "tur": "pasif",
+      "tr": "⚽ {name}, penaltı senin.",
+      "en": "⚽ {name}, the penalty is yours."
+    },
+    "gameplay.penalty.cancelled": {
+      "neZaman": "Eski regex çevirisinin yerini alan ayrılmış sözlük kaydı. Güncel oyunda aktif çağrısı yok; yeni anons tetiklenmez.",
+      "amac": "Penaltı denemesinin durumunu veya ihlalini açıklar.",
+      "tur": "pasif",
+      "tr": "▲ Penaltı iptal edildi · katılımcı ayrıldı ya da takım değiştirdi.",
+      "en": "▲ Penalty cancelled · a participant left or changed teams."
+    }
+  }
+}

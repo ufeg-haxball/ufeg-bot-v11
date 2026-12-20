@@ -1,0 +1,42 @@
+{
+  "name": "ufeg-bot",
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=22.15.0"
+  },
+  "main": "index.js",
+  "scripts": {
+    "simulate:two-main": "node scripts/simulate-two-main.js",
+    "career:backfill": "node scripts/backfill-career.js",
+    "career:test": "node scripts/audit-career.js",
+    "career:simulate": "node scripts/simulate-career.js",
+    "config:check": "node scripts/check-config.js",
+    "anons:kontrol": "node scripts/announcement-guide.js",
+    "paketle": "node scripts/package-project.js",
+    "perf:bench": "node --expose-gc scripts/benchmark-room.js",
+    "perf:soak": "node --expose-gc scripts/soak-room.js",
+    "start": "node index.js",
+    "db:key": "node scripts/database.js key",
+    "db:setup": "node scripts/database.js setup",
+    "db:setup:standalone": "node scripts/setup-database.js",
+    "db:check": "node scripts/database.js check",
+    "db:smoke": "node scripts/database.js smoke",
+    "premium": "node scripts/manage-premium.js",
+    "supabase:check": "node scripts/check-supabase.js",
+    "test": "node scripts/run-tests.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Modüler gerçek futbol kurallarına sahip HaxBall oda projesi",
+  "dependencies": {
+    "dotenv": "^18.0.8",
+    "mongodb": "^7.9.1",
+    "mysql2": "^3.26.1",
+    "node-haxball": "^2.3.1",
+    "pg": "^8.23.1"
+  },
+  "overrides": {
+    "@grpc/grpc-js": "1.13.6"
+  }
+}

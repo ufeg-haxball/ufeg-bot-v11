@@ -1,0 +1,111 @@
+{
+  "grup": "Takım formaları",
+  "aciklama": "Yalnızca adminin kullandığı !forma / !kit komutunun yardım, katalog, durum ve işlem cevaplarıdır. Renk değişikliği takımın tüm oyuncularına uygulanır; chat cevabı sadece komutu kullanan admine gider.",
+  "mesajlar": {
+    "kit.usage": {
+      "neZaman": "Admin !forma/!kit yazdığında veya komutun argümanları geçersiz olduğunda yalnızca kendisine gösterilir.",
+      "amac": "Forma komutlarının Türkçe/İngilizce kullanımını açıklar.",
+      "tur": "mesaj",
+      "tr": "👕 !forma kirmizi|mavi TAKIM|RENK\n!forma liste [hepsi|duz|kulup|ulke|superlig|orijinal] [sayfa]\n!forma durum · !forma sifirla\nÖrnek: !forma kirmizi siyah · !forma mavi beyaz",
+      "en": "👕 !kit red|blue TEAM|COLOUR\n!kit list [all|solid|clubs|countries|superlig|original] [page]\n!kit status · !kit reset\nExample: !kit red black · !kit blue white"
+    },
+    "kit.list": {
+      "neZaman": "Admin !forma liste / !kit list ile geçerli grup ve sayfa istediğinde yalnızca kendisine gönderilir.",
+      "amac": "Hazır forma kodlarını ve isimlerini en fazla on kayıtlık sayfalarla gösterir.",
+      "tur": "mesaj",
+      "tr": "👕 Formalar · {group} · {page}/{pages}\n{lines}\nKullanım: !forma kirmizi KOD / !forma mavi KOD",
+      "en": "👕 Kits · {group} · {page}/{pages}\n{lines}\nUsage: !kit red CODE / !kit blue CODE"
+    },
+    "kit.invalidPage": {
+      "neZaman": "Admin katalogdaki son sayfadan büyük bir sayfa istediğinde yalnızca kendisine gönderilir.",
+      "amac": "Katalog için geçerli sayfa aralığını belirtir.",
+      "tur": "mesaj",
+      "tr": "ℹ️ Sayfa numarası 1–{pages} arasında olmalı.",
+      "en": "ℹ️ Page number must be between 1 and {pages}."
+    },
+    "kit.notFound": {
+      "neZaman": "Admin bilinmeyen bir forma kodu veya takım adı yazdığında yalnızca kendisine gönderilir; renkler değişmez.",
+      "amac": "Hazır katalogdaki takım kodlarının kullanılmasını sağlar.",
+      "tur": "mesaj",
+      "tr": "ℹ️ Forma bulunamadı. Kodlar için !forma liste yaz.",
+      "en": "ℹ️ Kit not found. Type !kit list for the available codes."
+    },
+    "kit.applied": {
+      "neZaman": "Adminin seçtiği forma ilgili takıma uygulandığında yalnızca o admine gönderilir.",
+      "amac": "Hangi takımın hangi formayı kullandığını doğrular.",
+      "tur": "mesaj",
+      "tr": "👕 {team} takımın forması: {kit}.",
+      "en": "👕 {team} team's kit: {kit}."
+    },
+    "kit.already": {
+      "neZaman": "Admin zaten uygulanmış renkleri yeniden seçtiğinde yalnızca kendisine gönderilir; aynı renk olayı tekrar yayınlanmaz.",
+      "amac": "Tekrarlanan gereksiz renk güncellemelerini önler.",
+      "tur": "mesaj",
+      "tr": "👕 {team} takım zaten bu renkleri kullanıyor: {kit}.",
+      "en": "👕 {team} team is already using these colours: {kit}."
+    },
+    "kit.status": {
+      "neZaman": "Admin !forma durum / !kit status yazdığında yalnızca kendisine gönderilir.",
+      "amac": "İki takımın geçerli forma seçimini gösterir.",
+      "tur": "mesaj",
+      "tr": "👕 Kırmızı: {red}\n👕 Mavi: {blue}",
+      "en": "👕 Red: {red}\n👕 Blue: {blue}"
+    },
+    "kit.reset": {
+      "neZaman": "Admin !forma sifirla / !kit reset ile iki takımı da varsayılan renklere döndürdüğünde yalnızca kendisine gönderilir.",
+      "amac": "Düz kırmızı ve düz mavi renklerin geri geldiğini doğrular.",
+      "tur": "mesaj",
+      "tr": "👕 Takımlar orijinal kırmızı ve mavi renklerine döndürüldü.",
+      "en": "👕 Both teams have been restored to the original red and blue colours."
+    },
+    "kit.custom": {
+      "neZaman": "Admin native renk komutuyla katalog dışı renkler ayarlamışsa durum mesajında forma adı yerine kullanılır.",
+      "amac": "Katalog dışı forma renklerini doğru tanımlar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Özel renkler",
+      "en": "Custom colours"
+    },
+    "kit.group.all": {
+      "neZaman": "Tüm formaların listesinde grup başlığıdır.",
+      "amac": "Katalog grubunu adlandırır.",
+      "tur": "mesaj-parcasi",
+      "tr": "Hepsi",
+      "en": "All"
+    },
+    "kit.group.original": {
+      "neZaman": "Orijinal renkler listesinde grup başlığıdır.",
+      "amac": "Katalog grubunu adlandırır.",
+      "tur": "mesaj-parcasi",
+      "tr": "Orijinal",
+      "en": "Original"
+    },
+    "kit.group.clubs": {
+      "neZaman": "Kulüp formaları listesinde grup başlığıdır.",
+      "amac": "Katalog grubunu adlandırır.",
+      "tur": "mesaj-parcasi",
+      "tr": "Kulüpler",
+      "en": "Clubs"
+    },
+    "kit.group.countries": {
+      "neZaman": "Milli takım formaları listesinde grup başlığıdır.",
+      "amac": "Katalog grubunu adlandırır.",
+      "tur": "mesaj-parcasi",
+      "tr": "Ülkeler",
+      "en": "Countries"
+    },
+    "kit.group.superlig": {
+      "neZaman": "Süper Lig formaları listesinde grup başlığıdır.",
+      "amac": "Katalog grubunu adlandırır.",
+      "tur": "mesaj-parcasi",
+      "tr": "Süper Lig",
+      "en": "Süper Lig"
+    },
+    "kit.group.solid": {
+      "neZaman": "Düz renkler listesinde grup başlığıdır.",
+      "amac": "Tek renkli forma seçeneklerini adlandırır.",
+      "tur": "mesaj-parcasi",
+      "tr": "Düz renkler",
+      "en": "Solid colours"
+    }
+  }
+}

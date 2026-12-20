@@ -1,0 +1,23 @@
+module.exports = Object.freeze({
+  enabled: true,
+  // A completed pass must lead to the receiver's shot inside this window.
+  assistWindowTicks: 180,
+  baseLogit: 1.7,
+  distancePenaltyPerUnit: 0.0045,
+  angleBonus: 1.4,
+  pressurePenalty: 0.2,
+  blockerPenalty: 0.4,
+  maximumCountedBlockers: 3,
+  goalkeeperPenalty: 0.4,
+  openGoalBonus: 0.75,
+  lanePadding: 9,
+  goalkeeperLaneWidth: 100,
+  goalkeeperDepthRange: 650,
+  referenceShotSpeed: 4.7,
+  speedLogitPerUnit: 0.1,
+  maximumSpeedAdjustment: 0.3,
+  minimumXg: 0.005,
+  maximumXg: 0.98,
+  penaltyMinimumXg: 0.72,
+  penaltyMaximumXg: 0.82,
+});

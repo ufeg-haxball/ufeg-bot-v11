@@ -1,0 +1,468 @@
+{
+  "grup": "Yönetim ve ban raporları",
+  "aciklama": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+  "mesajlar": {
+    "admin.autoBotOpened": {
+      "neZaman": "Yönetim veya Üst Yetkili !otobot ile ayrılmış kontenjan korumasını açınca herkese kalın beyaz gösterilir.",
+      "amac": "Premium ve admin kontenjan korumasının açık olduğunu bildirir.",
+      "tur": "mesaj",
+      "tr": "Otobot açıldı.",
+      "en": "Reserved-slot protection enabled."
+    },
+    "admin.autoBotClosed": {
+      "neZaman": "Yönetim veya Üst Yetkili !otobot ile ayrılmış kontenjan korumasını kapatınca herkese kalın beyaz gösterilir.",
+      "amac": "Toplam oda kapasitesi korunarak ayrılmış yerlere normal oyuncuların da girebildiğini bildirir.",
+      "tur": "mesaj",
+      "tr": "Otobot kapatıldı.",
+      "en": "Reserved-slot protection disabled."
+    },
+    "admin.botOpened": {
+      "neZaman": "Yönetim !openbot ile otomatik oyun yönetimini açınca herkese kalın beyaz gösterilir.",
+      "amac": "Botun oyuncu sayısına göre uygun oyun moduna döndüğünü bildirir.",
+      "tur": "mesaj",
+      "tr": "Bot açıldı.",
+      "en": "Bot enabled."
+    },
+    "admin.botClosed": {
+      "neZaman": "Yönetim !closebot ile oyunu durdurup otomatik oyun yönetimini kapatınca herkese kalın beyaz gösterilir.",
+      "amac": "Harita ve oyunun elle yönetilebileceğini bildirir.",
+      "tur": "mesaj",
+      "tr": "Bot kapatıldı.",
+      "en": "Bot disabled."
+    },
+    "admin.vipChoice": {
+      "neZaman": "Hedefin veritabanında aktif Premium üyeliği varsa yalnızca owner'a gösterilir; seçim yapılmadan üyelik değiştirilmez.",
+      "amac": "Mevcut süreye ekleme ile bugünden başlayan yeni süre arasından seçim yaptırır.",
+      "tur": "mesaj",
+      "tr": "⭐ @{name} · Kalan Premium: {remaining}\n1. Mevcut Premium süresinin üzerine {days} gün eklensin.\n2. Yeni Premium süresi bugünden itibaren {days} gün olsun.\nSeçmek için 60 saniye içinde 1 veya 2 yaz.",
+      "en": "⭐ @{name} · Premium remaining: {remaining}\n1. Add {days} days to the existing Premium membership.\n2. Set a new Premium duration of {days} days starting today.\nReply with 1 or 2 within 60 seconds."
+    },
+    "admin.vipRemaining": {
+      "neZaman": "Premium seçim mesajında kalan üyelik süresini gösteren parçadır.",
+      "amac": "Owner'a mevcut süreyi gün, saat ve dakika olarak bildirir.",
+      "tur": "mesaj-parcasi",
+      "tr": "{days} gün {hours} saat {minutes} dakika",
+      "en": "{days} days {hours} hours {minutes} minutes"
+    },
+    "admin.vipSet": {
+      "neZaman": "Owner ikinci seçeneği seçip yeni Premium süresi kaydedildiğinde yalnızca kendisine gönderilir.",
+      "amac": "Eski sürenin üzerine eklenmediğini, yeni sürenin başladığını bildirir.",
+      "tur": "mesaj",
+      "tr": "⭐ {name} için yeni Premium süresi bugünden itibaren {days} gün olarak ayarlandı. Bitiş (UTC): {expires}",
+      "en": "⭐ Set a new Premium duration of {days} days for {name} starting today. Expires (UTC): {expires}"
+    },
+    "admin.vipChoiceInvalid": {
+      "neZaman": "Bekleyen Premium seçiminde 1 ve 2 dışında bir sayı yazıldığında owner'a özel gönderilir.",
+      "amac": "Yanlış seçimle üyeliğin değiştirilmesini engeller.",
+      "tur": "mesaj",
+      "tr": "Premium süresine eklemek için 1, bugünden başlayan yeni süre için 2 yaz.",
+      "en": "Reply 1 to extend Premium, or 2 to set a new duration starting today."
+    },
+    "admin.vipChoiceExpired": {
+      "neZaman": "Premium seçenekleri sunulduktan 60 saniye sonra yanıt verilirse owner'a özel gönderilir.",
+      "amac": "Eski veya unutulmuş seçeneklerin yanlışlıkla uygulanmasını önler.",
+      "tur": "mesaj",
+      "tr": "Premium seçim süresi doldu. !premiumver komutunu yeniden kullan.",
+      "en": "The Premium selection expired. Use !grantpremium again."
+    },
+    "admin.vipTargetChanged": {
+      "neZaman": "Seçim beklenirken hedef oyuncu veya hesabı değiştiğinde owner'a özel gönderilir.",
+      "amac": "Oyuncu ID'si başka kişiye geçtiğinde eski işlemin uygulanmasını önler.",
+      "tur": "mesaj",
+      "tr": "Hedef oyuncu ayrıldı veya hesabı değişti. !premiumver komutunu yeniden kullan.",
+      "en": "The target left or their account changed. Use !grantpremium again."
+    },
+    "command.ownerOnly": {
+      "neZaman": "OWNER_AUTH ile eşleşmeyen oyuncu yalnız oda sahibine açık bir komut kullanırsa kendisine özel gönderilir.",
+      "amac": "Premium verme yetkisini yalnızca yapılandırılmış oda sahibine sınırlar.",
+      "tur": "mesaj",
+      "tr": "Bu komutu yalnızca oda sahibi kullanabilir.",
+      "en": "Only the room owner can use this command."
+    },
+    "admin.vipGranted": {
+      "neZaman": "Oda sahibinin Premium verme işlemi veritabanına kaydedildikten sonra yalnızca kendisine gönderilir.",
+      "amac": "Verilen Premium süresini ve güncel bitiş tarihini bildirir.",
+      "tur": "mesaj",
+      "tr": "⭐ {name} için {days} gün Premium eklendi. Bitiş (UTC): {expires}",
+      "en": "⭐ Added {days} Premium days for {name}. Expires (UTC): {expires}"
+    },
+    "admin.vipTargetLogin": {
+      "neZaman": "Premium verilecek oyuncunun hesabı henüz doğrulanmamışsa oda sahibine özel gönderilir.",
+      "amac": "Premium'nin doğrulanmış oyuncu hesabına verilmesini sağlar.",
+      "tur": "mesaj",
+      "tr": "Oyuncu önce hesabına giriş yapmalıdır.",
+      "en": "The player must log in to their account first."
+    },
+    "admin.vipUnavailable": {
+      "neZaman": "Premium veritabanı hizmeti bu odada etkin değilse oda sahibine özel gönderilir.",
+      "amac": "Kaydedilmeyen bir Premium işleminin başarılı gösterilmesini önler.",
+      "tur": "mesaj",
+      "tr": "Premium veritabanı hizmeti kullanılamıyor.",
+      "en": "The Premium database service is unavailable."
+    },
+    "admin.vipBusy": {
+      "neZaman": "Aynı oyuncuya Premium verme işlemi hâlâ sürerken komut tekrarlanırsa oda sahibine özel gönderilir.",
+      "amac": "Bekleyen işlemin tekrar gönderilerek süreyi yanlışlıkla artırmasını önler.",
+      "tur": "mesaj",
+      "tr": "Bu oyuncu için Premium işlemi zaten sürüyor. Sonucu bekleyin.",
+      "en": "A Premium operation is already pending for this player. Please wait."
+    },
+    "admin.vipFailed": {
+      "neZaman": "Premium kaydının sonucu doğrulanamadığında oda sahibine özel gönderilir.",
+      "amac": "İşlem belirsizliğini şifre veya auth açıklamadan bildirir.",
+      "tur": "mesaj",
+      "tr": "Premium işleminin sonucu doğrulanamadı. Tekrar vermeden önce üyelik durumunu kontrol edin.",
+      "en": "The Premium operation could not be confirmed. Check the membership before granting again."
+    },
+    "admin.centerBallScheduled": {
+      "neZaman": "Admin !santra veya !centerball komutunu kullandığında herkese beyaz ve kalın gösterilir. Beş saniye pause sırasında da sayılır; bu sırada gol olursa işlem iptal edilir.",
+      "amac": "Yalnızca topun merkeze taşınacağını ve mevcut duran topun iptal edileceğini haber verir.",
+      "tur": "mesaj",
+      "tr": "⚽ top 5 saniye sonra santra pozisyonuna konumlandırılacak.",
+      "en": "⚽ The ball will be placed at the centre spot in 5 seconds."
+    },
+    "admin.centerBallPending": {
+      "neZaman": "Admin devam eden beş saniyelik süre içinde komutu tekrarlarsa sadece kendisine gönderilir. Süre uzatılmaz.",
+      "amac": "Aynı top yerleştirmesi için birden fazla zamanlayıcı oluşmasını önler.",
+      "tur": "mesaj",
+      "tr": "⚽ Topu santraya yerleştirme işlemi zaten bekliyor.",
+      "en": "⚽ A centre-ball placement is already pending."
+    },
+    "admin.centerBallUnavailable": {
+      "neZaman": "Maç veya little maç açık değilse, gol kutlaması varsa veya maç bitmişse komutu kullanan admine gönderilir.",
+      "amac": "Diziliş ve seri penaltı akışının yanlışlıkla bozulmasını önler.",
+      "tur": "mesaj",
+      "tr": "⚽ Bu komut yalnızca devam eden normal maçta veya little maçta kullanılabilir; gol sonrasında kullanılamaz.",
+      "en": "⚽ Use this command during an ongoing regular or little match, outside goal celebrations."
+    },
+    "admin.roomRestarted": {
+      "neZaman": "Yetkili !restart komutu tamamlandığında giriş yapmış oyunculara yeni oda akışının açıldığını bildirir.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj",
+      "tr": "🔄 Oyun sistemi yeniden başlatıldı. Oyuncu sayısına göre harita açıldı.",
+      "en": "🔄 Game systems restarted. The map was selected for the current player count."
+    },
+    "banReport.title": {
+      "neZaman": "Chat anonsu değil: oyuncu için üretilen ban raporunun başlık/alan/sebep veya durum metnidir. Ban raporu şablonu içinde kullanılır.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "ODAYA GİRİŞ YASAĞI",
+      "en": "ROOM ENTRY BAN"
+    },
+    "banReport.field.operation": {
+      "neZaman": "Chat anonsu değil: oyuncu için üretilen ban raporunun başlık/alan/sebep veya durum metnidir. Ban raporu şablonu içinde kullanılır.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "İşlem Numarası:",
+      "en": "Operation ID:"
+    },
+    "banReport.field.player": {
+      "neZaman": "Chat anonsu değil: oyuncu için üretilen ban raporunun başlık/alan/sebep veya durum metnidir. Ban raporu şablonu içinde kullanılır.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Yasağı Alan:",
+      "en": "Banned Player:"
+    },
+    "banReport.field.linked": {
+      "neZaman": "Chat anonsu değil: oyuncu için üretilen ban raporunun başlık/alan/sebep veya durum metnidir. Ban raporu şablonu içinde kullanılır.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Onaylı mı?",
+      "en": "Discord Linked?"
+    },
+    "banReport.field.moderator": {
+      "neZaman": "Chat anonsu değil: oyuncu için üretilen ban raporunun başlık/alan/sebep veya durum metnidir. Ban raporu şablonu içinde kullanılır.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Yetkili:",
+      "en": "Moderator:"
+    },
+    "banReport.field.reason": {
+      "neZaman": "Chat anonsu değil: oyuncu için üretilen ban raporunun başlık/alan/sebep veya durum metnidir. Ban raporu şablonu içinde kullanılır.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Sebep:",
+      "en": "Reason:"
+    },
+    "banReport.field.scope": {
+      "neZaman": "Chat anonsu değil: oyuncu için üretilen ban raporunun başlık/alan/sebep veya durum metnidir. Ban raporu şablonu içinde kullanılır.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Kapsam:",
+      "en": "Scope:"
+    },
+    "banReport.field.date": {
+      "neZaman": "Chat anonsu değil: oyuncu için üretilen ban raporunun başlık/alan/sebep veya durum metnidir. Ban raporu şablonu içinde kullanılır.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Tarih:",
+      "en": "Date:"
+    },
+    "banReport.field.unbanDate": {
+      "neZaman": "Chat anonsu değil: oyuncu için üretilen ban raporunun başlık/alan/sebep veya durum metnidir. Ban raporu şablonu içinde kullanılır.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Açılış Tarihi:",
+      "en": "Unban Date:"
+    },
+    "banReport.system": {
+      "neZaman": "Chat anonsu değil: oyuncu için üretilen ban raporunun başlık/alan/sebep veya durum metnidir. Ban raporu şablonu içinde kullanılır.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Sistem",
+      "en": "System"
+    },
+    "banReport.yes": {
+      "neZaman": "Chat anonsu değil: oyuncu için üretilen ban raporunun başlık/alan/sebep veya durum metnidir. Ban raporu şablonu içinde kullanılır.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Evet",
+      "en": "Yes"
+    },
+    "banReport.no": {
+      "neZaman": "Chat anonsu değil: oyuncu için üretilen ban raporunun başlık/alan/sebep veya durum metnidir. Ban raporu şablonu içinde kullanılır.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Hayır",
+      "en": "No"
+    },
+    "banReport.reason.redCard": {
+      "neZaman": "Chat anonsu değil: oyuncu için üretilen ban raporunun başlık/alan/sebep veya durum metnidir. Ban raporu şablonu içinde kullanılır.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Kırmızı kart gördüğün için 2 maç boyunca odaya giremezsin.",
+      "en": "You got a red card and can't join the room for 2 matches."
+    },
+    "banReport.reason.position": {
+      "neZaman": "Chat anonsu değil: oyuncu için üretilen ban raporunun başlık/alan/sebep veya durum metnidir. Ban raporu şablonu içinde kullanılır.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Mevkinde oynamadığın için 1 saat boyunca odaya giremezsin.",
+      "en": "You didn't play your position and can't join the room for 1 hour."
+    },
+    "banReport.reason.vote": {
+      "neZaman": "Chat anonsu değil: oyuncu için üretilen ban raporunun başlık/alan/sebep veya durum metnidir. Ban raporu şablonu içinde kullanılır.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Takım oylaması sonucu 1 saat boyunca odaya giremezsin.",
+      "en": "A team vote banned you from the room for 1 hour."
+    },
+    "banReport.reason.roomLevel": {
+      "neZaman": "Chat anonsu değil: oyuncu için üretilen ban raporunun başlık/alan/sebep veya durum metnidir. Ban raporu şablonu içinde kullanılır.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Oda seviyesi",
+      "en": "Room level"
+    },
+    "admin.alert": {
+      "neZaman": "!admin / !yetkili ile çağrı yapıldığında yalnız odadaki yöneticilere gönderen ve sebep bilgisi; kırmızı, uyarı sesi.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj",
+      "tr": "🆘 {name} yetkili çağırıyor › {reason}",
+      "en": "🆘 {name} is calling an admin › {reason}"
+    },
+    "admin.sent": {
+      "neZaman": "Yönetici çağrısı en az bir yöneticiye iletilmişse yalnız çağırana başarı bildirimi.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj",
+      "tr": "✔ Yöneticilere haber verildi.",
+      "en": "✔ Admins have been notified."
+    },
+    "admin.none": {
+      "neZaman": "Yönetici çağrısı yapılırken odada yönetici yoksa yalnız çağırana bilgi.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj",
+      "tr": "▲ Odada şu an yönetici yok.",
+      "en": "▲ No admins in the room right now."
+    },
+    "admin.noReason": {
+      "neZaman": "Yönetici çağrısı sebebi verilmediğinde admin.alert içine yerleştirilen varsayılan sebep.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj-parcasi",
+      "tr": "Sebep belirtilmedi",
+      "en": "No reason provided"
+    },
+    "admin.kickDefault": {
+      "neZaman": "Yönetici kick komutunda sebep belirtilmediğinde kullanılan kick nedeni.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj",
+      "tr": "Yönetici tarafından atıldı.",
+      "en": "Removed by an administrator."
+    },
+    "admin.banDefault": {
+      "neZaman": "Yönetici ban komutunda sebep belirtilmediğinde kullanılan ban nedeni.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj",
+      "tr": "Yönetici tarafından yasaklandı.",
+      "en": "Banned by an administrator."
+    },
+    "admin.oneHourBanReason": {
+      "neZaman": "Yönetici süreli banında hedef bağlantının kick nedeni; sebep/dakika parametreleriyle doldurulur.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj",
+      "tr": "Yönetici tarafından 1 saatliğine yasaklandınız.",
+      "en": "You have been banned by an administrator for 1 hour."
+    },
+    "admin.bansCleared": {
+      "neZaman": "Ban temizliği kalıcı depoda tamamlanınca yalnız komutu yazan yöneticiye başarı bildirimi.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj",
+      "tr": "✔ Ban listesi temizlendi.",
+      "en": "✔ Ban list cleared."
+    },
+    "admin.bansClearPending": {
+      "neZaman": "Ban temizliği yerelde uygulanıp kalıcı depo güncellemesi bekliyorsa yalnız komutu yazan yöneticiye bekleyen kayıt bilgisi.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj",
+      "tr": "▲ Banlar odadan ve yerel kayıttan silindi · Supabase temizliği bağlantı gelince tamamlanacak.",
+      "en": "▲ Room and local bans cleared · Supabase cleanup finishes once connectivity returns."
+    },
+    "admin.banList.usage": {
+      "neZaman": "Ban listesi komutunun argümanları geçersizse yalnız yöneticiye kullanım yönergesi.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Kullanım › !banlistesi [sayfa]",
+      "en": "✖ Usage › !banlist [page]"
+    },
+    "admin.banList.page": {
+      "neZaman": "Ban listesi sayfa parametresi geçersizse yalnız yöneticiye geçerli sayfa açıklaması.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Geçersiz sayfa · toplam {pages} sayfa var.",
+      "en": "✖ Invalid page · there are {pages} pages in total."
+    },
+    "admin.banList.empty": {
+      "neZaman": "Yönetici ban listesi isterken aktif kayıt yoksa kişisel panelde boş liste bilgisi.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj",
+      "tr": "▸ Aktif süreli ban yok.",
+      "en": "▸ No active timed bans."
+    },
+    "admin.banList.title": {
+      "neZaman": "Yöneticiye özel ban listesi panelinin sayfa/başlık satırı.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj",
+      "tr": "📋 Aktif banlar · Sayfa {page}/{pages}",
+      "en": "📋 Active bans · Page {page}/{pages}"
+    },
+    "admin.banList.entry": {
+      "neZaman": "Yöneticiye özel ban listesinde her kayıt için numara, ad ve kalan süre satırı.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj",
+      "tr": "{number}. {name} · kalan {duration} · {reason}",
+      "en": "{number}. {name} · {duration} left · {reason}"
+    },
+    "admin.banList.hint": {
+      "neZaman": "Yöneticiye özel ban listesi panelinde kayıt numarasıyla kaldırma yönergesi.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj",
+      "tr": "▸ Kaldırmak için: !bankaldır NUMARA",
+      "en": "▸ To remove one: !unban NUMBER"
+    },
+    "admin.unban.usage": {
+      "neZaman": "Ban kaldırma komutu geçersiz argümanla kullanılırsa yalnız yöneticiye kullanım hatası.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Kullanım › !bankaldır NUMARA",
+      "en": "✖ Usage › !unban NUMBER"
+    },
+    "admin.unban.listFirst": {
+      "neZaman": "Geçerli güncel ban listesi görülmeden numarayla kaldırma istenirse yalnız yöneticiye önce listeleme yönergesi.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj",
+      "tr": "▲ Önce !banlistesi yaz · liste 5 dk geçerli.",
+      "en": "▲ Run !banlist first · the list is valid for 5 min."
+    },
+    "admin.unban.number": {
+      "neZaman": "Ban kaldırma için geçerli olmayan liste numarası yazılırsa yalnız yöneticiye hata.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Listede böyle bir numara yok.",
+      "en": "✖ That number isn't on the list."
+    },
+    "admin.unban.stale": {
+      "neZaman": "Ban listesi görünümü eskimiş/değişmişse yalnız yöneticiye yeniden listeleme uyarısı.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj",
+      "tr": "▲ Bu ban değişmiş ya da kaldırılmış · !banlistesi ile yenile.",
+      "en": "▲ This ban changed or was removed · refresh with !banlist."
+    },
+    "admin.unban.success": {
+      "neZaman": "Ban kaldırma kalıcı kayda başarıyla işlendiğinde yalnız işlemi yapan yöneticiye onay.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj",
+      "tr": "✔ {name} oyuncusunun banı kaldırıldı.",
+      "en": "✔ Ban removed for {name}."
+    },
+    "admin.unban.pending": {
+      "neZaman": "Yerel ban kaldırılmış fakat kalıcı silme bekliyorsa yalnız yöneticiye bekleyen işlem bilgisi.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj",
+      "tr": "▲ {name} oyuncusunun banı yerelde kaldırıldı · Supabase temizliği yeniden denenecek.",
+      "en": "▲ Ban for {name} removed locally · Supabase cleanup will be retried."
+    },
+    "admin.muted": {
+      "neZaman": "Yönetici bir oyuncuyu susturunca herkese hedef nicki ve süreyle duyurulur.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj",
+      "tr": "🔇 {name} · {minutes} dk susturuldu.",
+      "en": "🔇 {name} muted for {minutes} min."
+    },
+    "admin.unmuted": {
+      "neZaman": "Yönetici susturmayı kaldırınca herkese hedef nickiyle duyurulur.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj",
+      "tr": "🔊 {name} artık susturulu değil.",
+      "en": "🔊 {name} is no longer muted."
+    },
+    "admin.chatClosed": {
+      "neZaman": "Yönetici genel sohbeti kapatınca herkese durum duyurusu.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj",
+      "tr": "🔇 Genel sohbet yönetici tarafından kapatıldı.",
+      "en": "🔇 Public chat was closed by an administrator."
+    },
+    "admin.chatOpened": {
+      "neZaman": "Yönetici genel sohbeti açınca herkese durum duyurusu.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj",
+      "tr": "🔊 Genel sohbet açıldı.",
+      "en": "🔊 Public chat reopened."
+    },
+    "admin.roomPasswordUsage": {
+      "neZaman": "Oda parolası komutu eksik/geçersiz argümanla kullanılırsa yalnız yöneticiye kullanım yönergesi.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj",
+      "tr": "✖ Kullanım › !odasifre [şifre]",
+      "en": "✖ Usage › !roompassword [password]"
+    },
+    "admin.roomPasswordSet": {
+      "neZaman": "Oda parolası ayarlandığında yalnız işlemi yapan yöneticiye başarı.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj",
+      "tr": "✔ Oda şifresi ayarlandı.",
+      "en": "✔ Room password set."
+    },
+    "admin.roomPasswordRemoved": {
+      "neZaman": "Oda parolası kaldırıldığında yalnız işlemi yapan yöneticiye başarı.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj",
+      "tr": "✔ Oda şifresi kaldırıldı.",
+      "en": "✔ Room password removed."
+    },
+    "admin.roomPasswordCurrent": {
+      "neZaman": "Oda parolasını görüntüleme komutunda yalnız sorgulayan yetkiliye mevcut parola. Envanter yalnız {password} şablonunu içerir; gerçek parola alınmaz.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj",
+      "tr": "🔑 Oda şifresi › {password}",
+      "en": "🔑 Room password › {password}"
+    },
+    "admin.roomPasswordNone": {
+      "neZaman": "Oda parolasını görüntüleyen yetkiliye parola yoksa bilgi.",
+      "amac": "Yetkili işleminin sonucunu ya da moderasyon kaydını açıklar.",
+      "tur": "mesaj",
+      "tr": "ayarlı değil",
+      "en": "not set"
+    }
+  }
+}

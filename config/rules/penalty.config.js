@@ -1,0 +1,43 @@
+module.exports = Object.freeze({
+  enabled: true,
+  ticksPerSecond: 60,
+  waitSeconds: 5,
+  takeSeconds: 20,
+  runup: {
+    radius: 70,
+    minApproachSpeed: 1.2,
+    minSpeedDrop: 0.8,
+    speedRatio: 0.5,
+    memorySeconds: 0.4,
+    confirmationSeconds: 0.1,
+    retryPauseSeconds: 2,
+  },
+  ballDiscId: 0,
+  waitRadius: 90,
+  hiddenPosition: { x: 0, y: -2000 },
+  flags: {
+    leftArea: 2097152, rightArea: 4194304,
+    leftKeeper: 8388608, rightKeeper: 16777216,
+    waitingTaker: 134217728,
+    leftTaker: 262144, rightTaker: 524288,
+    red: 2, blue: 4,
+  },
+  sides: {
+    left: {
+      defendingTeamId: 1,
+      keeper: require('./pitch.config').goalkeeperSpots.left,
+      taker: { x: -1200, y: 0 }, ball: require('./pitch.config').penaltySpots.left,
+      area: require('./pitch.config').penaltyAreas.left,
+      colors: [0x100000, 0x200000, 0x300000, 0x400000], keeperColor: 0x400001,
+      takerColors: [0x100000, 0x200000, 0x300000, 0x400002],
+    },
+    right: {
+      defendingTeamId: 2,
+      keeper: require('./pitch.config').goalkeeperSpots.right,
+      taker: { x: 1200, y: 0 }, ball: require('./pitch.config').penaltySpots.right,
+      area: require('./pitch.config').penaltyAreas.right,
+      colors: [0x500000, 0x600000, 0x700000, 0x800000], keeperColor: 0x800001,
+      takerColors: [0x500000, 0x600000, 0x700000, 0x800002],
+    },
+  },
+});

@@ -1,0 +1,489 @@
+{
+  "grup": "Bonservis ve kariyer",
+  "aciklama": "Oyuncu piyasası, form, OVR, trend.",
+  "mesajlar": {
+    "career.title": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "━━━━━━━━ {title} ━━━━━━━━",
+      "en": "━━━━━━━━ {title} ━━━━━━━━"
+    },
+    "career.identity": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "👤 {name} • {position} • {rank}",
+      "en": "👤 {name} • {position} • {rank}"
+    },
+    "career.value": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "💶 Güncel piyasa değeri: {value}",
+      "en": "💶 Market value: {value}"
+    },
+    "career.peak": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "🏆 Kariyer rekoru: {value}",
+      "en": "🏆 Career peak: {value}"
+    },
+    "career.change": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "📈 Son maç değişimi: {value} (%{percent})",
+      "en": "📈 Last match change: {value} ({percent}%)"
+    },
+    "career.change5": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "📊 Son 5 maç değişimi: {value}",
+      "en": "📊 Last 5 matches: {value}"
+    },
+    "career.ranking": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "🌐 Piyasa sıralaması: {rank} / {total}",
+      "en": "🌐 Market ranking: {rank} / {total}"
+    },
+    "career.trend": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "📈 Trend: {value}",
+      "en": "📈 Trend: {value}"
+    },
+    "career.sample": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "Veri: {count}/{target} maç",
+      "en": "Sample: {count}/{target} matches"
+    },
+    "career.empty": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "Yeterli veri yok.",
+      "en": "Insufficient data."
+    },
+    "career.provisional": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "Geçici",
+      "en": "Provisional"
+    },
+    "career.established": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "Hesaplandı",
+      "en": "Calculated"
+    },
+    "career.ovr": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "OVR: {value} • {status}",
+      "en": "OVR: {value} • {status}"
+    },
+    "career.attribute": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "{name}: {value}",
+      "en": "{name}: {value}"
+    },
+    "career.level": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "Seviye: {value}",
+      "en": "Level: {value}"
+    },
+    "career.average": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "⭐ Kariyer ortalama notu: {value}",
+      "en": "⭐ Career average rating: {value}"
+    },
+    "career.leaderboard.row": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "{rank}. {name} • {value}",
+      "en": "{rank}. {name} • {value}"
+    },
+    "career.compare.usage": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "Kullanım: !karsilastir Deniz Efe veya !karsilastir Ad Soyad | Diğer Ad",
+      "en": "Usage: !karsilastir Deniz Efe or !karsilastir Full Name | Other Name"
+    },
+    "career.compare.row": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "{name} • {position} • OVR {ovr} • Not {rating} • {value}",
+      "en": "{name} • {position} • OVR {ovr} • Rating {rating} • {value}"
+    },
+    "career.career_not_found": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "✖ Oyuncu bulunamadı.",
+      "en": "✖ Player not found."
+    },
+    "career.career_ambiguous": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "✖ Birden fazla oyuncu eşleşti; tam adını yaz.",
+      "en": "✖ Multiple players matched; enter the full name."
+    },
+    "career.career_unavailable": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "✖ Kariyer servisi kullanılamıyor.",
+      "en": "✖ Career service unavailable."
+    },
+    "career.error": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "✖ Kariyer bilgisi kaydedilemedi veya alınamadı. Tekrar dene.",
+      "en": "✖ Could not read or save career data. Try again."
+    },
+    "career.notice.change": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "📈 Piyasa Değeri | {before} → {after} ({change})",
+      "en": "📈 Market Value | {before} → {after} ({change})"
+    },
+    "career.notice.down": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "📉 Piyasa Değeri | {before} → {after} ({change})",
+      "en": "📉 Market Value | {before} → {after} ({change})"
+    },
+    "career.notice.same": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "➖ Piyasa Değeri | {after} — Değişmedi",
+      "en": "➖ Market Value | {after} — Unchanged"
+    },
+    "career.notice.record": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "🏆 Yeni Rekor! Kariyerinin en yüksek piyasa değeri: {value}",
+      "en": "🏆 New record! Career peak market value: {value}"
+    },
+    "career.form.results": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "Son maçlar: {value}",
+      "en": "Recent results: {value}"
+    },
+    "career.form.ratings": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "Maç notları: {value}",
+      "en": "Ratings: {value}"
+    },
+    "career.form.average": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "⭐ Form ortalaması: {value}",
+      "en": "⭐ Form average: {value}"
+    },
+    "career.form.status": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "🔥 Form durumu: {value}",
+      "en": "🔥 Form: {value}"
+    },
+    "career.trend.up": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "Yükselişte",
+      "en": "Rising"
+    },
+    "career.trend.down": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "Düşüşte",
+      "en": "Falling"
+    },
+    "career.trend.stable": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "Stabil",
+      "en": "Stable"
+    },
+    "career.trend.insufficient": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "Yetersiz veri",
+      "en": "Insufficient data"
+    },
+    "career.result.win": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "G",
+      "en": "W"
+    },
+    "career.result.draw": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "B",
+      "en": "D"
+    },
+    "career.result.loss": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "M",
+      "en": "L"
+    },
+    "career.form.extraordinary": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "Olağanüstü form",
+      "en": "Exceptional"
+    },
+    "career.form.good": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "Formda",
+      "en": "In form"
+    },
+    "career.form.stable": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "Stabil",
+      "en": "Stable"
+    },
+    "career.form.poor": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "Formsuz",
+      "en": "Out of form"
+    },
+    "career.form.declining": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "Düşüşte",
+      "en": "Declining"
+    },
+    "career.form.insufficient": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "Yetersiz veri",
+      "en": "Insufficient data"
+    },
+    "career.attribute.shooting": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "ŞUT",
+      "en": "SHOOTING"
+    },
+    "career.attribute.passing": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "PAS",
+      "en": "PASSING"
+    },
+    "career.attribute.defending": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "DEFANS",
+      "en": "DEFENDING"
+    },
+    "career.attribute.goalkeeping": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "KALECİLİK",
+      "en": "GOALKEEPING"
+    },
+    "career.attribute.positioning": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "POZİSYON",
+      "en": "POSITIONING"
+    },
+    "career.attribute.discipline": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "DİSİPLİN",
+      "en": "DISCIPLINE"
+    },
+    "career.attribute.consistency": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "İSTİKRAR",
+      "en": "CONSISTENCY"
+    },
+    "career.title.bonservis": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "UFEG TRANSFERMARKET",
+      "en": "UFEG TRANSFERMARKET"
+    },
+    "career.title.rekor": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "UFEG CAREER PEAK",
+      "en": "UFEG CAREER PEAK"
+    },
+    "career.title.kariyer": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "UFEG CAREER",
+      "en": "UFEG CAREER"
+    },
+    "career.title.kart": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "UFEG PLAYER CARD",
+      "en": "UFEG PLAYER CARD"
+    },
+    "career.title.form": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "UFEG PLAYER FORM",
+      "en": "UFEG PLAYER FORM"
+    },
+    "career.title.market": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "UFEG MARKET TOP 10",
+      "en": "UFEG MARKET TOP 10"
+    },
+    "career.title.yukselenler": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "UFEG RISING",
+      "en": "UFEG RISING"
+    },
+    "career.title.dusenler": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "UFEG FALLING",
+      "en": "UFEG FALLING"
+    },
+    "career.title.karsilastir": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "UFEG COMPARE",
+      "en": "UFEG COMPARE"
+    },
+    "career.help.bonservis": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "piyasa değeri (!bonservis [oyuncu adı])",
+      "en": "market value (!bonservis [player name])"
+    },
+    "career.help.market": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "en değerli 10 oyuncu",
+      "en": "top 10 market values"
+    },
+    "career.help.yukselenler": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "son 7 gün en çok yükselenler",
+      "en": "largest gains over 7 days"
+    },
+    "career.help.dusenler": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "son 7 gün en çok düşenler",
+      "en": "largest losses over 7 days"
+    },
+    "career.help.rekor": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "kariyer bonservis rekoru",
+      "en": "career market peak"
+    },
+    "career.help.karsilastir": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "iki oyuncu (!karsilastir ad | ad)",
+      "en": "compare players (!karsilastir name | name)"
+    },
+    "career.help.form": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "son 5 maç formu",
+      "en": "last 5 eligible matches"
+    },
+    "career.help.kart": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "yetenek kartı ve OVR",
+      "en": "attributes and OVR"
+    },
+    "career.help.kariyer": {
+      "neZaman": "Kariyer komutları veya kesinleşmiş maç sonucunun özel bildirimi.",
+      "amac": "Kalıcı kariyer verilerini oyuncuya sunar.",
+      "tur": "mesaj",
+      "tr": "kariyer özeti",
+      "en": "career summary"
+    }
+  }
+}
